@@ -1,6 +1,6 @@
 # Le grand livre des jeux de cartes
 
-Encyclopédie pratique de 169 jeux de cartes, en français : règles complètes, histoire,
+Encyclopédie pratique de 183 jeux de cartes, en français : règles complètes, histoire,
 stratégie, variantes, aide-mémoire, notes de fun et de challenge. Pensée pour une liseuse
 (Kobo Aura, 758×1024 à 212 dpi).
 

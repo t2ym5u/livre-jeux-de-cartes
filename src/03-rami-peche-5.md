@@ -77,7 +77,7 @@ La partie se joue en 11 points ; si les deux camps dépassent 11 dans la même d
 
 **Scopa d'assi (ou Asso piglia tutto).** L'As jouée capture toutes les cartes de la table (sauf, selon les tables, si un autre As s'y trouve) ; cette prise ne compte pas comme une scopa. Variante très populaire, notamment dans le sud de l'Italie.
 
-**Scopa a quindici (Escoba).** On capture des cartes dont la somme, **avec** la carte jouée, fait 15. C'est le principe de l'Escoba espagnole, très jouée en Espagne et en Amérique latine.
+**Scopa a quindici (Escoba).** On capture des cartes dont la somme, **avec** la carte jouée, fait 15. C'est le principe de l'[[Escoba]] espagnole, très jouée en Espagne et en Amérique latine, qui a sa propre fiche.
 
 **Scopa à 21 points.** Pour des parties plus longues, on joue en 21.
 
@@ -162,6 +162,87 @@ Identique à la Scopa : cartes, deniers, settebello, primiera, scopas. Beaucoup 
 ### Verdict
 
 Un jeu exigeant et superbe, pour quatre joueurs qui aiment calculer et qui sont prêts à apprendre ensemble. Il déplaira à ceux qui veulent juste s'amuser en bavardant : au Scopone, on se concentre, et les reproches entre partenaires font partie du folklore.
+
+## Escoba
+
+*Autres noms : Escoba del quince, Escoba de 15*
+
+- **Famille :** pêche (capture de cartes sur la table)
+- **Joueurs :** 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
+- **Matériel :** 1 jeu espagnol de 40 cartes (ou un jeu de 52 sans les 8, 9 et 10) ; bloc et crayon
+- **Durée d'une partie :** environ 30 min
+- **Âge conseillé :** dès 7 ans
+- **Diffusion :** Très répandu en Espagne, en Argentine, en Uruguay, au Chili et au Paraguay
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 4/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
+- **Challenge :** 3/5 — un peu plus de calcul qu'à la Scopa, la même marge par la mémoire des cartes
+
+### En bref
+
+L'Escoba est la sœur espagnole de la [[Scopa]], dont elle reprend le déroulement et presque tout le décompte, avec une différence qui change tout : on capture des cartes qui, **ajoutées** à la carte jouée, font **15**. Un 5 prend un roi ; un as prend deux 7. Vider la table, c'est faire une « escoba » (balai) : un point.
+
+### Histoire et origine
+
+L'Escoba descend de la Scopa a quindici italienne, et son décompte de la « setenta » vient du Primero, jeu d'argent de la Renaissance. Elle s'est imposée en Espagne puis dans le Cône Sud, où elle est, avec le [[Truco]], l'un des grands jeux des cartes espagnoles. Le fabricant Fournier en a diffusé une règle simplifiée, d'où plusieurs manières de compter la setenta ; les usages varient d'un pays, voire d'une famille, à l'autre.
+
+### But du jeu
+
+Atteindre le premier **21 points** dans la règle de référence (15 dans beaucoup de familles), en marquant pour les escobas et pour certaines prises.
+
+### Mise en place
+
+**Le paquet.** 40 cartes : oros (deniers), copas (coupes), espadas (épées), bastos (bâtons). As à 7 à leur valeur, **sota** 8, **caballo** 9, **rey** 10 ; ces figures portent pourtant les numéros 10, 11 et 12, ce qui trompe les débutants. Avec un jeu de 52 sans les 8, 9 et 10 : carreaux pour les oros, valet 8, dame 9, roi 10.
+
+**La distribution.** On donne et on joue dans le sens inverse des aiguilles d'une montre (gardez votre sens habituel si vous préférez). Trois cartes à chacun, puis **4 cartes** face visible au centre. Si ces quatre cartes font exactement **15**, le donneur les ramasse et marque une escoba ; si elles font **30**, deux escobas. Le joueur suivant entame alors sur une table vide.
+
+### Déroulement
+
+1. Le joueur à droite du donneur commence.
+2. On joue une carte. Si elle fait **15** avec une ou plusieurs cartes de la table, on peut les capturer (une seule combinaison par coup) ; sinon, elle reste sur la table. Avec un 3 : un caballo et un 3, un 7 et un 5, ou un rey et un 2.
+3. **Prise libre ou obligatoire ?** La règle de référence la laisse libre ; beaucoup de tables, en Espagne comme en Argentine, sanctionnent au contraire la prise oubliée (*renuncio*), selon ce qui a été convenu.
+4. Une prise qui vide la table est une **escoba** : la carte preneuse se range face visible en travers du tas.
+5. Quand chacun a joué ses trois cartes, on en redonne trois, sans rien poser sur la table, jusqu'à épuisement du paquet ; les cartes restantes vont au dernier preneur, sans escoba.
+
+### Décompte des points
+
+1 point pour chacun de ces éléments, égalité = personne :
+
+- **Cartes :** le plus de cartes ;
+- **Oros :** le plus d'oros ;
+- **Siete de oros**, dit *siete de velo* ou *guindis* ;
+- **Setenta :** la meilleure primiera, calculée comme à la Scopa ; la règle simplifiée Fournier donne ce point à qui a pris le plus de 7 ;
+- **Escobas :** 1 point chacune.
+
+Si les deux camps passent le but dans la même donne, le plus haut gagne ; à égalité, on rejoue une donne.
+
+### Conseils de stratégie
+
+- **Comptez la table avant de jeter.** Si la table plus une carte de 1 à 10 peut faire 15, l'adversaire tient peut-être une escoba ; mieux vaut laisser un total d'au moins 15.
+- **À prise égale**, choisissez celle qui contient le 7 d'oros, un 7 ou des oros.
+- **Prenez large :** trois petites cartes valent mieux, pour le point des cartes, qu'une figure seule.
+- **Retenez les 7 sortis :** ce sont les cartes les plus précieuses.
+
+### Variantes
+
+**Bonus.** Selon les tables : 2 points pour les dix oros, 2 points pour plus de 30 cartes, 3 points pour les quatre 7.
+
+**Oros à 2 points.** Certaines tables espagnoles comptent 2 points pour la majorité d'oros.
+
+**Desescoba.** À l'envers : celui qui marque le moins gagne.
+
+### Aide-mémoire
+
+- **Cartes :** 40 ; as à 7 à leur valeur, sota 8, caballo 9, rey 10 ; oros = carreaux.
+- **Donne :** 3 cartes chacun, 4 sur la table (15 = escoba au donneur, 30 = deux) ; puis 3 à chacun.
+- **Prise :** carte jouée + cartes de la table = 15 ; libre, ou obligatoire selon les tables.
+- **Escoba :** vider la table = 1 point.
+- **Fin de donne :** cartes restantes au dernier preneur, sans escoba.
+- **Points :** cartes, oros, 7 d'oros, setenta (ou majorité de 7), escobas.
+- **Fin de partie :** 21 points (ou 15).
+
+### Verdict
+
+L'Escoba plaira à ceux qui aiment la Scopa et veulent un peu plus d'arithmétique : la somme à 15 multiplie les prises et anime la table. Excellente à deux, très bonne en équipes, elle fait calculer les enfants sans qu'ils s'en aperçoivent. Seul défaut : la diversité des usages ; fixez le but, le renuncio et la setenta avant la première donne.
 
 ## Cassino
 
@@ -320,6 +401,101 @@ Les règles de capture sont celles de la Scopa : on joue une carte, on prend obl
 ### Verdict
 
 La Chkobba a tous les charmes de la Scopa et se joue avec un jeu de cartes ordinaire, ce qui la rend facile à sortir n'importe où. C'est un jeu de partage et de conversation, idéal pour initier les enfants au calcul mental. Les amateurs de stratégie pure lui préféreront le Scopone.
+
+## Ronda
+
+*Autres noms : Ronda marocaine, Rounda*
+
+- **Famille :** pêche
+- **Joueurs :** 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
+- **Matériel :** 1 jeu de 40 cartes espagnoles, ou 1 jeu de 52 cartes dont on retire les 8, 9 et 10 ; jetons ou bloc et crayon
+- **Durée d'une partie :** environ 20 à 40 min (partie en 41 points)
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Très répandu au Maroc ; présent dans la diaspora marocaine en France, en Espagne et en Belgique
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 5/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
+- **Challenge :** 3/5 — mémoire des cartes jouées et sens du moment, sans la profondeur arithmétique de la Scopa
+
+### En bref
+
+La Ronda est le grand jeu de pêche du Maroc. On capture une carte de même valeur sur la table, et avec elle toute la suite qui la prolonge. On marque des points en cours de jeu : en annonçant une paire (**ronda**) ou un brelan (**tringa**) dans sa main, en « tapant » la carte que l'adversaire vient de poser, en vidant la table (**missa**). Le tout se joue en 41 points, souvent avec des jetons.
+
+### Histoire et origine
+
+Le jeu se joue avec les cartes espagnoles, très présentes au Maroc depuis le protectorat espagnol du Nord, et son vocabulaire mêle l'espagnol (*ronda*, *mesa*, *caída*), le français (*taper*) et l'arabe dialectal (*b'khamsa*, « cinq », *b'achra*, « dix »). Son origine exacte n'est pas documentée ; le nom renvoie à un jeu espagnol ancien, mais le lien précis entre les deux reste incertain. Pagat la décrit comme très populaire autour de Rabat, Marrakech et Fès, ainsi que dans le Nord (Tanger, Tétouan, Oujda, Ceuta, Melilla) ; on la rencontre aussi dans l'ouest de l'Algérie, selon des témoignages qu'il est difficile de recouper. Elle se transmet en famille et dans les cafés, et beaucoup de joueurs maghrébins de France la pratiquent à côté de la [[Chkobba]], sa cousine tunisienne.
+
+Ne confondez pas le jeu et l'annonce : dans d'autres jeux de pêche maghrébins, « ronda » désigne seulement la paire annoncée en début de donne.
+
+### But du jeu
+
+Être le premier camp à atteindre **41 points**, en cumulant les annonces, les captures spectaculaires et le surplus de cartes ramassées en fin de donne. La partie s'arrête dès que le total est atteint, même au milieu d'une donne.
+
+### Mise en place
+
+**Le paquet.** 40 cartes espagnoles (bâtons, coupes, épées, deniers) : 1 à 7, puis valet (10), cavalier (11) et roi (12). Avec un jeu français, on retire les 8, 9 et 10 : le Valet suit le 7, puis la Dame et le Roi. **Les couleurs ne comptent pas** : seules les valeurs servent.
+
+**L'ordre des suites** est 1, 2, 3, 4, 5, 6, 7, Valet, Dame (ou cavalier), Roi : le Valet est considéré comme voisin du 7.
+
+**La donne.** On joue dans le **sens inverse des aiguilles d'une montre**. Le joueur à gauche du donneur coupe. Le donneur distribue **3 cartes** à chacun, en commençant par son voisin de droite, puis pose **4 cartes face visible** sur la table. Ces 4 cartes doivent être de valeurs différentes et ne pas former une suite de quatre ; sinon, la carte fautive retourne dans le paquet et on la remplace.
+
+À 4 joueurs, les partenaires sont assis face à face et mettent leurs prises en commun. Le jeu à 3 existe, chacun pour soi.
+
+### Déroulement
+
+1. **Annonces.** Après avoir regardé ses 3 cartes et avant de jouer sa première carte, on annonce **« ronda »** si l'on a une paire, **« tringa »** (ou *tringla*) si l'on a un brelan. On ne dit pas la valeur.
+2. **Jouer.** Le voisin de droite du donneur commence. À son tour, on pose une carte face visible. Si elle a la même valeur qu'une carte de la table, **la prise est obligatoire** : on ramasse la carte jouée, la carte égale, et toutes les cartes qui suivent **en suite montante**. Exemple : un 6 joué sur une table 6, 7, Valet, Roi prend 6, 6, 7 et Valet ; le Roi reste, car la Dame manque. Sans carte égale, la carte reste sur la table. Les prises se gardent face cachée.
+3. **Taper (caída, este).** Prendre avec une carte égale la carte que le joueur précédent vient de poser rapporte **1 point** ; on annonce « un ». À 3 ou 4 joueurs, si le suivant pose une troisième carte égale, il annonce « cinq » (*b'khamsa*), marque **5 points** et prend les trois cartes ; une quatrième carte égale vaut **10 points** (*b'achra*). Le coup ne compte pas si la carte précédente est prise seulement comme élément d'une suite, ni si l'on prend la dernière carte d'une distribution avec la première de la suivante.
+4. **Missa (mesa).** Vider la table rapporte **1 point**. Combinée à un « taper », elle donne 2, 6 ou 11 points. Vider la table avec la toute dernière carte du donneur ne compte pas comme missa.
+5. **Redistribuer.** Quand toutes les mains sont vides, le donneur redonne 3 cartes à chacun, rien sur la table ; il prévient lors de la dernière distribution. On fait une nouvelle série d'annonces à chaque distribution.
+6. **Fin de donne.** Les cartes restées sur la table vont au dernier joueur qui a pris. La donne suivante passe à droite.
+
+### Décompte des points
+
+**Les annonces.** Une ronda vaut **1 point**, une tringa **5 points**. Si plusieurs camps annoncent, la meilleure annonce prend tout : une tringa bat une ronda, et à égalité de type la plus haute valeur l'emporte (Roi en haut, As en bas). Exemples : deux rondas, la meilleure marque 2 ; ronda contre tringa, la tringa marque 6 ; deux tringas, la meilleure marque 10. Deux rondas de même valeur se partagent les points.
+
+**Les pénalités.** Une ronda non annoncée et découverte en cours de jeu donne 1 point à l'adversaire, une tringa 5 points. Une fausse annonce est annulée et l'adversaire reçoit 1 ou 5 points.
+
+**Les cartes.** En fin de donne, à 2 ou 4 joueurs, le camp qui a plus de 20 cartes marque **1 point par carte au-delà de 20** (26 cartes valent 6 points). À 3 joueurs, chacun marque 1 point par carte au-delà de 13.
+
+**Fin de partie.** Le premier camp à **41 points** gagne, immédiatement. Une annonce seule peut donc conclure la partie avant même la première carte jouée.
+
+### Conseils de stratégie
+
+- **Ne posez pas une carte qui se laisse taper.** Jeter un 5 alors que deux 5 sont encore inconnus, c'est offrir un point, voire cinq. Préférez une valeur dont vous avez vu passer les trois autres exemplaires.
+- **Comptez les cartes par valeur.** Avec 4 exemplaires seulement, on sait très vite quelles valeurs sont « mortes » et lesquelles restent dangereuses.
+- **Surveillez les suites.** Une carte qui complète une suite sur la table (un 4 posé à côté de 5 et 6) prépare une grosse prise pour l'adversaire qui tiendra le 4 suivant.
+- **Gardez une carte égale à une carte de la table** pour le tour où elle vous rapportera le plus : une prise de suite ou une missa.
+- **La fin de donne compte double** : le dernier preneur ramasse la table. Le donneur, qui joue en dernier, doit garder une carte capable de prendre.
+- **Le bluff est permis.** Annoncer une ronda que l'on n'a pas peut retarder la victoire adverse quand l'issue se joue à un point, au prix d'une pénalité si l'on est démasqué. Contester une annonce est risqué : si l'on se trompe, le camp adverse gagne la partie.
+
+### Variantes
+
+**Partie en 25 points.** Plus courte, pratique pour l'apprentissage.
+
+**Devoir du donneur.** Dans le jeu avancé, la dernière carte du donneur doit prendre : s'il prend avec un Roi, son camp marque 5 points ; s'il ne prend rien, ou s'il joue un As, l'adversaire marque 5 points. Certaines tables appliquent cette règle dès qu'on joue en 41.
+
+**Mains de 4 cartes.** À 4 joueurs, la première distribution donne parfois 4 cartes à chacun sans carte sur la table ; à 2, certaines tables jouent toujours avec 4 cartes. Deux rondas valent alors 2 points ; quatre cartes égales comptent comme deux rondas, pas comme une tringa.
+
+**Paiement en cartes.** Au lieu de jetons, on paie chaque point en prenant des cartes dans le tas de l'adversaire ; le décompte de fin de donne se fait sur le tas final.
+
+**As maître.** Certaines tables font de l'As la meilleure ronda, devant le Roi.
+
+**Barèmes locaux du « taper ».** Selon les régions, le troisième « taper » vaut 6 points et le quatrième 15, ou une ronda cachée coûte 5 points comme une tringa. Fixez le barème avant de commencer.
+
+### Aide-mémoire
+
+- **Cartes :** 40 cartes (sans 8, 9, 10 dans un jeu français) ; suite 1 à 7, Valet, Dame, Roi ; couleurs sans importance.
+- **Donne :** sens inverse des aiguilles d'une montre ; 3 cartes chacun et 4 sur la table (valeurs différentes, pas de suite de 4) ; puis 3 cartes chacun jusqu'à la fin du paquet.
+- **Annonces :** avant sa première carte ; ronda (paire) 1, tringa (brelan) 5 ; la meilleure annonce prend tout ; oubli ou fausse annonce : 1 ou 5 à l'adversaire.
+- **Prise :** obligatoire sur une carte égale ; on prend aussi la suite montante qui suit.
+- **Taper :** prendre la carte qui vient d'être jouée : 1 ; troisième carte égale : 5 ; quatrième : 10.
+- **Missa :** vider la table : 1 (2, 6 ou 11 avec un taper) ; pas avec la toute dernière carte.
+- **Fin de donne :** table au dernier preneur ; 1 point par carte au-delà de 20 (au-delà de 13 à 3 joueurs).
+- **Fin de partie :** 41 points, dès qu'ils sont atteints (25 en partie courte).
+
+### Verdict
+
+La Ronda est un jeu de pêche plus vif que la [[Scopa]] : pas de sommes à calculer, mais des points qui tombent à chaque tour et une tension permanente sur la carte que l'on pose. Elle convient à tous les âges et se joue avec un jeu ordinaire amputé de trois valeurs. Ceux qui aiment le calcul et les combinaisons la trouveront plus légère que la Scopa ; ceux qui aiment la parole, le bluff et les coups de théâtre l'adopteront.
 
 ## Cuarenta
 

@@ -18,26 +18,26 @@ Le [[Le jeu du 24|jeu du 24]] se joue aussi seul, comme un casse-tête de calcul
 carte de l'adversaire peut se déduire. Les grands classiques : [[Piquet]] (le jeu à deux le
 plus riche de la tradition française), [[Gin Rummy]], [[Cribbage]], [[Bézigue]] et
 [[Écarté]]. Pour un style plus vif : [[Crapette]] et [[Speed]]. Venus d'ailleurs :
-[[Scopa]], [[Koi-Koi]], [[Conquian]] et le [[Schnapsen / Sechsundsechzig|Schnapsen]], le grand jeu autrichien. Pour un pur duel de déduction, essayez [[Gops]] ; pour une crapette moderne, [[Spite and Malice]]. En boîte : [[Les Cités perdues]], [[Schotten Totten]]
+[[Scopa]], [[Escoba]], [[Ronda]], [[Koi-Koi]], [[Conquian]] et le [[Schnapsen / Sechsundsechzig|Schnapsen]], le grand jeu autrichien. Pour un pur duel de déduction, essayez [[Gops]] ; pour une crapette moderne, [[Spite and Malice]]. En boîte : [[Les Cités perdues]], [[Schotten Totten]]
 et [[Jaipur]], trois petits chefs-d'œuvre pour deux.
 
 **À trois.** Nombre ingrat pour les jeux d'équipe, mais idéal pour les jeux « un contre
-deux » : [[Skat]], [[Preferans]], [[Dou Dizhu]] et le [[Tarot]], qui marche très bien à trois.
-[[Ninety-Nine]] est un jeu de plis conçu exprès pour trois. Sans enchères : [[Rami]],
+deux » : [[Skat]], [[Preferans]], [[Tysiąc (Mille)|Tysiąc]], [[Dou Dizhu]] et le [[Tarot]], qui marche très bien à trois.
+[[Ninety-Nine]] est un jeu de plis conçu exprès pour trois. Sans enchères : [[Rami]], [[Tongits]],
 [[Machiavelli]] ou [[Golf à 6 cartes]].
 
 **À quatre, en deux équipes.** L'âge d'or des jeux de plis : [[Belote]] et
 [[Belote coinchée]] pour la France, [[Bridge]] pour une vie d'étude, [[Tichu]] pour le
 meilleur mélange de tactique et de rires, [[Jass (Schieber suisse)|Jass]], [[Klaverjas]],
-[[Euchre]], [[Spades]], [[Mus]] et [[Truco]] pour voyager, et le [[Sheng Ji (Tracteur)|Tracteur]], le grand jeu de plis chinois. Côté combinaisons, la [[Canasta]] et
+[[Euchre]], [[Spades]], [[Bid Whist]], [[Tarneeb]], [[Thunee]], [[Mendikot]], [[Mus]] et [[Truco]] pour voyager, et le [[Sheng Ji (Tracteur)|Tracteur]], le grand jeu de plis chinois. Côté combinaisons, la [[Canasta]] et
 le [[Burraco]]. Pour rire : [[Kems]].
 
 **À quatre, chacun pour soi.** [[Barbu]], [[Dame de pique]], [[Rikiki]], [[Tarot]], [[Rami]],
-[[Big Two]], [[Durak]], [[Doppelkopf]] (où les équipes sont secrètes).
+[[Big Two]], [[Tiến lên]], [[Trix]], [[Batak]], [[Pitch]], [[Durak]], [[Doppelkopf]] (où les équipes sont secrètes).
 
 **À cinq ou six.** [[Président]], [[Tarot]] à cinq avec appel du Roi, [[Rikiki]],
 [[Briscola (et Briscola chiamata)|Briscola chiamata]], [[Nerts]], [[Yaniv]], [[Sept]],
-[[Wizard]]. En boîte : [[6 qui prend !]], [[Citadelles]], [[Bang!]], [[Skull]], [[Coup]].
+[[Wizard]], [[Kadi]], [[Spar]]. En boîte : [[6 qui prend !]], [[Citadelles]], [[Bang!]], [[Skull]], [[Coup]].
 
 **Grand groupe (sept et plus).** [[Coucou]], [[Cuillères]], [[Assassin]], [[Menteur]] et
 [[Président]] avec deux paquets, [[Texas Hold'em]] avec des jetons. En boîte : [[Time's Up!]],

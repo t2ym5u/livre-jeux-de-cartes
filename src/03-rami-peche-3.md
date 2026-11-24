@@ -633,3 +633,93 @@ Valeurs : joker 0, As 1, 2 à 10 à leur valeur, figures 10. Chaque joueur reço
 ### Verdict
 
 Un des meilleurs jeux de voyage : un seul paquet, des règles apprises en deux minutes, des parties rapides et une dose de bluff qui déclenche les rires. Les puristes du rami lui trouveront peu de profondeur, mais pour une table de cinq amis en terrasse, il est presque imbattable.
+
+## Tongits
+
+*Autres noms : Tong-its, Tung-it*
+
+- **Famille :** rami (rami à « knock »)
+- **Joueurs :** 3 exactement
+- **Matériel :** 1 jeu de 52 cartes, sans joker ; jetons
+- **Durée d'une partie :** 5 à 10 min par donne
+- **Âge conseillé :** dès 12 ans
+- **Diffusion :** Très répandu aux Philippines et dans la diaspora philippine ; Niche ailleurs
+- **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
+- **Fun :** 4/5 — l'annonce d'un « draw » et la réponse des adversaires tiennent du poker
+- **Challenge :** 3/5 — rami classique, mais le moment du draw et du sapaw se travaille
+
+### En bref
+
+Le Tongits est le rami national des Philippines, pour trois joueurs. On y forme brelans et suites, mais on peut aussi arrêter la donne en annonçant un **draw**, pari que sa main est la plus faible en points, comme au [[Tonk]] américain dont il dérive sans doute. Les adversaires se couchent ou relèvent le défi.
+
+### Histoire et origine
+
+Son origine est mal connue. Sa parenté avec le Tonk, jeu américain des années 1930, laisse penser que des soldats américains l'ont apporté, sans preuve établie. Il est signalé dans le nord de Luçon, notamment chez les Ilocanos, puis dans le Pangasinan sous le nom de Tung-it dans les années 1980, avant de gagner tout l'archipel. Depuis les années 2010, les applications en ligne l'ont répandu chez les travailleurs philippins expatriés.
+
+### But du jeu
+
+Gagner la donne : en plaçant toutes ses cartes (tongits), ou avec le plus faible total de cartes non combinées lors d'un draw ou quand la pioche s'épuise.
+
+### Mise en place
+
+L'as est bas (as-2-3 est une suite, dame-roi-as non). Valeur des cartes restées en main : as 1, 2 à 10 leur valeur, figures 10.
+
+Avant chaque donne, chacun met 2 jetons dans une **cagnotte**. On distribue une à une : **13 cartes au donneur, 12 aux deux autres** ; le reste forme la pioche. Le gagnant d'une donne distribue la suivante.
+
+### Déroulement
+
+Le donneur joue le premier, sans piocher ; on tourne ensuite dans le sens inverse des aiguilles d'une montre. À chaque tour :
+
+1. **Piocher** à la pioche, ou prendre la dernière défausse, seulement si elle complète aussitôt une combinaison qu'on pose.
+2. **Poser** (facultatif) un **brelan**, un **carré** ou une **suite** de 3 cartes ou plus dans la même couleur. Qui a posé au moins une combinaison est **ouvert**. Un carré peut être posé face cachée : il ouvre sans se dévoiler.
+3. **Sapaw** (facultatif) : ajouter des cartes à n'importe quelle combinaison posée, la sienne ou celle d'un adversaire.
+4. **Défausser** une carte.
+
+**Fins de donne :**
+
+- **Tongits :** un joueur a placé toutes ses cartes en combinaisons et en sapaw ; il gagne.
+- **Draw :** au début de son tour, avant de piocher, un joueur ouvert annonce « draw ». C'est interdit si un adversaire a fait un sapaw sur ses combinaisons depuis son dernier tour, ou s'il en a fait un lui-même sur les siennes au tour précédent. Chaque adversaire ouvert se couche ou relève (challenge) ; un joueur non ouvert est couché d'office. Si tous se couchent, l'annonceur gagne ; sinon, le plus petit total de cartes non combinées gagne, et l'égalité profite au challenger.
+- **Pioche épuisée :** après le tour de qui a pris la dernière carte, le plus petit total parmi les joueurs ouverts gagne ; à égalité, celui qui a pris la dernière carte, sinon le joueur à sa droite.
+
+Qui n'a rien posé en fin de donne est **brûlé** (sunog) et perd d'office.
+
+### Décompte des points
+
+Chaque perdant paie au gagnant :
+
+- 1 jeton pour la donne ;
+- 1 jeton par as du gagnant (en main ou dans ses propres combinaisons) ;
+- 3 jetons par carré secret du gagnant (caché ou face cachée) ;
+- 3 jetons au lieu de 1 pour un tongits ou un draw gagné après challenge ;
+- 1 jeton de plus si le perdant est brûlé.
+
+La cagnotte revient à qui gagne deux donnes d'affilée.
+
+### Conseils de stratégie
+
+- **Ouvrez tôt :** rester fermé expose à être brûlé et interdit le draw.
+- **Videz les figures isolées :** un petit total est votre meilleure défense.
+- **Le sapaw est une arme :** une carte ajoutée à la combinaison d'un adversaire prêt à annoncer l'en empêche au tour suivant.
+- **Relevez avec discernement :** l'égalité vous profite, mais un challenge perdu coûte cher.
+
+### Variantes
+
+**Paiements réduits.** 2 jetons au lieu de 3 pour le carré secret, le tongits et le draw contesté.
+
+**Suite longue.** Certains groupes paient 3 jetons pour une suite de cinq cartes ou plus du gagnant.
+
+**Avec jokers.** Les applications proposent un mode à deux jokers, aux paiements propres.
+
+### Aide-mémoire
+
+- **Donne :** 3 joueurs, 52 cartes ; 13 au donneur, 12 aux autres ; 2 jetons chacun à la cagnotte.
+- **Tour :** piocher (défausse seulement pour poser aussitôt), poser, sapaw, défausser.
+- **Combinaisons :** brelan, carré (posable face cachée), suite de 3+ de même couleur ; as bas.
+- **Valeurs :** as 1, 2 à 10 leur valeur, figures 10.
+- **Draw :** joueur ouvert, avant de piocher, sans sapaw subi ; égalité au challenger.
+- **Fin :** tongits, draw, pioche épuisée ; non ouvert = brûlé.
+- **Paiements :** 1, +1 par as, +3 par carré secret, 3 pour tongits ou draw contesté, +1 si brûlé.
+
+### Verdict
+
+Le Tongits est un excellent rami à trois, nerveux, qui ajoute au [[Rami]] un vrai jeu de bluff grâce au draw et au sapaw. Il convient parfaitement à un trio qui aime jouer quelques jetons. Ses limites : trois joueurs exactement, et des barèmes qui changent d'une table à l'autre.

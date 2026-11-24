@@ -195,6 +195,96 @@ Le plus souvent, on ne compte pas : chaque manche a un gagnant. Pour une partie 
 
 Un jeu d'enfance que des millions d'Allemands connaissent par cœur. Plus court et un peu plus serré que le Huit américain grâce au petit paquet, il a les mêmes qualités (simplicité, rythme) et les mêmes limites (forte part de chance). C'est un bon moyen de profiter d'un jeu de 32 cartes de belote quand les enfants sont trop jeunes pour les jeux de plis.
 
+## Kadi
+
+*Autres noms : Niko Kadi*
+
+- **Famille :** jeu de défausse
+- **Joueurs :** 2 à 5 (idéal : 3 ou 4)
+- **Matériel :** 1 jeu de 52 cartes et 2 jokers (54 cartes)
+- **Durée d'une partie :** 5 à 15 min par manche
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Régional (très répandu au Kenya ; joué ailleurs en Afrique de l'Est)
+- **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
+- **Fun :** 4/5 — contre-attaques en chaîne, annonces criées et fins de manche à suspense
+- **Challenge :** 3/5 — la règle de sortie oblige à préparer sa dernière main, ce qui manque au Huit américain
+
+### En bref
+
+Le Kadi est le grand jeu de défausse du Kenya, cousin du [[Huit américain]] : on pose une carte de même couleur ou de même valeur, et les cartes spéciales font piocher, sauter un tour ou inverser le sens. Sa particularité est la sortie : on ne finit qu'avec certaines cartes, en un seul coup, après avoir prévenu la table au tour précédent par **« Niko kadi ! »** (*niko* signifie « je suis » en swahili, *kadi* vient de l'anglais *card* : « je suis à la carte »).
+
+### Histoire et origine
+
+Aucune source fiable ne retrace l'origine du Kadi. Il appartient à la famille des jeux « même couleur ou même valeur », avec le Huit américain, le [[Mau-Mau]] et le Switch britannique ; la présence anglaise en Afrique de l'Est rend probable une filiation, sans que rien ne la prouve. On y joue partout au Kenya, en famille et entre amis, et de nombreuses applications l'ont adapté. L'expression « Niko kadi » est passée dans la langue courante : on l'a vue reprise pour dire qu'on est inscrit sur les listes électorales, c'est-à-dire qu'on a sa carte d'électeur.
+
+Il n'existe **pas de règle officielle**. La version ci-dessous recoupe les règles écrites les plus citées ; les points où elles divergent sont signalés.
+
+### But du jeu
+
+Être le premier à se débarrasser de toutes ses cartes, par un coup de sortie valide et annoncé.
+
+### Mise en place
+
+On utilise 54 cartes. Seuls comptent la couleur, la valeur et le rôle des cartes :
+
+- **Pénalité :** 2 (fait piocher 2 cartes), 3 (3 cartes), joker (5 cartes) ;
+- **Question :** Dame et 8 ;
+- **Saut :** Valet ;
+- **Retour :** Roi ;
+- **Changement de couleur :** As ;
+- **Réponse :** 4, 5, 6, 7, 9 et 10.
+
+Le donneur distribue **4 cartes** à chacun (3 dans certaines familles). Le reste forme la pioche. On retourne la carte du dessus pour lancer le talon ; si c'est une carte spéciale, on la remet dans le paquet et on en retourne une autre.
+
+### Déroulement
+
+1. Le voisin du donneur commence. On pose une carte de **même couleur ou de même valeur** que celle du talon. Selon la plupart des règles, on peut poser en une fois plusieurs cartes qui s'enchaînent, par exemple de même valeur.
+2. Si l'on ne peut ou ne veut pas jouer, on pioche une carte et le tour passe. Une carte posée à tort coûte une carte de pénalité.
+3. **Pénalités.** Après un 2, un 3 ou un joker, le suivant pioche 2, 3 ou 5 cartes, sauf s'il **contre** avec une carte de pénalité de même valeur (la pénalité s'additionne et passe au suivant) ou avec un **As**, qui l'annule.
+4. **Questions.** Après une Dame ou un 8, il faut aussitôt poser une carte réponse qui s'y accorde (en général de même couleur). Sans réponse, on pioche.
+5. **Valet.** Le suivant saute son tour, sauf s'il pose lui-même un Valet, qui renvoie l'effet plus loin.
+6. **Roi.** Le sens du jeu s'inverse ; un autre Roi peut le rétablir.
+7. **As.** Il se pose sur n'importe quelle carte et l'on demande la couleur qu'on veut.
+8. **Niko kadi.** Qui pourra sortir au tour suivant doit l'annoncer à la fin de son tour. Sans cette annonce, il ne peut pas sortir.
+9. **Sortir.** On pose **toutes ses cartes restantes en un seul coup**, en finissant par une carte réponse (une question suivie de sa réponse est acceptée). On ne sort jamais sur une carte de pénalité, un Valet, un Roi, un As ou un joker.
+10. Pioche vide : on garde la carte du dessus du talon et l'on mélange le reste.
+
+### Décompte des points
+
+Le Kadi se joue le plus souvent sans score : le premier sorti gagne la manche. Les règles écrites ne donnent pas de barème ; pour tenir un score, on peut compter les manches gagnées ou emprunter celui du Huit américain.
+
+### Conseils de stratégie
+
+- **Préparez la sortie.** Une main de cartes spéciales ne gagne pas : gardez une ou deux cartes réponse pour finir.
+- **Vérifiez à chaque fin de tour** si vous pouvez sortir au suivant : oublier « Niko kadi » ruine une main gagnante, mais l'annoncer attire les attaques.
+- **Gardez un As ou un 2** pour frapper le joueur qui vient d'annoncer.
+- **Ne gardez pas une question sans réponse** : elle vous oblige à piocher.
+- **Comptez les jokers** : une fois les deux tombés, la menace d'une pioche de cinq disparaît.
+
+### Variantes
+
+**Valet de pénalité.** Dans certaines régions, le Valet fait piocher 5 cartes au lieu de faire sauter un tour.
+
+**As de pique.** Certaines versions en font une carte plus puissante que les autres As ; son pouvoir exact varie.
+
+**As réponse.** Certaines règles comptent l'As parmi les cartes réponse et permettent de sortir avec lui.
+
+**Annonce à la dernière carte.** Certaines versions remplacent « Niko kadi » par l'obligation de dire « Kadi » quand il ne reste qu'une carte, comme le « Carte ! » du Huit américain.
+
+### Aide-mémoire
+
+- **Cartes :** 54 (52 et 2 jokers) ; 4 cartes chacun (parfois 3) ; carte retournée jamais spéciale.
+- **Jouer :** même couleur ou même valeur ; sinon piocher une carte.
+- **Pénalités :** 2, 3, joker font piocher 2, 3, 5 ; contre par la même valeur (cumul) ou par un As.
+- **Questions :** Dame et 8 ; répondre aussitôt (4, 5, 6, 7, 9, 10), sinon piocher.
+- **Spéciales :** Valet fait sauter le suivant ; Roi inverse le sens ; As change la couleur.
+- **Niko kadi :** à annoncer à la fin du tour qui précède la sortie.
+- **Sortie :** toutes ses cartes en un coup, finissant par une carte réponse.
+
+### Verdict
+
+Le Kadi plaira à ceux qui aiment le Huit américain mais le trouvent trop simple : l'obligation d'annoncer et de sortir avec la bonne carte ajoute de la planification et beaucoup de tension en fin de manche. Il se joue vite, de 2 à 5, avec un jeu ordinaire. Son défaut est l'absence de règle commune : fixez le rôle des cartes spéciales avant la première donne.
+
 ## Sept
 
 *Autres noms : Sevens, Domino, Card Dominoes, Fan Tan, Parliament (Grande-Bretagne), le Sept de carreau*

@@ -251,7 +251,7 @@ Chaque perdant paie au gagnant un point par carte restante (jusqu'à 9 cartes), 
 
 **Big Two à 3** : on donne 17 cartes chacun ; la 52e est posée face visible et revient au détenteur du 3 de carreau.
 
-**Tiến lên** (Vietnam) : sans mains de cinq cartes, mais avec des suites de toute longueur et des « bombes » (carré, suites de paires) qui coupent les 2.
+**[[Tiến lên]]** (Vietnam, voir sa fiche) : sans mains de cinq cartes, mais avec des suites de toute longueur et des « bombes » (carré, suites de paires) qui coupent les 2.
 
 ### Aide-mémoire
 
@@ -266,6 +266,94 @@ Chaque perdant paie au gagnant un point par carte restante (jusqu'à 9 cartes), 
 ### Verdict
 
 Le Big Two est l'un des jeux de grimpe les plus équilibrés : chacun a treize cartes, il n'y a pas d'échange de cartes ni de hiérarchie, et la qualité de la planification fait la différence sur plusieurs manches. Ceux qui connaissent le poker en adopteront immédiatement le vocabulaire. Il lui manque l'aspect social du Président, mais pas grand-chose d'autre.
+
+## Tiến lên
+
+*Autres noms : Tien len miền Nam (« du Sud »), Thirteen, Viet Cong ou VC (aux États-Unis), Killer*
+
+- **Famille :** défausse (jeu de grimpe)
+- **Joueurs :** 2 à 4 (idéal : 4, chacun pour soi)
+- **Matériel :** 1 jeu de 52 cartes, sans joker ; jetons pour les pénalités
+- **Durée d'une partie :** 5 à 10 min par donne
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Très répandu au Vietnam et dans la diaspora vietnamienne ; Niche ailleurs
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 5/5 — couper un 2 adverse avec une bombe déclenche toujours un cri autour de la table
+- **Challenge :** 4/5 — découper sa main et choisir le moment de passer demandent du métier
+
+### En bref
+
+Le Tiến lên (« en avant ! ») est le grand jeu de cartes vietnamien. Comme au [[Big Two]], chacun reçoit treize cartes et tente de s'en débarrasser en surenchérissant, le 2 étant la plus forte carte. Mais pas de mains de poker : on joue des suites de toute longueur et, surtout, des **bombes** qui « coupent » (chặt) les 2.
+
+### Histoire et origine
+
+Le jeu appartient à la famille des jeux de grimpe du sud de la Chine ; un ancêtre chinois, le *Tá T'ín Kau*, est décrit dès la fin du XIXe siècle. Au Vietnam, on le dit souvent jeu national : on y joue en famille, surtout pendant le Têt, pour de petites mises. La forme décrite ici est celle du Sud (miền Nam), la plus répandue. Les réfugiés l'ont emporté aux États-Unis après 1975, où il circule sous les noms de Thirteen ou Viet Cong. Les applications mobiles ont figé certains usages que les tables familiales appliquent plus librement.
+
+### But du jeu
+
+Se débarrasser de toutes ses cartes avant les autres, et surtout ne pas rester le dernier avec des cartes en main.
+
+### Mise en place
+
+Ordre des valeurs : 3, 4… 10, valet, dame, roi, as, **2** (« heo », le cochon). Ordre des couleurs, du plus faible au plus fort : **pique, trèfle, carreau, cœur**. Le 3 de pique est la plus petite carte, le 2 de cœur la plus grande ; la valeur prime toujours sur la couleur.
+
+Chacun reçoit **13 cartes** ; à deux ou trois, le reste est écarté sans être regardé (certaines tables donnent 17 cartes à trois). Le perdant de la donne précédente distribue.
+
+### Déroulement
+
+1. **Entame :** à la première donne, le détenteur du 3 de pique commence et doit l'inclure dans sa combinaison (s'il n'a pas été distribué, c'est la plus petite carte qui ouvre) ; ensuite, le gagnant précédent entame librement.
+2. **Combinaisons :** carte seule ; paire ; brelan ; carré (tứ quý) ; **suite** d'au moins trois valeurs consécutives, couleurs mélangées, sans 2 (3 à as au plus) ; **suite de paires** (đôi thông) d'au moins trois paires consécutives, comme 5-5-6-6-7-7.
+3. **Surenchérir :** on joue une combinaison de même type et de même longueur, plus haute (on compare la plus haute carte, valeur puis couleur), ou on passe.
+4. **Passer** exclut jusqu'à la prochaine entame, sauf pour placer une bombe.
+5. Quand tous les autres ont passé, le dernier à avoir joué ramasse et entame ; s'il n'a plus de cartes, la main passe au suivant.
+6. **Bombes (chặt).** Elles ne battent que des 2 ou d'autres bombes :
+   - un carré ou trois paires consécutives coupent un 2 seul ;
+   - un carré ou quatre paires consécutives coupent une paire de 2 ;
+   - quatre paires consécutives coupent aussi un carré ou trois paires consécutives ;
+   - une bombe plus haute du même type coupe une bombe (« chặt chồng ») ;
+   - un joueur qui a passé peut couper ; beaucoup de tables autorisent même quatre paires consécutives hors de son tour.
+   Selon l'usage courant, le joueur coupé paie une pénalité au coupeur, plus forte pour un 2 rouge que pour un 2 noir ; en cas de chặt chồng, c'est le dernier coupé qui paie le tout. Les montants varient.
+7. **Victoire immédiate (tới trắng).** Celui qui reçoit l'une de ces mains l'annonce avant de jouer et gagne la donne : les **quatre 2** ; la **suite dragon** (sảnh rồng), du 3 à l'as ; **six paires** quelconques. Beaucoup de tables ajoutent cinq paires consécutives et, à la première donne, les quatre 3 : convenez de la liste.
+
+### Décompte des points
+
+**Décompte des cartes (đếm lá)**, très courant : la donne s'arrête dès qu'un joueur sort ; chacun lui paie une unité par carte restante. Qui n'a encore rien posé est **cóng** (« gelé ») et paie une pénalité plus lourde, souvent au moins le prix des treize cartes.
+
+**Classement (nhất, nhì, ba, bét)** : on joue jusqu'au bout ; le premier sorti gagne le plus, le dernier perd le plus ; aux États-Unis, souvent, seul le dernier paie.
+
+Dans les deux cas, finir avec des 2 en main, c'est **thối heo** (« le cochon pourrit ») : pénalité par 2 restant, plus forte pour les rouges. Certaines tables pénalisent aussi les bombes restées en main.
+
+### Conseils de stratégie
+
+- Découpez votre main dès la donne : une longue suite évacue cinq ou six petites cartes d'un coup ; chaque carte isolée coûte un tour.
+- Gardez vos 2 pour reprendre la main au moment décisif, mais sans risquer le thối.
+- Une bombe en réserve rapporte une pénalité et redonne l'entame.
+- Avant de jouer un 2 seul, demandez-vous qui peut encore tenir une bombe : les cartes déjà tombées le disent souvent.
+- Passer exclut du tour : ne passez pas par simple prudence face à une suite qui vous gêne.
+- Contre un adversaire à une ou deux cartes, entamez en paires ou en suites.
+
+### Variantes
+
+**Tiến lên du Nord (miền Bắc).** Selon les descriptions courantes, il faut suivre dans la même couleur et les suites sont d'une seule couleur ; les détails varient selon les régions.
+
+**Viet Cong américain.** Les quatre 2 gagnent d'office ; il faut cinq paires consécutives pour couper une paire de 2, sept pour trois 2 ; échange de cartes facultatif.
+
+**Échange de cartes.** Comme au Président, le perdant donne ses deux meilleures cartes au gagnant, qui lui en rend deux.
+
+### Aide-mémoire
+
+- **Cartes :** 52 ; ordre 3 … roi, as, 2 ; couleurs pique < trèfle < carreau < cœur.
+- **Donne :** 13 cartes chacun ; le perdant donne.
+- **Entame :** 1re donne, 3 de pique inclus ; ensuite, le gagnant précédent.
+- **Combinaisons :** seule, paire, brelan, carré, suite de 3+ sans 2, suite de 3+ paires ; même type et longueur, plus haut.
+- **Passer :** exclu jusqu'à la prochaine entame, sauf pour couper.
+- **Bombes :** carré ou 3 paires consécutives sur un 2 ; carré ou 4 paires consécutives sur une paire de 2 ; bombe plus haute du même type sur une bombe.
+- **Tới trắng :** quatre 2, suite 3 à as, six paires (autres selon les tables).
+- **Pénalités :** une unité par carte restante ; cóng et thối heo plus lourds ; le coupé paie le coupeur.
+
+### Verdict
+
+Le Tiến lên est peut-être le plus vif des jeux de grimpe : pas de main de poker à retenir, des tours rapides, et la menace permanente d'une bombe sur un 2 qu'on croyait imparable. Idéal pour quatre amis avec quelques jetons. Son défaut : le foisonnement des usages locaux ; fixez bombes, victoires immédiates et barème avant la première donne.
 
 ## Dou Dizhu
 

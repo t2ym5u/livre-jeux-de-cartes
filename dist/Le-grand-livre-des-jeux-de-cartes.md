@@ -214,26 +214,26 @@ Le [jeu du 24](#jeu-le-jeu-du-24) se joue aussi seul, comme un casse-tête de ca
 carte de l'adversaire peut se déduire. Les grands classiques : [Piquet](#jeu-piquet) (le jeu à deux le
 plus riche de la tradition française), [Gin Rummy](#jeu-gin-rummy), [Cribbage](#jeu-cribbage), [Bézigue](#jeu-bezigue) et
 [Écarté](#jeu-ecarte). Pour un style plus vif : [Crapette](#jeu-crapette) et [Speed](#jeu-speed). Venus d'ailleurs :
-[Scopa](#jeu-scopa), [Koi-Koi](#jeu-koi-koi), [Conquian](#jeu-conquian) et le [Schnapsen](#jeu-schnapsen-sechsundsechzig), le grand jeu autrichien. Pour un pur duel de déduction, essayez [Gops](#jeu-gops) ; pour une crapette moderne, [Spite and Malice](#jeu-spite-and-malice). En boîte : [Les Cités perdues](#jeu-les-cites-perdues), [Schotten Totten](#jeu-schotten-totten)
+[Scopa](#jeu-scopa), [Escoba](#jeu-escoba), [Ronda](#jeu-ronda), [Koi-Koi](#jeu-koi-koi), [Conquian](#jeu-conquian) et le [Schnapsen](#jeu-schnapsen-sechsundsechzig), le grand jeu autrichien. Pour un pur duel de déduction, essayez [Gops](#jeu-gops) ; pour une crapette moderne, [Spite and Malice](#jeu-spite-and-malice). En boîte : [Les Cités perdues](#jeu-les-cites-perdues), [Schotten Totten](#jeu-schotten-totten)
 et [Jaipur](#jeu-jaipur), trois petits chefs-d'œuvre pour deux.
 
 **À trois.** Nombre ingrat pour les jeux d'équipe, mais idéal pour les jeux « un contre
-deux » : [Skat](#jeu-skat), [Preferans](#jeu-preferans), [Dou Dizhu](#jeu-dou-dizhu) et le [Tarot](#jeu-tarot), qui marche très bien à trois.
-[Ninety-Nine](#jeu-ninety-nine) est un jeu de plis conçu exprès pour trois. Sans enchères : [Rami](#jeu-rami),
+deux » : [Skat](#jeu-skat), [Preferans](#jeu-preferans), [Tysiąc](#jeu-tysiac-mille), [Dou Dizhu](#jeu-dou-dizhu) et le [Tarot](#jeu-tarot), qui marche très bien à trois.
+[Ninety-Nine](#jeu-ninety-nine) est un jeu de plis conçu exprès pour trois. Sans enchères : [Rami](#jeu-rami), [Tongits](#jeu-tongits),
 [Machiavelli](#jeu-machiavelli) ou [Golf à 6 cartes](#jeu-golf-a-6-cartes).
 
 **À quatre, en deux équipes.** L'âge d'or des jeux de plis : [Belote](#jeu-belote) et
 [Belote coinchée](#jeu-belote-coinchee) pour la France, [Bridge](#jeu-bridge) pour une vie d'étude, [Tichu](#jeu-tichu) pour le
 meilleur mélange de tactique et de rires, [Jass](#jeu-jass-schieber-suisse), [Klaverjas](#jeu-klaverjas),
-[Euchre](#jeu-euchre), [Spades](#jeu-spades), [Mus](#jeu-mus) et [Truco](#jeu-truco) pour voyager, et le [Tracteur](#jeu-sheng-ji-tracteur), le grand jeu de plis chinois. Côté combinaisons, la [Canasta](#jeu-canasta) et
+[Euchre](#jeu-euchre), [Spades](#jeu-spades), [Bid Whist](#jeu-bid-whist), [Tarneeb](#jeu-tarneeb), [Thunee](#jeu-thunee), [Mendikot](#jeu-mendikot), [Mus](#jeu-mus) et [Truco](#jeu-truco) pour voyager, et le [Tracteur](#jeu-sheng-ji-tracteur), le grand jeu de plis chinois. Côté combinaisons, la [Canasta](#jeu-canasta) et
 le [Burraco](#jeu-burraco). Pour rire : [Kems](#jeu-kems).
 
 **À quatre, chacun pour soi.** [Barbu](#jeu-barbu), [Dame de pique](#jeu-dame-de-pique), [Rikiki](#jeu-rikiki), [Tarot](#jeu-tarot), [Rami](#jeu-rami),
-[Big Two](#jeu-big-two), [Durak](#jeu-durak), [Doppelkopf](#jeu-doppelkopf) (où les équipes sont secrètes).
+[Big Two](#jeu-big-two), [Tiến lên](#jeu-tien-len), [Trix](#jeu-trix), [Batak](#jeu-batak), [Pitch](#jeu-pitch), [Durak](#jeu-durak), [Doppelkopf](#jeu-doppelkopf) (où les équipes sont secrètes).
 
 **À cinq ou six.** [Président](#jeu-president), [Tarot](#jeu-tarot) à cinq avec appel du Roi, [Rikiki](#jeu-rikiki),
 [Briscola chiamata](#jeu-briscola-et-briscola-chiamata), [Nerts](#jeu-nerts), [Yaniv](#jeu-yaniv), [Sept](#jeu-sept),
-[Wizard](#jeu-wizard). En boîte : [6 qui prend !](#jeu-6-qui-prend), [Citadelles](#jeu-citadelles), [Bang!](#jeu-bang), [Skull](#jeu-skull), [Coup](#jeu-coup).
+[Wizard](#jeu-wizard), [Kadi](#jeu-kadi), [Spar](#jeu-spar). En boîte : [6 qui prend !](#jeu-6-qui-prend), [Citadelles](#jeu-citadelles), [Bang!](#jeu-bang), [Skull](#jeu-skull), [Coup](#jeu-coup).
 
 **Grand groupe (sept et plus).** [Coucou](#jeu-coucou), [Cuillères](#jeu-cuilleres), [Assassin](#jeu-assassin), [Menteur](#jeu-menteur) et
 [Président](#jeu-president) avec deux paquets, [Texas Hold'em](#jeu-texas-hold-em) avec des jetons. En boîte : [Time's Up!](#jeu-time-s-up),
@@ -4120,6 +4120,782 @@ Il n'y a pas de points : on gagne ou l'on perd la mission. Le livret garde trac
 
 The Crew est une vraie révolution du jeu de plis : coopératif, très facile à expliquer, il transmet la logique du Bridge (lire les cartes du partenaire) à des joueurs qui n'ont jamais touché à une enchère. Les joueurs qui aiment la compétition directe le trouveront peut-être trop sage, et les campagnes demandent une table régulière. Pour une famille ou un groupe d'amis, c'est l'un des meilleurs jeux de cartes modernes.
 
+## Pitch {#jeu-pitch}
+*Autres noms : Auction Pitch, Setback, High-Low-Jack, Cutthroat Pitch*
+
+- **Famille :** jeu de plis à enchères (famille de l'All Fours)
+- **Joueurs :** 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2)
+- **Matériel :** 1 jeu de 52 cartes ; bloc et crayon, ou jetons
+- **Durée d'une partie :** 15 à 30 min en 7 ou 11 points ; 45 min en 21 points
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Répandu aux États-Unis, surtout dans le Midwest et en Nouvelle-Angleterre ; rare en France
+- **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
+- **Fun :** 4/5 — donnes très courtes, enchères vives, retournements de score
+- **Challenge :** 3/5 — peu de cartes, mais savoir chasser le valet et le point de « jeu » demande du flair
+
+*Aller à l'[aide-mémoire](#memo-pitch).*
+
+### En bref
+Six cartes chacun et quatre points à se disputer à chaque donne : le plus haut atout, le plus bas, le valet d'atout et le « jeu ». Le meilleur enchérisseur annonce combien de ces points il prendra, puis joue la première carte, dont la couleur devient l'atout. S'il échoue, il recule de la valeur de son enchère. Un jeu de café rapide, nerveux et très américain.
+
+### Histoire et origine
+Le Pitch descend de l'All Fours, jeu de taverne anglais connu au XVIIe siècle et toujours joué dans certains pubs, qui comptait déjà les quatre points High, Low, Jack et Game. Émigré en Amérique, l'All Fours a donné au XIXe siècle une forme où l'atout est fixé par la première carte jouée (« pitchée »), puis, vers le milieu du siècle, la version à enchères, l'Auction Pitch, aussi appelée Setback. Il en existe aujourd'hui des dizaines de formes locales, avec jokers ou points supplémentaires, et des descendants comme le Pedro et le Cinch.
+
+### But du jeu
+Atteindre le premier **7 points** (11 selon beaucoup de tables, 21 en équipes). À chaque donne, on cherche à prendre les points mis en jeu, et le preneur doit réaliser son enchère sous peine de reculer.
+
+### Mise en place
+Jeu de 52 cartes ; l'as est la plus forte carte, le 2 la plus faible. Le donneur distribue **6 cartes** à chacun, **3 par 3**. Le reste du paquet ne sert pas. La donne passe à gauche.
+
+**Les quatre points de la donne (1 point chacun) :**
+
+- **High** (le haut) : au joueur à qui a été distribué le plus haut atout en jeu ;
+- **Low** (le bas) : au joueur à qui a été distribué le plus bas atout en jeu ;
+- **Jack** (le valet) : au joueur qui ramasse le valet d'atout dans ses plis ; s'il n'a pas été distribué, personne ne le marque ;
+- **Game** (le jeu) : au joueur dont les plis valent le plus, en comptant as 4, roi 3, dame 2, valet 1, 10 pour 10 ; à égalité, personne ne le marque.
+
+### Déroulement
+1. **Enchères.** En commençant à gauche du donneur, chacun parle une fois : il passe ou annonce plus haut que l'enchère précédente, de 1 à 4 (beaucoup de tables commencent à 2). L'enchère de 4 qui vise en plus tous les plis s'appelle **smudge** (voir plus bas). Si tout le monde passe, le donneur doit enchérir au minimum, ou l'on redistribue selon les tables.
+2. **Le donneur peut voler l'enchère** dans de nombreuses tables : en dernier, il prend le contrat en égalant simplement la plus haute annonce.
+3. **L'entame fixe l'atout.** Le preneur, appelé *pitcher*, joue la première carte : sa couleur devient l'atout. Il ne peut pas changer d'avis.
+4. **Le jeu.** Il faut **fournir** la couleur demandée **ou couper** : on a le droit de couper même si l'on a la couleur. Sans la couleur, on joue ce qu'on veut. Le plus fort atout, ou à défaut la plus forte carte de la couleur demandée, gagne le pli ; son gagnant entame le suivant. On joue les six plis.
+
+### Décompte des points
+- Chaque joueur marque les points qu'il a pris (High, Low, Jack, Game).
+- **Le preneur** qui atteint son enchère marque tous les points qu'il a pris. S'il échoue, il **recule** (*set back*) de la valeur de son enchère, et peut descendre sous zéro : on dit qu'il est « dans le trou ».
+- **Smudge.** Le preneur qui annonce smudge et prend les quatre points en faisant les six plis gagne la partie d'un coup, sauf s'il est dans le trou (il marque alors 4). Raté, il recule comme une enchère de 4.
+- **Ordre de décompte.** Si plusieurs joueurs atteignent le but sur la même donne, on compte d'abord les points du preneur : s'il y arrive, il gagne. Sinon on compte dans l'ordre High, Low, Jack, Game.
+
+### Conseils de stratégie
+- **Enchérissez sur vos atouts, pas sur vos honneurs.** Un as avec deux ou trois cartes de sa couleur, dont le valet, vaut souvent 3. Des as dispersés valent peu : un seul compte comme atout.
+- **Le Low est le point le plus sûr** dans la règle classique : un 2 en main est acquis dès qu'il devient atout, quoi qu'il arrive au pli.
+- **Entamez haut.** Le preneur ouvre souvent avec son as d'atout pour s'assurer High et faire tomber le valet ou les 10 adverses.
+- **Chassez les 10.** Le point Game se joue presque toujours sur les 10, qui valent autant que tous les honneurs réunis. Gardez les vôtres pour un pli sûr et coupez ceux des autres.
+- **En défense, liguez-vous contre le preneur** quand il approche du but : un recul de 3 ou 4 points change la partie.
+- **Surveillez le score.** Près de la fin, une petite enchère sûre vaut mieux qu'une grosse enchère risquée, car seul le preneur peut finir en priorité.
+
+### Variantes
+**Setback en équipes.** Quatre joueurs en deux équipes face à face, enchères de 2 à 4 ou smudge (qui vaut alors 5 et exige les quatre points et les six plis). Le donneur peut voler l'enchère et doit prendre à 2 si tout le monde passe. Partie en 21 points, qu'on ne peut gagner qu'en réussissant son enchère.
+
+**Low au preneur du pli.** Dans beaucoup de régions, le point Low va à qui ramasse le plus bas atout, et non à qui l'avait reçu : le 2 se défend alors comme le valet.
+
+**Pitch à dix points.** Avec deux jokers et le valet de même couleur que l'atout (off-jack), qui deviennent des atouts et des points supplémentaires ; on reçoit 9 cartes, puis chacun écarte pour revenir à 6. Très joué dans le Midwest, notamment dans l'Oklahoma.
+
+**Pitch avec écart.** Après le choix de l'atout, chacun écarte ses cartes hors atout et recomplète sa main à 6 dans le talon.
+
+**Smear.** Variante à trois points supplémentaires, jouée surtout dans le Midwest (Iowa, Minnesota, Wisconsin), avec ses propres règles d'enchères.
+
+### Aide-mémoire {#memo-pitch}
+- **Cartes :** 52 cartes, as fort ; pour le Game : 10 vaut 10, A 4, R 3, D 2, V 1.
+- **Donne :** 6 cartes chacun, 3 par 3 ; le reste est inutilisé.
+- **Enchères :** un tour, de 1 (ou 2) à 4, ou smudge ; le donneur peut voler en égalant.
+- **Atout :** la couleur de la première carte jouée par le preneur.
+- **Obligations :** fournir ou couper (couper est toujours permis) ; sans la couleur, libre.
+- **Points :** High et Low à qui les a reçus, Jack à qui le ramasse, Game au plus de points ; 1 chacun.
+- **Preneur :** réussi, il marque ses points ; chuté, il recule de son enchère.
+- **Fin de partie :** 7 points (ou 11, ou 21 en équipes) ; le preneur compte en premier, puis High, Low, Jack, Game.
+
+### Verdict
+Le Pitch est un jeu de comptoir dans le meilleur sens du terme : on l'apprend en cinq minutes, une donne dure à peine plus, et l'on enchaîne les parties en se chambrant. Il plaira à ceux qui aiment les enchères franches et le hasard assumé, et fera un bon pont vers l'[Euchre](#jeu-euchre) ou le [Spades](#jeu-spades). Les joueurs de Belote ou de Bridge le trouveront un peu court : avec six cartes, le talent compte, mais la distribution décide souvent.
+
+## Bid Whist {#jeu-bid-whist}
+*Autres noms : Bid, Rise and Fly (à plus de quatre joueurs)*
+
+- **Famille :** jeu de plis à enchères (famille du Whist)
+- **Joueurs :** 4, en deux équipes de 2
+- **Matériel :** 1 jeu de 52 cartes et 2 jokers distincts (un grand et un petit) ; bloc et crayon
+- **Durée d'une partie :** 20 à 40 min (7 points)
+- **Âge conseillé :** dès 12 ans
+- **Diffusion :** Répandu aux États-Unis, surtout dans la communauté afro-américaine et dans l'armée ; rare ailleurs
+- **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
+- **Fun :** 5/5 — un jeu de tablée, bavard et passionné, où chaque enchère se défend avec panache
+- **Challenge :** 4/5 — choisir entre atout, sans-atout, « uptown » et « downtown » demande une vraie lecture de sa main
+
+*Aller à l'[aide-mémoire](#memo-bid-whist).*
+
+### En bref
+Le [Whist](#jeu-whist) avec des enchères, un talon de six cartes, deux jokers et une invention géniale : on peut jouer **uptown**, où les cartes hautes gagnent, ou **downtown**, où ce sont les basses. Une même main peut donc être excellente ou catastrophique selon le sens choisi. On joue en équipes, en 7 points, et une équipe qui chute recule.
+
+### Histoire et origine
+Le Bid Whist est né aux États-Unis, sans doute dans la seconde moitié du XIXe siècle, en ajoutant au vieux Whist anglais des enchères et un talon. Son histoire est surtout orale. Il est devenu au XXe siècle un jeu emblématique de la communauté afro-américaine : on attribue souvent sa diffusion aux porteurs des wagons-lits Pullman, qui y jouaient pendant leurs escales et l'ont fait connaître d'une ville à l'autre, puis aux migrations vers les villes du Nord. Il reste très joué dans les familles, les réunions de quartier, les associations d'anciens élèves et l'armée, avec ses tournois, ses clubs et un vocabulaire haut en couleur. Le Spades, plus simple, en est un proche cousin.
+
+### But du jeu
+Être la première équipe à atteindre **7 points**. On perd aussi la partie si l'on tombe à **moins 7**. Les points se gagnent en réalisant son enchère : chaque pli (*book*) au-delà de six rapporte un point.
+
+### Mise en place
+Paquet de 54 cartes : les 52 cartes et deux jokers, le **grand joker** et le **petit joker**. Les partenaires sont face à face.
+
+**Distribution :** une carte à la fois, **12 cartes** par joueur. Pendant la donne, le donneur forme un talon (*kitty*) de **6 cartes** face cachée, en y glissant des cartes quand il veut, mais ni parmi les quatre premières ni parmi les quatre dernières. La donne passe à gauche.
+
+**Ordre des cartes :**
+
+- **Uptown** : à l'atout, grand joker, petit joker, as, roi, dame, valet, 10… jusqu'au 2. Hors atout, as, roi, dame… 2.
+- **Downtown** : à l'atout, grand joker, petit joker, as, 2, 3, 4… jusqu'au roi. Hors atout, as, 2, 3… roi. L'as reste donc la meilleure carte dans les deux sens.
+
+### Déroulement
+1. **Enchères.** Un seul tour, en commençant à gauche du donneur. Chacun passe ou annonce plus haut. Une enchère est un nombre de plis au-delà de six (de 3 à 7 dans la règle classique, de 4 à 7 dans beaucoup de cercles) suivi d'un sens : **uptown**, **downtown** ou **sans-atout** (*no trump*). On n'annonce pas la couleur d'atout, seulement le sens.
+2. **Hiérarchie.** À nombre égal, sans-atout bat uptown et downtown, qui sont équivalents : on ne peut pas surenchérir 4 downtown sur 4 uptown. Ainsi : 4 uptown ou downtown, puis 4 sans-atout, puis 5 uptown ou downtown, etc.
+3. **Donneur forcé.** Si les trois premiers passent, le donneur doit prendre au minimum.
+4. **Le talon.** Le preneur nomme l'atout (ou, à sans-atout, choisit uptown ou downtown), prend les 6 cartes du talon et écarte 6 cartes face cachée. Cet écart compte comme **un pli** pour son équipe : il y a donc 13 plis en tout.
+5. **Le jeu.** Le preneur entame n'importe quelle carte. Il faut **fournir** la couleur demandée ; sinon, on peut couper ou se défausser librement. Le plus fort atout, ou à défaut la plus forte carte de la couleur demandée, gagne le pli.
+6. **Les jokers à sans-atout.** Ils ne valent rien et ne peuvent gagner aucun pli ; on ne peut les jouer que si l'on n'a pas la couleur demandée. Si un joker est entamé, c'est la première carte normale jouée ensuite qui fixe la couleur.
+7. **Renonce.** Ne pas fournir alors qu'on le pouvait coûte **3 plis**, donnés à l'équipe adverse.
+
+### Décompte des points
+- L'équipe du preneur compte ses plis, écart compris. Si elle atteint six plus son enchère, elle marque **un point par pli au-delà de six**, y compris les plis en surplus.
+- Sinon, elle est **chutée** : elle perd la valeur de son enchère. Les défenseurs ne marquent rien, dans tous les cas.
+- Une enchère à **sans-atout** compte **double**, en gain comme en perte.
+- **Boston.** Faire les 13 plis s'appelle un Boston. Une enchère de 7 est le plus souvent jouée pour la partie entière : les preneurs gagnent s'ils font tout, les défenseurs s'ils prennent un seul pli.
+- La partie s'arrête dès qu'une équipe atteint 7 points (victoire) ou moins 7 (défaite).
+
+### Conseils de stratégie
+- **Lisez votre main dans les deux sens.** Des as, rois et dames appellent l'uptown ; des as, 2, 3 et 4 appellent le downtown. Une main avec beaucoup de petites cartes et un as n'est pas faible, elle est downtown.
+- **Les jokers sont des atouts sûrs.** Deux jokers et une longue couleur font une belle enchère à l'atout ; mais à sans-atout, ils ne valent rien : ne les comptez pas.
+- **Comptez sur le talon, sans l'exagérer.** Six cartes de plus améliorent toujours la main, mais rarement de plus d'un ou deux plis.
+- **Utilisez l'écart.** Videz une couleur courte pour pouvoir couper, et gardez les cartes qui assurent le sens choisi.
+- **Écoutez l'enchère du partenaire.** Beaucoup de joueurs s'en servent comme d'un signal : une enchère uptown ou downtown renseigne sur la nature de sa main, même s'il ne gagne pas le contrat.
+- **Confirmé :** jouez le sans-atout quand vous avez des couleurs longues et maîtresses. Il rapporte double, mais une seule couleur non tenue peut faire chuter tout le contrat.
+
+### Variantes
+**Minimum à 4.** Très courant : on ne peut pas annoncer 3.
+
+**Écart des jokers à sans-atout.** Les joueurs qui ont un joker l'écartent et le remplacent par une carte du talon.
+
+**Un seul joker.** Talon de 5 cartes ; certaines tables ajoutent le 2 de pique comme atout supplémentaire.
+
+**Bid Whist sans joker.** Talon de 4 cartes, enchères de 1 à 7 ; le downtown peut se jouer « as bons » ou « as mauvais » (l'as devient la plus faible carte). Partie en 21 points, sans score négatif.
+
+**Deux chutes maximum.** Une équipe qui chute trois fois perd la partie.
+
+**Rise and Fly.** Quand plusieurs équipes attendent, l'équipe battue cède sa place.
+
+### Aide-mémoire {#memo-bid-whist}
+- **Cartes :** 52 + 2 jokers ; uptown : grand joker, petit joker, A, R, D… 2 ; downtown : grand joker, petit joker, A, 2, 3… R.
+- **Donne :** 12 cartes chacun, une à une ; talon de 6 (jamais dans les 4 premières ni les 4 dernières).
+- **Enchères :** un tour ; 3 à 7 (souvent 4 à 7) plis au-delà de six, uptown, downtown ou sans-atout ; sans-atout bat l'autre sens à nombre égal ; donneur forcé.
+- **Talon :** le preneur nomme l'atout, prend le talon, écarte 6 cartes qui valent un pli.
+- **Obligations :** fournir ; sinon libre ; à sans-atout, jokers sans valeur.
+- **Score :** 1 point par pli au-delà de six ; chute : moins l'enchère ; sans-atout double ; défense : rien.
+- **Renonce :** 3 plis à l'adversaire.
+- **Fin de partie :** 7 points ou moins 7 ; enchère de 7 (Boston) pour la partie.
+
+### Verdict
+Le Bid Whist est un grand jeu de partenaires, plus riche que le [Spades](#jeu-spades) et beaucoup plus accessible que le Bridge, qui offre la satisfaction rare de transformer une main de petites cartes en contrat gagnant. Il est fait pour quatre amis qui aiment parler fort, se défier et rejouer la donne pendant des heures. Ceux qui cherchent un jeu calme ou une règle unique seront moins à l'aise : chaque table a ses usages, et il vaut mieux les fixer avant la première donne.
+
+## Tysiąc (Mille) {#jeu-tysiac-mille}
+*Autres noms : Tysiacha ou Tyssiatcha (Russie, Ukraine, Biélorussie), 1000, Mille*
+
+- **Famille :** jeu de plis à mariages, avec enchères
+- **Joueurs :** 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2)
+- **Matériel :** 24 cartes (as, 10, roi, dame, valet, 9 dans chaque couleur) ; bloc et crayon
+- **Durée d'une partie :** 1 h à 1 h 30 pour atteindre 1 000 points
+- **Âge conseillé :** dès 12 ans
+- **Diffusion :** Très répandu en Pologne, en Russie, en Ukraine, en Biélorussie et dans les pays voisins ; quasi inconnu en France
+- **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
+- **Fun :** 4/5 — enchères qui montent vite, atout qui change en cours de donne, suspense de la fin de partie
+- **Challenge :** 4/5 — évaluer sa main avant de voir le talon et compter les points demande de l'expérience
+
+*Aller à l'[aide-mémoire](#memo-tysiac-mille).*
+
+### En bref
+Trois joueurs, vingt-quatre cartes, et une course à 1 000 points. Celui qui remporte l'enchère prend un petit talon, puis doit ramasser au moins les points annoncés. Sa particularité : il n'y a pas d'atout au départ. C'est l'annonce d'un mariage (roi et dame de même couleur) qui fait de sa couleur l'atout, et un mariage suivant peut le changer de nouveau.
+
+### Histoire et origine
+Le Tysiąc appartient à la grande famille des jeux à mariages venus d'Europe centrale, celle du Mariage et du [Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig) : mêmes cartes, mêmes valeurs, mêmes mariages. Les sources polonaises le font descendre du vieux « mariasz » polonais. Il est devenu au XXe siècle le jeu familial de Pologne et de l'ex-URSS, joué dans les trains comme à la datcha. Les règles varient d'une ville à l'autre ; on décrit ici le tronc commun, en signalant les deux grands usages : polonais et russo-ukrainien.
+
+### But du jeu
+Être le premier à atteindre **1 000 points** au cumul des donnes. À chaque donne, le preneur gagne ou perd la valeur de son enchère ; les deux autres marquent les points qu'ils ont ramassés.
+
+### Mise en place
+
+| Carte | Points |
+| --- | --- |
+| As | 11 |
+| 10 | 10 |
+| Roi | 4 |
+| Dame | 3 |
+| Valet | 2 |
+| 9 | 0 |
+
+L'ordre de force suit les points : as, 10, roi, dame, valet, 9. Le paquet vaut 120 points.
+
+**Mariages :** roi et dame de cœur 100, de carreau 80, de trèfle 60, de pique 40.
+
+**Distribution :** 7 cartes à chaque joueur et 3 cartes face cachée au centre, le **talon** (*musik* en polonais, *prikoup* en russe). Les cartes du talon se posent une à une pendant les premiers tours de distribution. La donne passe à gauche.
+
+**Redonne :** un joueur qui a les quatre 9 peut faire annuler la donne. En Pologne, beaucoup de tables l'autorisent aussi pour une main très faible (moins de 10 points sans mariage), à condition de le demander avant d'enchérir.
+
+### Déroulement
+1. **Enchères.** Le joueur à gauche du donneur ouvre obligatoirement à **100**. On surenchérit ensuite par paliers de 10 (Pologne) ou de 5 (Russie, Ukraine). Qui passe ne revient plus. L'enchère s'arrête quand deux joueurs ont passé.
+2. **Limite de 120.** On n'a pas le droit d'annoncer plus de 120 sans avoir un mariage en main : sans mariage, on ne peut ramasser au mieux que les 120 points du paquet.
+3. **Le talon.** Le preneur retourne le talon pour que tous le voient, le prend en main (10 cartes), puis donne une carte face cachée à chacun de ses adversaires. Tout le monde a ainsi 8 cartes.
+4. **Contrat final.** Le preneur peut alors relever son enchère s'il juge sa main meilleure ; il ne peut jamais la baisser.
+5. **Abandon.** S'il juge la donne perdue, il peut renoncer avant de jouer (la « bomba » polonaise, le *raspissat'* russe) : chaque adversaire marque 60 points. Ce recours est limité, en général à deux fois par partie ; en Russie, le troisième coûte 120 points au preneur.
+6. **Le jeu.** Le preneur entame. Il faut **fournir** la couleur demandée ; sans la couleur, il faut **couper** s'il y a un atout et qu'on en possède ; sinon on joue ce qu'on veut. Beaucoup de tables, surtout en Pologne, obligent aussi à **monter** sur la carte la plus forte quand on le peut. Le plus fort atout ou, à défaut, la plus forte carte de la couleur demandée remporte le pli ; son gagnant entame le suivant.
+7. **Annoncer un mariage.** Seul le joueur qui a la main, au moment d'entamer, peut annoncer un mariage : il montre le roi et la dame et en joue un. Il marque aussitôt la valeur du mariage, et sa couleur devient **l'atout** jusqu'au mariage suivant. Il n'y a donc pas d'atout tant que personne n'a annoncé. Dans l'usage russe, on ne peut pas annoncer au premier pli ; en Pologne, le preneur le peut.
+
+### Décompte des points
+- **Le preneur** additionne ses cartes et ses mariages. S'il atteint au moins son contrat, il marque **exactement la valeur du contrat** (pas plus) ; sinon il la **perd**. Exemple : contrat de 160 et 175 points réalisés, il marque 160 ; 155 réalisés, il perd 160.
+- **Les deux adversaires** marquent chacun leurs propres cartes et mariages, que le preneur ait réussi ou non. On arrondit à la dizaine en Pologne (de 1 à 5 vers le bas, de 6 à 9 vers le haut), au multiple de 5 le plus proche en Russie.
+- **Fin de partie, usage russe et ukrainien : le « tonneau ».** On ne peut pas stationner entre 880 et 1 000. Celui qui y entre est ramené à 880 et « monte sur le tonneau » : il a trois donnes pour gagner, en étant preneur et en réussissant. Ses points de défenseur ne comptent plus. Au bout de trois donnes sans succès, il perd 120 points et redescend à 760. Un contrat chuté le fait aussi descendre.
+- **Fin de partie, usage polonais.** À partir de 800 points (900 selon les tables), on ne marque plus rien en défense : il faut gagner une enchère pour avancer et terminer.
+- **Les zéros (usage russe).** Un défenseur qui ne ramasse aucun point note un trait ; le troisième trait coûte 120 points.
+
+### Conseils de stratégie
+- **Un mariage fait les grandes enchères.** Avec le mariage de cœur, 200 devient réaliste ; sans mariage, restez près de 100 ou 120. Enchérir haut en espérant que le talon complète un mariage est la faute classique du débutant.
+- **Choisissez bien les deux cartes données.** On donne en général des 9 et des valets.
+- **Défenseur, faites tomber les as et les 10 du preneur** avant qu'il n'annonce, et prenez la main pour l'empêcher d'entamer : sans la main, pas d'annonce.
+- **Annoncez tôt**, dès que vous avez la main : un roi ou une dame peuvent vous être arrachés par un adversaire qui vous force à fournir.
+- **Confirmé :** suivez le score de chacun. Laisser un adversaire proche de 1 000 prendre une petite enchère, c'est souvent lui offrir la partie ; il faut parfois surenchérir pour l'en empêcher.
+
+### Variantes
+**À quatre joueurs.** Le donneur, ou le joueur en face de lui selon les tables, ne reçoit rien et se repose. Selon l'usage, il marque les mariages ou les as qui se trouvent dans le talon.
+
+**Tysiąc à deux.** En Pologne, 10 cartes chacun et deux talons de 2 cartes : le preneur choisit l'un, l'autre est écarté.
+
+**Enchère à l'aveugle.** On enchérit sans avoir regardé ses cartes, et le résultat compte double.
+
+**Seuils différents.** Tonneau à 850, 870 ou 900 ; ailleurs, prime de 200 pour qui détient les quatre as, ou partie en 1 001 points.
+
+### Aide-mémoire {#memo-tysiac-mille}
+- **Cartes :** 24 cartes ; As 11, 10 10, R 4, D 3, V 2, 9 0 (120 au total) ; force dans cet ordre.
+- **Donne :** 7 cartes chacun, talon de 3 ; le preneur montre le talon, le prend et rend 1 carte à chaque adversaire (8 cartes chacun).
+- **Enchères :** ouverture forcée à 100, paliers de 10 (Pologne) ou 5 (Russie) ; plus de 120 interdit sans mariage ; relance possible après le talon.
+- **Mariages :** cœur 100, carreau 80, trèfle 60, pique 40 ; annoncés en entamant, ils fixent l'atout.
+- **Obligations :** fournir ; sinon couper s'il y a un atout ; monter selon les tables.
+- **Score :** preneur réussi + contrat, chuté - contrat ; défenseurs : leurs points arrondis.
+- **Abandon :** 60 points à chaque adversaire, deux fois par partie en général.
+- **Fin de partie :** 1 000 points ; tonneau à 880 (Russie) ou plus de points en défense au-delà de 800 ou 900 (Pologne).
+
+### Verdict
+Le Tysiąc est le jeu idéal pour trois joueurs qui aiment les jeux à mariages : plus riche que le Schnapsen, moins exigeant que le [Preferans](#jeu-preferans), il réserve de vrais coups de théâtre quand l'atout change de couleur en pleine donne. La fin de partie, avec ses règles de seuil, fait durer le suspense. Ses défauts : des règles locales innombrables, qu'il faut fixer avant de commencer, et des parties parfois longues quand plusieurs joueurs piétinent près de 1 000.
+
+## Batak {#jeu-batak}
+*Autres noms : İhaleli Batak (Batak à l'enchère), Batak turc*
+
+- **Famille :** jeu de plis à enchères et atout choisi
+- **Joueurs :** 4, chacun pour soi (variantes à 3 et par équipes)
+- **Matériel :** 1 jeu de 52 cartes ; bloc et crayon
+- **Durée d'une partie :** environ 45 min à 1 h
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Très répandu en Turquie ; régional dans les diasporas turques
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 4/5 — tout le monde se ligue contre le preneur, chaque donne est un petit duel
+- **Challenge :** 3/5 — les obligations de jeu réduisent les choix, mais l'enchère et le compte des cartes font la différence
+
+*Aller à l'[aide-mémoire](#memo-batak).*
+
+### En bref
+
+Le Batak est le grand jeu de plis turc : un joueur annonce combien de levées il fera seul contre les trois autres, choisit l'atout, puis doit tenir parole sous peine de « couler ». Les règles de jeu très strictes (monter, couper obligatoirement) donnent des donnes rapides et tendues.
+
+### Histoire et origine
+
+Le mot *batak* signifie « bourbier » en turc, et le verbe *batmak* (« couler ») sert à dire qu'un joueur a chuté : il est *batık*. Le jeu est apparenté au Spades américain et au Call Break népalais ; son histoire précise est mal documentée. Il est joué partout en Turquie, au café comme en famille, et l'on distingue le Batak à l'enchère (*ihaleli*), le plus courant, des formes par équipes (*eşli*), à atout pique (*koz maça*) et avec écart (*gömmeli*).
+
+### But du jeu
+
+Pour le preneur, faire au moins le nombre de levées annoncé ; pour les autres, faire le plus de levées possible et le faire chuter. Le meilleur total après le nombre de donnes convenu l'emporte.
+
+### Mise en place
+
+Jeu de 52 cartes, As fort. Le donneur bat, fait couper et distribue les cartes une à une : **13 cartes** à chacun. Le jeu tourne le plus souvent dans le sens inverse des aiguilles d'une montre (certaines tables jouent dans l'autre sens). On convient à l'avance du nombre de donnes ou d'un score à atteindre.
+
+### Déroulement
+
+1. **Enchères** (*ihale*). Le joueur qui suit le donneur parle le premier. Chacun passe ou annonce un nombre de levées, **5 au minimum** (4 dans certaines tables), jusqu'à 13 ; chaque annonce doit dépasser la précédente, et qui passe ne revient plus. Si tout le monde passe, selon les tables le donneur (ou le premier à parler) est contraint de jouer pour 4 levées, ou l'on redistribue.
+2. **Atout** (*koz*). Le preneur nomme l'atout, puis entame le premier pli.
+3. **Atout fermé.** On ne peut pas entamer atout tant qu'un atout n'a pas été joué en coupe (on dit que l'atout est « ouvert »), sauf si l'on n'a plus que de l'atout.
+4. **Obligations.** Il faut **fournir** la couleur demandée et **monter** (*yükseltmek*) : si l'on a une carte plus forte que la meilleure carte du pli, on doit la jouer. Sans la couleur demandée, on doit **couper** si l'on a de l'atout ; si un atout est déjà dans le pli, on doit en général surcouper si on le peut. Sinon, on se défausse librement.
+5. Le pli revient au plus fort atout ou à la plus forte carte de la couleur entamée ; le gagnant entame le suivant.
+
+### Décompte des points
+
+La version la plus répandue compte par dizaines :
+
+- **Preneur qui réussit** : 10 fois son annonce. Selon les tables, les levées en plus valent 1 point chacune, ou rien.
+- **Preneur qui chute** : moins 10 fois son annonce, quelles que soient ses levées.
+- **Les autres joueurs** : 10 points par levée.
+- **Joueur sans aucune levée** : beaucoup de tables le pénalisent du montant de l'enchère, comme s'il avait chuté.
+
+Beaucoup de tables comptent en unités (une levée = 1 point), avec le même résultat.
+
+### Conseils de stratégie
+
+- **Comptez vos levées sûres**, puis ajoutez une ou deux levées d'atout de longueur : avec cinq ou six atouts, les autres finissent par devoir couper ou vous laisser passer.
+- **L'obligation de monter est une arme** : en entamant une couleur où vous tenez la Dame, vous forcez souvent un adversaire à sacrifier son Roi.
+- **Ouvrez l'atout vous-même** dès que possible quand vous êtes preneur, en coupant une couleur où vous êtes court, pour pouvoir ensuite tirer les atouts.
+- **En défense, coalisez-vous** : même si chacun joue pour soi, faire chuter le preneur rapporte plus que d'arracher une levée de plus.
+
+### Variantes
+
+**Eşli Batak (par équipes).** Deux équipes de 2, partenaires face à face ; l'enchère porte sur les levées de l'équipe, avec un minimum de 7 ou 8 selon les tables. Dans certaines formes, la main du partenaire du preneur est étalée sur la table.
+
+**Koz maça (atout pique).** Sans enchère au plus offrant : pique est toujours atout, et chaque joueur annonce le nombre de levées qu'il compte faire, comme au [Spades](#jeu-spades) ; on marque si l'on tient son annonce et l'on perd sinon. Certaines tables pénalisent aussi les levées faites en trop.
+
+**Gömmeli Batak (avec écart).** À 3 joueurs : 16 cartes chacun et 4 au talon (*gömü*). Le preneur ramasse le talon et écarte 4 cartes avant de nommer l'atout ; enchère minimale plus haute (6 à 8 selon les sources).
+
+**Açık koz.** La dernière carte du donneur est retournée et fixe l'atout.
+
+### Aide-mémoire {#memo-batak}
+- **Cartes :** 52 cartes, As fort ; 13 chacun ; souvent sens inverse des aiguilles d'une montre.
+- **Enchères :** minimum 5 (parfois 4) ; qui passe sort ; tous passent : preneur forcé à 4 ou redonne.
+- **Atout :** nommé par le preneur, qui entame ; pas d'entame atout avant une coupe, sauf main tout atout.
+- **Obligations :** fournir et monter ; sans la couleur, couper (surcouper si possible) ; sinon défausse.
+- **Preneur :** réussi +10 x annonce ; chuté −10 x annonce.
+- **Autres :** +10 par levée ; zéro levée : pénalité selon les tables.
+- **Fin de partie :** nombre de donnes convenu ; meilleur total.
+
+### Verdict
+
+Le Batak est un excellent jeu à quatre pour qui aime les enchères franches : un contre trois et la menace de couler donnent une vraie tension. Les obligations de monter et de couper laissent moins de liberté qu'au Whist, ce qui peut frustrer les joueurs subtils ; en contrepartie, les débutants s'y mettent vite.
+
+## Tarneeb {#jeu-tarneeb}
+*Autres noms : Tarnib, Tarneeb libanais*
+
+- **Famille :** jeu de plis à enchères et atout choisi
+- **Joueurs :** 4, en deux équipes de 2
+- **Matériel :** 1 jeu de 52 cartes ; bloc et crayon pour les scores
+- **Durée d'une partie :** environ 30 à 45 min
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Très répandu au Levant (Liban, Syrie, Palestine, Jordanie) et dans les diasporas arabes ; régional ailleurs
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 4/5 — enchères nerveuses, parties courtes, chambrage garanti entre équipes
+- **Challenge :** 3/5 — plus simple que le bridge, mais l'enchère juste et le jeu en équipe demandent du métier
+
+*Aller à l'[aide-mémoire](#memo-tarneeb).*
+
+### En bref
+
+Le Tarneeb est le jeu de café du Levant : une enchère rapide où l'on promet un nombre de levées pour son équipe, puis treize plis joués à la manière du Whist, avec l'atout (*tarneeb*) choisi par le vainqueur des enchères. Simple à apprendre, il récompense ceux qui savent évaluer leur main.
+
+### Histoire et origine
+
+Le jeu appartient à la grande famille du [Whist](#jeu-whist) à enchères, comme le Bid Whist américain ou le Court Piece indien. Son origine précise est mal documentée ; il serait né au Liban, d'où il s'est répandu dans tout le Levant et jusque dans le Golfe. On y joue dans les cafés, les familles et sur les plateformes en ligne arabophones. L'Égypte en pratique une forme plus élaborée, proche du bridge.
+
+### But du jeu
+
+Remplir le contrat de son équipe quand elle a gagné l'enchère, ou faire chuter l'adversaire ; la première équipe qui atteint le score convenu (31 points dans la règle de base) gagne la partie.
+
+### Mise en place
+
+Jeu de 52 cartes, ordre habituel de l'As (fort) au 2 dans chaque couleur. Les partenaires sont assis face à face. Le premier donneur est tiré au sort ; la donne passe ensuite à droite, car le jeu tourne traditionnellement **dans le sens inverse des aiguilles d'une montre**. Le donneur bat, fait couper et distribue toutes les cartes : **13 cartes** à chacun.
+
+### Déroulement
+
+1. **Enchères.** Le joueur à droite du donneur parle le premier. Chacun passe ou annonce un nombre de levées que son équipe s'engage à faire, de **7 au minimum à 13 au maximum** ; chaque enchère doit dépasser la précédente. Un joueur qui passe ne peut plus revenir. Les tours se succèdent jusqu'à ce qu'il ne reste qu'un enchérisseur.
+2. Si les quatre joueurs passent d'emblée, on jette les cartes et le même donneur redistribue.
+3. **Atout.** Le vainqueur des enchères nomme alors l'atout, ou annonce sans-atout.
+4. **Jeu.** Il entame le premier pli. Il faut **fournir** la couleur demandée ; sinon on coupe ou on se défausse librement, sans obligation de couper ni de surcouper. Le pli revient au plus fort atout, ou à défaut à la plus forte carte de la couleur entamée. Le gagnant d'un pli entame le suivant.
+
+### Décompte des points
+
+- **Contrat réussi** : l'équipe preneuse marque le nombre de levées qu'elle a faites ; l'adversaire ne marque rien.
+- **Contrat chuté** : l'équipe preneuse perd le montant de son enchère ; l'adversaire marque ses levées.
+- **Kaboot** (les 13 levées) sur une enchère inférieure à 13 : 16 points au lieu de 13.
+- **Enchère de 13** réussie : 26 points ; chutée : −16, et l'adversaire marque, selon les tables, le double de ses levées.
+
+Les scores peuvent devenir négatifs. La partie s'arrête quand une équipe atteint **31 points** ou plus ; beaucoup de tables jouent en **41**, parfois en 51 ou 61.
+
+### Conseils de stratégie
+
+- Une enchère de 7 se fait à deux : comptez sur votre partenaire pour une ou deux levées, pas davantage, sauf si son enchère a montré de la force.
+- Nommez l'atout dans votre couleur la plus longue plutôt que dans la plus forte : cinq atouts moyens valent mieux que trois honneurs secs.
+- En attaque, tirez les atouts tôt ; en défense, jouez vos couleurs courtes pour couper vite.
+- Une chute coûte cher : en fin de partie, ne surenchérissez que si l'adversaire est près du but.
+
+### Variantes
+
+**Sens horaire.** Dans certaines régions, tout se fait dans le sens des aiguilles d'une montre ; le joueur à gauche du donneur parle le premier.
+
+**Enchère unique.** Dans une partie du Liban, chacun ne parle qu'une fois ; le donneur, qui parle en dernier, n'a qu'à égaler la plus forte enchère pour l'emporter.
+
+**Enchère forcée.** Si les trois premiers passent, le donneur doit annoncer 7.
+
+**Entame à l'atout.** Le preneur doit entamer atout au premier pli.
+
+**Redistribution.** Un joueur à la main très faible (sans As ni honneur soutenu) peut exiger une nouvelle donne.
+
+**Tarneeb égyptien.** Chaque enchère nomme une couleur, rangée de bas en haut : trèfle, carreau, cœur, pique, sans-atout ; on surenchérit par plus de levées ou par une couleur plus haute, et on peut **contrer**, ce qui double le gain ou la perte du preneur. Partie en 41.
+
+**41 et Tarneeb syrien.** Dans ces formes cousines, chaque joueur annonce une seule fois pour lui-même et marque individuellement ; si le total des annonces n'atteint pas 11, on redonne. Au **41**, cœur est atout permanent, les annonces de 7 et plus comptent double, et une équipe gagne quand l'un des partenaires atteint 41 alors que l'autre est en positif ; le **400** libanais en dérive. Sur certaines plateformes, la forme « syrienne » tire l'atout de la dernière carte distribuée.
+
+### Aide-mémoire {#memo-tarneeb}
+- **Cartes :** 52 cartes, As fort ; 13 chacun ; sens inverse des aiguilles d'une montre.
+- **Enchères :** à droite du donneur ; de 7 à 13 levées ; qui passe sort ; quatre passes = redonne.
+- **Atout :** nommé par le preneur (ou sans-atout) ; le preneur entame.
+- **Obligations :** fournir ; sinon couper ou défausser librement.
+- **Réussi :** levées faites pour le preneur, rien pour l'adversaire ; kaboot sur enchère < 13 : 16.
+- **Chuté :** − enchère pour le preneur ; l'adversaire marque ses levées.
+- **Enchère de 13 :** +26 ou −16.
+- **Fin de partie :** 31 points (souvent 41).
+
+### Verdict
+
+Le Tarneeb est le compagnon idéal de quatre joueurs qui veulent un vrai jeu d'équipe sans les conventions du bridge : on l'apprend en dix minutes et l'enchère donne du sel à chaque donne. Les joueurs exigeants trouveront le jeu de la carte un peu simple et se tourneront vers la forme égyptienne, plus riche.
+
+## Trix {#jeu-trix}
+*Autres noms : Trex, Tricks*
+
+- **Famille :** jeu de plis à contrats successifs (surtout négatifs), avec une réussite
+- **Joueurs :** 4, chacun pour soi (ou en deux équipes de 2)
+- **Matériel :** 1 jeu de 52 cartes ; bloc et crayon
+- **Durée d'une partie :** environ 1 h 30 à 2 h (20 donnes)
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Très répandu au Levant (Liban, Syrie, Jordanie, Palestine), en Irak et dans le Golfe
+- **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
+- **Fun :** 4/5 — cinq jeux en un, et la réussite finale renverse souvent les scores
+- **Challenge :** 4/5 — chaque contrat a sa technique, et l'ordre dans lequel on les choisit compte
+
+*Aller à l'[aide-mémoire](#memo-trix).*
+
+### En bref
+
+Le Trix est le cousin oriental du [Barbu](#jeu-barbu) : chaque joueur, à son tour, devient maître d'un « royaume » de cinq donnes et choisit l'ordre de cinq contrats. Quatre consistent à éviter des cartes ou des plis ; le cinquième, le Trix proprement dit, est une réussite à la manière du Sept, qui rapporte autant que les quatre autres coûtent.
+
+### Histoire et origine
+
+Le jeu appartient à la famille des jeux à contrats d'Europe centrale (Kingdom, Herzeln), qui a aussi donné le Barbu ; son arrivée au Proche-Orient est mal documentée. Il est aujourd'hui un classique des soirées familiales du Levant, d'Irak et du Golfe, et des plateformes en ligne arabophones. Les noms des contrats sont arabes : *Sheikh Koobbah* (le Roi de cœur), *Banat* (« les filles », les Dames), *Dinari* (les carreaux), *Ltoosh* (les plis).
+
+### But du jeu
+
+Avoir le meilleur score à l'issue des quatre royaumes, en ramassant le moins possible de cartes pénalisantes et en vidant sa main le plus vite possible au Trix.
+
+### Mise en place
+
+Jeu de 52 cartes, As fort. Le jeu tourne **dans le sens inverse des aiguilles d'une montre**. On distribue les cartes une à une : **13 cartes** à chacun. Le joueur qui reçoit le **7 de cœur** à la première donne devient propriétaire du premier royaume : il choisit le contrat, puis donne les quatre donnes suivantes, chacune avec un contrat différent. Le royaume passe ensuite au joueur à sa droite, et ainsi de suite : 4 royaumes de 5 donnes, soit **20 donnes**.
+
+### Déroulement
+
+Dans les quatre contrats de plis, le donneur entame ; il faut fournir, sinon on joue ce qu'on veut ; il n'y a jamais d'atout ; le gagnant du pli entame le suivant.
+
+1. **Roi de cœur** (*Sheikh Koobbah*) : celui qui ramasse le Roi de cœur perd 75 points. On ne peut pas entamer cœur si l'on a autre chose.
+2. **Dames** (*Banat*) : chaque Dame ramassée coûte 25 points ; on les expose devant soi.
+3. **Carreaux** (*Dinari*) : chaque carreau ramassé coûte 10 points.
+4. **Plis** (*Ltoosh*) : chaque pli ramassé coûte 15 points.
+5. **Trix** : pas de plis. On pose les cartes sur la table, couleur par couleur, en partant du **Valet**, en montant jusqu'à l'As et en descendant jusqu'au 2. Le donneur commence ; à son tour, chacun doit jouer un Valet ou une carte voisine d'une carte déjà posée, et passe seulement s'il ne peut pas jouer. Le premier à vider sa main marque **200**, le deuxième **150**, le troisième **100**, le dernier **50**.
+
+**Le doublement.** Au Roi de cœur et aux Dames, le détenteur de la carte peut l'exposer avant la première entame. Celui qui la ramasse perd alors le double (−150 ou −50), et le détenteur gagne la valeur simple (+75 ou +25). Si c'est le détenteur lui-même qui la ramasse, il perd le double, et celui qui avait entamé le pli gagne la valeur simple ; s'il l'a entamée lui-même et fait le pli, il ne perd que la valeur simple.
+
+Au Trix, un joueur qui détient les quatre 2 (ou trois 2 et le 3 de la quatrième couleur) peut exiger une nouvelle donne ; le donneur choisit alors un autre contrat qu'il n'a pas encore joué.
+
+### Décompte des points
+
+Chaque royaume totalise −75, −100, −130, −195 et +500 : la somme est nulle, ce qui permet de vérifier les comptes (le doublement ne change rien à ce total). Le joueur au total le plus élevé gagne.
+
+### Conseils de stratégie
+
+- **Gardez le Trix pour une main riche en cartes moyennes** (autour du Valet) ; une main pleine de 2 et d'As y est désastreuse, mais parfaite pour les Dames ou le Roi de cœur.
+- **Au Trix, bloquez** une couleur que vous êtes seul à pouvoir débloquer : les adversaires devront passer.
+- **Doubler une Dame bien gardée** (accompagnée de petites cartes) est souvent rentable ; une Dame sèche, jamais.
+- **Ne laissez pas les plis pour la fin** : choisissez ce contrat coûteux quand vos cartes sont basses.
+
+### Variantes
+
+**Défausse obligatoire.** Aux trois premiers contrats, un joueur qui ne peut pas fournir doit se défausser d'une carte pénalisante (Roi de cœur, Dame ou carreau) s'il en a une.
+
+**Barème permuté.** Carreaux à −15 et plis à −10.
+
+**Ordre fixe.** En Jordanie, on joue parfois dans un ordre imposé : Trix, Dames, Roi de cœur, carreaux, plis.
+
+**Par équipes.** Les partenaires, face à face, additionnent leurs scores ; au Trix, chacun pose ses 2 après son premier tour.
+
+**Trix Complex.** Le propriétaire regroupe plusieurs contrats négatifs en une seule donne, ce qui raccourcit la partie mais accroît la part de hasard.
+
+### Aide-mémoire {#memo-trix}
+- **Cartes :** 52 cartes, As fort ; 13 chacun ; sens inverse des aiguilles d'une montre ; pas d'atout.
+- **Royaumes :** 7 de cœur = premier propriétaire ; 5 contrats chacun, une fois ; puis à droite ; 20 donnes.
+- **Plis :** le donneur entame ; fournir, sinon défausse libre.
+- **Pénalités :** Roi de cœur −75 ; Dame −25 ; carreau −10 ; pli −15.
+- **Doublement :** carte exposée : preneur −150 / −50, détenteur +75 / +25.
+- **Trix :** départ aux Valets ; jouer si possible ; 200, 150, 100, 50.
+- **Contrôle :** somme nulle par royaume.
+
+### Verdict
+
+Le Trix plaira à ceux qui aiment le Barbu mais le trouvent long : plus court, sans contres croisés, il garde l'alternance entre l'art de perdre et une réussite qui rebat les cartes. Il lui manque la finesse d'un contrat d'atout, et la réussite laisse une bonne place au hasard ; mais c'est un formidable jeu de soirée à quatre.
+
+## Mendikot {#jeu-mendikot}
+*Autres noms : Mendhi Coat, Mendhi Goat, Mindi*
+
+- **Famille :** jeu de plis à points (capture des 10)
+- **Joueurs :** 4, en deux équipes de 2 (aussi 6 ou 8)
+- **Matériel :** 1 jeu de 52 cartes
+- **Durée d'une partie :** environ 30 min à 1 h
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Régional (ouest de l'Inde : Maharashtra, Gujarat)
+- **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
+- **Fun :** 4/5 — tout tourne autour de quatre cartes, et l'atout caché ménage des surprises
+- **Challenge :** 2/5 — règles simples, peu de choix à chaque pli
+
+*Aller à l'[aide-mémoire](#memo-mendikot).*
+
+### En bref
+
+Un jeu de plis familial de l'ouest de l'Inde, où l'on ne compte pas les levées mais les **10** : l'équipe qui en capture au moins trois gagne la donne, celle qui prend les quatre réalise un *mendikot*.
+
+### Histoire et origine
+
+Le nom viendrait du gujarati *mindum*, « zéro », le 10 étant la seule carte à porter un zéro ; *kot* désigne dans plusieurs jeux d'Asie du Sud une victoire où l'adversaire ne marque rien. Le jeu se joue surtout au Maharashtra et au Gujarat ; ses règles, transmises oralement, varient selon les familles.
+
+### But du jeu
+
+Capturer au moins trois des quatre 10 dans ses plis, idéalement les quatre.
+
+### Mise en place
+
+Jeu de 52 cartes, As fort ; le jeu tourne dans le sens inverse des aiguilles d'une montre. On tire les places et le premier donneur. Le donneur distribue **13 cartes** à chacun, par paquets de 5 puis de 4.
+
+### Déroulement
+
+1. **Choix de l'atout** (*hukum*), selon la méthode convenue :
+   - **Band hukum** (atout fermé, la plus courante) : le joueur à droite du donneur pose une carte de sa main face cachée ; sa couleur sera l'atout. Elle est révélée la première fois qu'un joueur ne peut pas fournir (ou, selon une autre version, quand un tel joueur le demande, et il doit alors couper s'il le peut). La carte retourne dans la main de son propriétaire.
+   - **Cut hukum** : pas d'atout au départ ; la couleur de la première carte jouée par un joueur qui ne peut pas fournir devient l'atout.
+   - **Tirage** : une carte tirée au hasard avant la donne fixe l'atout.
+2. Le joueur à droite du donneur entame. Il faut fournir ; sinon on joue ce qu'on veut. Le plus fort atout, ou à défaut la plus forte carte de la couleur entamée, remporte le pli, et son gagnant entame le suivant.
+
+### Décompte des points
+
+L'équipe qui capture **trois ou quatre 10** gagne la donne ; à deux 10 partout, celle qui a fait **au moins 7 levées** l'emporte. Prendre les quatre 10 est un **mendikot** ; faire les 13 levées est un **mendikot à 52 cartes** (*whitewash*). Il n'y a pas de barème officiel : on compte les donnes gagnées et les mendikots. Le donneur appartient toujours à l'équipe qui a perdu la dernière donne : si elle perd encore, il redonne (son partenaire donne après un whitewash) ; si elle gagne, la donne passe à droite.
+
+### Conseils de stratégie
+
+- Un 10 seul est en danger : jouez-le quand le pli est déjà gagné par votre partenaire.
+- Gardez As et Roi d'une couleur pour « couvrir » le 10 de votre partenaire.
+- Au band hukum, cachez une carte de votre couleur la plus longue.
+
+### Variantes
+
+**À 6 ou 8 joueurs.** Deux équipes alternées autour de la table ; à 8, on retire les 2 pour jouer avec 48 cartes.
+
+**Dehla Pakad** (nord de l'Inde). Les plis restent au centre et ne sont ramassés que par un joueur qui en gagne deux de suite, comme dans la variante *double sir* du [Court Piece (Rang)](#jeu-court-piece-rang).
+
+### Aide-mémoire {#memo-mendikot}
+- **Cartes :** 52 cartes, As fort ; 13 chacun (5 puis 4 et 4) ; sens inverse des aiguilles d'une montre.
+- **Atout :** band hukum (carte cachée du joueur à droite du donneur), cut hukum ou tirage, à convenir.
+- **Entame :** le joueur à droite du donneur.
+- **Obligations :** fournir ; sinon jeu libre.
+- **Gain de la donne :** 3 ou 4 dix ; à 2-2, 7 levées.
+- **Exploits :** mendikot (les quatre 10) ; whitewash (13 levées).
+- **Donneur :** dans l'équipe perdante.
+
+### Verdict
+
+Un jeu d'équipe simple et chaleureux, idéal pour initier des enfants aux plis : la chasse aux 10 est lisible et l'atout caché ajoute du suspense. Les joueurs aguerris le trouveront vite limité.
+
+## Thunee {#jeu-thunee}
+*Autres noms : Thuni*
+
+- **Famille :** jeu de plis (famille du Jass, valet et neuf maîtres)
+- **Joueurs :** 4, en deux équipes de 2 (variantes à 2 et à 6)
+- **Matériel :** 1 jeu de 52 cartes dont on ne garde que 24 cartes (Valet, 9, As, 10, Roi, Dame), plus les quatre 6 pour marquer les points
+- **Durée d'une partie :** environ 45 min à 1 h 30 (partie en 12 « balls »)
+- **Âge conseillé :** dès 12 ans
+- **Diffusion :** Régional (communauté indienne d'Afrique du Sud, surtout au KwaZulu-Natal et à Durban ; diaspora au Canada, aux États-Unis, en Australie)
+- **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
+- **Fun :** 4/5 — annonces lancées en pleine partie, accusations, défis : la table ne reste jamais silencieuse
+- **Challenge :** 5/5 — enchères, comptage serré des points, annonces au bon moment et arbitrage pointilleux
+
+*Aller à l'[aide-mémoire](#memo-thunee).*
+
+### En bref
+
+Le Thunee est un jeu de plis en équipes à six cartes par joueur, où le Valet et le 9 sont les cartes maîtresses, comme à la [Belote](#jeu-belote). Une équipe choisit l'atout, l'autre « compte » et doit atteindre 105 points sur 304. Autour de ce cœur se greffent des annonces spectaculaires : le **Thunee** (faire tous les plis seul), le **Double**, le **Khanaak**, et des mariages appelés **Jodi**. Les points se marquent en « balls », que l'on « ouvre » avec les 6 du jeu.
+
+### Histoire et origine
+
+Le Thunee appartient à la famille du Jass, ces jeux nés aux Pays-Bas où le Valet et le 9 d'atout dominent. Selon pagat, les Néerlandais auraient introduit ce type de jeu en Inde, et les travailleurs indiens engagés sous contrat, arrivés au Natal à partir de 1860, l'auraient apporté en Afrique du Sud au XIXe siècle. C'est un proche parent du 304 sri-lankais et du [Twenty-Nine](#jeu-twenty-nine) indien. Il est devenu le jeu emblématique de la communauté indienne de Durban, où il se joue en famille, entre collègues et en tournoi ; un premier championnat du monde se serait tenu à Pietermaritzburg en 2003. Les Afrikaners jouent de leur côté au Klawerjas, un autre jeu du Jass venu directement des Pays-Bas. Le Thuni nigérian, qui porte le même nom, est un jeu différent (voir Variantes).
+
+Le Thunee connaît beaucoup de règles locales, surtout pour les annonces ; la version décrite ici suit pagat, la référence la plus détaillée, et les principaux écarts sont signalés.
+
+### But du jeu
+
+Être la première équipe à **ouvrir 12 balls**. On gagne des balls en remportant chaque donne (selon qui a choisi l'atout et selon les enchères), ou en réussissant une annonce spéciale.
+
+### Mise en place
+
+On garde, dans chaque couleur : **Valet, 9, As, 10, Roi, Dame**, soit 24 cartes. Les quatre **6** servent de marqueurs : une équipe prend les 6 de trèfle et de cœur, l'autre ceux de pique et de carreau.
+
+Dans chaque couleur, atout ou non, l'ordre et la valeur sont :
+
+- **Valet** 30 points ;
+- **9** 20 points ;
+- **As** 11 points ;
+- **10** 10 points ;
+- **Roi** 3 points ;
+- **Dame** 2 points.
+
+Total : 76 par couleur, **304 points** dans le jeu.
+
+On joue dans le **sens inverse des aiguilles d'une montre**. Le donneur distribue **4 cartes** à chacun, en une fois.
+
+### Déroulement
+
+**1. Choix de l'atout.** Le joueur à droite du donneur choisit l'atout en posant face cachée une carte de la couleur voulue, ou en disant « dernière carte » : la dernière carte qu'il recevra fixera alors l'atout.
+
+**2. Les enchères (calls).** Un joueur de l'équipe du donneur peut alors « appeler » pour prendre lui-même le choix de l'atout : il annonce 10. Un adversaire peut surenchérir de 10, et ainsi de suite jusqu'à 100, puis 104 au maximum ; on ne parle pas à tour de rôle, n'importe quel adversaire du dernier appelant peut relancer. Le dernier appelant choisit l'atout, et le montant de son appel est **payé en points à l'équipe adverse**. Si personne n'appelle, le joueur à droite du donneur garde le choix, sans rien payer.
+
+**3. Fin de la donne.** Le donneur distribue **2 cartes** de plus à chacun : tout le monde a 6 cartes.
+
+**4. Le Thunee.** Avant la première entame, un joueur peut annoncer **« Thunee »** : il s'engage à faire **les six plis à lui seul**. Cette annonce efface toutes les enchères ; le joueur entame lui-même, et la carte qu'il entame fixe l'atout. Un pli remporté par n'importe qui d'autre, même par son partenaire, fait chuter l'annonce. On ne peut pas annoncer Thunee avec six cartes de la même couleur.
+
+**5. Le jeu de la carte.** Normalement, le joueur à droite de celui qui a choisi l'atout entame, sans connaître l'atout ; la carte d'atout cachée est retournée juste après cette entame. Il faut **fournir** si l'on peut ; sinon, on joue n'importe quelle carte. On peut couper sans y être obligé. **Sous-couper** (couper plus bas qu'un atout déjà posé) n'est permis que si l'on n'a plus que des atouts. Le plus fort atout gagne le pli, sinon la plus forte carte de la couleur demandée. Le gagnant entame le pli suivant. Si aucun adversaire de l'équipe qui a fait l'atout n'a d'atout, la donne est annulée et refaite.
+
+**6. Les Jodi (mariages).** Roi et Dame d'une même couleur forment un Jodi. On ne peut l'annoncer **que juste après le premier ou le troisième pli gagné par son équipe** ; une annonce hors délai peut être contestée (« marials ») et devient nulle.
+
+- Roi, Dame et Valet d'atout : 50 ;
+- Roi et Dame d'atout : 40 ;
+- Roi, Dame et Valet d'une autre couleur : 30 ;
+- Roi et Dame d'une autre couleur : 20.
+
+**7. Double et Khanaak.** Juste avant de jouer sa carte au dernier pli, un joueur peut annoncer **Double** : son équipe a fait ou fera tous les plis, et il remportera lui-même le dernier. Le **Khanaak**, réservé à une équipe qui a annoncé un Jodi, affirme que le décompte final des adversaires sera négatif ; il exige que l'annonceur gagne le dernier pli. Les conditions exactes du Khanaak varient beaucoup selon les tables.
+
+### Décompte des points
+
+**L'équipe qui compte.** Les adversaires de l'équipe qui a choisi l'atout « comptent » : ils doivent réunir **au moins 105 points** dans leurs plis. Avant de compter, on ajuste leur objectif :
+
+- le **dernier pli** vaut 10 points, que l'équipe qui le perd doit à celle qui le gagne ;
+- le montant de l'**enchère** est crédité à l'équipe qui compte ;
+- chaque équipe reçoit la valeur de ses **Jodi**.
+
+Exemple tiré de pagat : enchère de 30, Jodi de 40 pour les preneurs, dernier pli pour les preneurs. L'équipe qui compte part de 30 − 40 − 10 = « 20 en dessous » et doit donc ramasser 125 points en cartes.
+
+**Les balls.** Une donne ordinaire rapporte **1 ball** au gagnant ; si l'atout a été pris sur une enchère (10 ou plus) et que l'équipe qui compte gagne, elle ouvre **2 balls**. Les annonces spéciales valent davantage :
+
+- **Thunee** : 4 balls réussi, 4 aux adversaires s'il chute, 8 si c'est le partenaire qui l'a fait chuter ;
+- **Double** : 2 réussi, 4 aux adversaires s'il chute ;
+- **Khanaak** : 3 réussi, 4 aux adversaires s'il chute.
+
+**Les fautes.** Ne pas fournir quand on le peut, jouer hors de son tour ou se faire des signes coûte la donne : les adversaires ouvrent **4 balls** et rien d'autre n'est compté.
+
+**Fin de partie.** On montre ses balls en découvrant peu à peu le 6 placé sous l'autre. La première équipe à **12 balls** gagne. Une équipe à 11 est « au coin » (*corner house*) : elle n'a plus le droit d'annoncer Double.
+
+### Conseils de stratégie
+
+- **Comptez en continu.** Valets et 9 font à eux seuls 200 des 304 points ; savoir où ils sont tombés dit presque tout.
+- **N'appelez pas à la légère.** Chaque enchère est un cadeau de points à l'adversaire : à 40 ou 50, l'équipe qui compte n'a plus besoin que d'environ 60 points.
+- **Gardez la maîtrise du dernier pli.** Ses 10 points pèsent lourd, et Double comme Khanaak en dépendent.
+- **Annoncez vos Jodi à temps.** Un Jodi oublié après le premier pli gagné peut encore se placer après le troisième ; au-delà, il est perdu.
+- **Le Thunee se tente avec les Valets.** Il faut au moins le Valet et le 9 de sa couleur longue, et des maîtresses ailleurs.
+- **Connaissez les règles de la table.** Au Thunee, les accusations font partie du jeu : un mot de trop, une couleur non fournie, et ce sont 4 balls perdues.
+
+### Variantes
+
+**Partie en 13 balls.** Dans beaucoup de tables, une partie se joue en 13 balls dès qu'un Khanaak a été annoncé, voire toujours.
+
+**Deux d'écart.** À 11-11, il faut gagner avec deux balls d'avance.
+
+**Appel à l'aveugle.** Un joueur de l'équipe du donneur appelle 10 sans regarder ses cartes ; réussi, il compte double.
+
+**Thunee à l'aveugle.** Annoncé après avoir vu seulement quatre cartes ; il vaut 6 balls.
+
+**Royals.** Annonce proche du Thunee, mais avec l'ordre des cartes inversé : Dame, Roi, 10, As, 9, Valet.
+
+**Thunee à six et à deux.** À six, deux équipes de trois, avec des annonces propres ; à deux, des formes à deux donnes ou à cartes visibles.
+
+**Thuni nigérian.** Jeu distinct : 32 cartes (Valet, 9, As, 10, Roi, Dame, 8, 7), huit cartes par joueur, enchères en nombre de plis ; on joue en 16 points.
+
+### Aide-mémoire {#memo-thunee}
+- **Cartes :** 24 cartes ; dans chaque couleur V 30, 9 20, As 11, 10 10, R 3, D 2 ; 304 points en tout ; les 6 servent à marquer.
+- **Donne :** sens inverse des aiguilles d'une montre ; 4 cartes, choix de l'atout par le voisin de droite du donneur (carte cachée ou « dernière carte »), enchères, puis 2 cartes.
+- **Enchères :** 10, 20… 100, puis 104 ; le dernier appelant fait l'atout et paie son enchère aux adversaires.
+- **Obligations :** fournir ; couper libre ; sous-couper seulement avec rien que des atouts.
+- **Jodi :** juste après le 1er ou le 3e pli gagné ; R-D 20 (atout 40), R-D-V 30 (atout 50).
+- **Décompte :** l'équipe qui compte doit faire 105, ajustée par l'enchère, les Jodi et le dernier pli (10).
+- **Balls :** donne ordinaire 1 (2 à l'équipe qui compte après une enchère) ; Thunee 4 ; Double 2 ; Khanaak 3 ; chute ou faute : 4 aux adversaires.
+- **Fin de partie :** 12 balls (13 selon les tables) ; à 11, pas de Double.
+
+### Verdict
+
+Le Thunee est un jeu d'équipe riche et bruyant, pour des joueurs qui connaissent déjà la Belote ou le Klaverjas et cherchent plus de tension : chaque donne peut basculer sur une annonce. Son revers est sa complexité réglementaire : beaucoup de règles locales, des pénalités sévères, et un vocabulaire qu'il vaut mieux apprendre avec des joueurs expérimentés. Bien maîtrisé, c'est l'un des jeux de plis les plus vivants du monde.
+
+## Spar {#jeu-spar}
+*Jeux voisins : Sipa (Togo), Jeu de carte (Bénin), Agram (Niger), Fapfap (Cameroun)*
+
+- **Famille :** jeu de plis (dernier pli)
+- **Joueurs :** 2 à 7 (idéal : 3 ou 4, chacun pour soi)
+- **Matériel :** 1 jeu de 52 cartes dont on retire les 2, 3, 4, 5 et l'As de pique (35 cartes) ; jetons, cailloux ou bloc et crayon
+- **Durée d'une partie :** 2 à 3 min par donne ; 20 à 30 min pour une partie aux points
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Régional (très répandu au Ghana ; jeux voisins dans toute l'Afrique de l'Ouest)
+- **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
+- **Fun :** 4/5 — des donnes éclair et un dernier pli qui se joue comme un duel
+- **Challenge :** 3/5 — tout se joue sur la préparation des deux derniers plis, plus subtile qu'il n'y paraît
+
+*Aller à l'[aide-mémoire](#memo-spar).*
+
+### En bref
+
+Cinq cartes, cinq plis, pas d'atout, et **un seul pli qui compte : le dernier**. Les quatre premiers servent à prendre la main au bon moment ou à se débarrasser des cartes gênantes. Celui qui remporte le dernier pli gagne la donne, et davantage s'il le fait avec une petite carte, un 7 ou un 6.
+
+### Histoire et origine
+
+Pagat présente le Spar comme le jeu de cartes le plus populaire du Ghana, où il se joue volontiers pour de petites mises, réglées à chaque donne. Il appartient à une famille de jeux de « dernier pli » répandue en Afrique de l'Ouest : Sipa au Togo, Jeu de carte au Bénin, Agram au Niger, Fapfap au Cameroun. On le dit aussi joué au Nigeria, mais les sources consultées ne le documentent pas. Son origine n'est pas établie.
+
+### But du jeu
+
+Remporter le **cinquième et dernier pli** de chaque donne, si possible avec un 6 ou un 7, et cumuler le plus de points (ou de mises) au fil des donnes.
+
+### Mise en place
+
+On retire du jeu de 52 cartes les 2, 3, 4, 5 et l'**As de pique** : il reste **35 cartes**. Dans chaque couleur, de la plus forte à la plus faible : **As, Roi, Dame, Valet, 10, 9, 8, 7, 6**. Il n'y a **pas d'atout**.
+
+Le premier donneur est tiré au sort ; ensuite, **le gagnant de chaque donne distribue la suivante**. Il donne **5 cartes** à chacun, par 3 puis par 2 (une à une chez les joueurs sérieux), en commençant par son voisin et en finissant par lui-même. Le reste du paquet est mis de côté.
+
+### Déroulement
+
+1. Le voisin du donneur (à gauche si l'on joue dans le sens des aiguilles d'une montre) entame avec la carte de son choix.
+2. Chacun à son tour doit **fournir** s'il le peut ; sinon, il joue n'importe quelle carte, qui ne peut pas gagner le pli.
+3. La plus forte carte de la couleur demandée remporte le pli. Les cartes restent en tas visible au centre : on ne ramasse pas les plis.
+4. Le gagnant du pli entame le suivant.
+5. Après cinq plis, **le gagnant du dernier pli gagne la donne** ; les quatre premiers ne rapportent rien.
+
+**Pourquoi le 6 et le 7 valent plus.** Gagner le dernier pli avec un 6 n'est possible que si l'on a la main, qu'on entame ce 6 et que personne ne peut fournir. Gagner avec un 7 est à peine moins rare.
+
+### Décompte des points
+
+Le gagnant du dernier pli marque :
+
+- **3 points** s'il l'a remporté avec un **6** ;
+- **2 points** avec un **7** ;
+- **1 point** avec toute autre carte.
+
+Pour de l'argent, chaque autre joueur lui paie aussitôt 1, 2 ou 3 mises ; sinon, on tient un total cumulé. **Il n'y a pas de fin fixée** : on joue tant qu'on veut, ou jusqu'à un total convenu à l'avance.
+
+### Conseils de stratégie
+
+- **Pensez à l'envers.** Le vrai objectif est de gagner le quatrième pli pour entamer le cinquième, ou de garder une carte imbattable pour la fin.
+- **Lâchez les cartes moyennes au début.** Les premiers plis ne valent rien : débarrassez-vous de ce qui ne servira pas.
+- **Gardez une carte haute pour le quatrième pli** : elle vous donnera la main au moment décisif.
+- **Le 6 seul dans sa couleur est une arme.** Si plus personne n'a cette couleur, entamez-le au dernier pli : 3 points.
+- **Observez les défausses.** Un joueur qui ne fournit pas révèle qu'il n'a plus la couleur.
+
+### Variantes
+
+**Sept cartes.** Chacun reçoit 7 cartes (5 joueurs au plus) ; seul le septième pli compte.
+
+**Avec l'As de pique.** On joue à 36 cartes.
+
+**Redonne « sous dix ».** Un joueur sans carte au-dessus du 9 peut échanger ses cinq cartes contre cinq nouvelles, avant de jouer.
+
+**Cumul des deux derniers plis (Ghana).** Qui gagne les deux derniers plis avec des 6 ou des 7 marque les deux : 6 points pour deux 6, 5 pour un 6 et un 7, 4 pour deux 7.
+
+**Cailloux.** Une réserve de cailloux (10 ou 30) au centre ; chaque point en fait prendre un. Réserve vide, celui qui en a le plus gagne.
+
+**Sipa (Togo) et Jeu de carte (Bénin).** 31 cartes (de l'As au 7, sans l'As de pique) ; qui ne fournit pas pose sa carte face cachée. Seul le 7 est primé (2 points) ; au Togo, les deux ou trois derniers plis gagnés par des 7 valent 4 ou 6 points.
+
+### Aide-mémoire {#memo-spar}
+- **Cartes :** 35 cartes (sans 2 à 5 ni As de pique) ; As, R, D, V, 10, 9, 8, 7, 6 ; pas d'atout.
+- **Donne :** 5 cartes chacun (3 puis 2) ; le gagnant de la donne distribue la suivante.
+- **Obligations :** fournir si possible ; sinon carte libre, qui ne gagne pas ; le gagnant du pli entame.
+- **Plis :** 5 plis ; seul le dernier compte.
+- **Points :** dernier pli gagné par un 6 : 3 ; par un 7 : 2 ; autre carte : 1.
+- **Fin de partie :** libre, ou total convenu.
+
+### Verdict
+
+Le Spar est un petit bijou de simplicité : une règle qui tient en trois phrases, et pourtant une vraie réflexion sur l'art de gagner le pli qui compte. Il convient aux pauses courtes, aux tables nombreuses et aux enfants qui connaissent déjà l'obligation de fournir, comme au [Whist](#jeu-whist). Ceux qui cherchent une stratégie au long cours le trouveront répétitif : sur cinq cartes, le hasard de la donne pèse lourd.
+
 # 3. Rami, combinaisons et jeux de pêche
 
 Ce chapitre réunit deux grandes familles qui ont un point commun : on ne joue pas pour gagner des plis, on joue pour **assembler** des cartes. Dans les jeux de la famille du rami, chacun cherche à former dans sa main des **combinaisons** : des **séries** (ou brelans, carrés), c'est-à-dire plusieurs cartes de même rang, et des **suites** (ou séquences), c'est-à-dire des cartes qui se suivent dans une même couleur. À chaque tour, on **pioche** une carte, soit dans le **talon** (la pioche face cachée), soit sur la **défausse** (le tas face visible), puis on se **défausse** d'une carte. On **pose** ses combinaisons sur la table, on peut parfois **compléter** celles des autres, et le premier qui se débarrasse de toutes ses cartes **sort** (on dit aussi « fait rami » ou « ferme »). Les cartes qui ne servent à rien, celles qui restent en main, s'appellent le **bois mort** : ce sont elles qui coûtent des points.
@@ -5327,6 +6103,96 @@ Valeurs : joker 0, As 1, 2 à 10 à leur valeur, figures 10. Chaque joueur reç
 
 Un des meilleurs jeux de voyage : un seul paquet, des règles apprises en deux minutes, des parties rapides et une dose de bluff qui déclenche les rires. Les puristes du rami lui trouveront peu de profondeur, mais pour une table de cinq amis en terrasse, il est presque imbattable.
 
+## Tongits {#jeu-tongits}
+*Autres noms : Tong-its, Tung-it*
+
+- **Famille :** rami (rami à « knock »)
+- **Joueurs :** 3 exactement
+- **Matériel :** 1 jeu de 52 cartes, sans joker ; jetons
+- **Durée d'une partie :** 5 à 10 min par donne
+- **Âge conseillé :** dès 12 ans
+- **Diffusion :** Très répandu aux Philippines et dans la diaspora philippine ; Niche ailleurs
+- **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
+- **Fun :** 4/5 — l'annonce d'un « draw » et la réponse des adversaires tiennent du poker
+- **Challenge :** 3/5 — rami classique, mais le moment du draw et du sapaw se travaille
+
+*Aller à l'[aide-mémoire](#memo-tongits).*
+
+### En bref
+
+Le Tongits est le rami national des Philippines, pour trois joueurs. On y forme brelans et suites, mais on peut aussi arrêter la donne en annonçant un **draw**, pari que sa main est la plus faible en points, comme au [Tonk](#jeu-tonk) américain dont il dérive sans doute. Les adversaires se couchent ou relèvent le défi.
+
+### Histoire et origine
+
+Son origine est mal connue. Sa parenté avec le Tonk, jeu américain des années 1930, laisse penser que des soldats américains l'ont apporté, sans preuve établie. Il est signalé dans le nord de Luçon, notamment chez les Ilocanos, puis dans le Pangasinan sous le nom de Tung-it dans les années 1980, avant de gagner tout l'archipel. Depuis les années 2010, les applications en ligne l'ont répandu chez les travailleurs philippins expatriés.
+
+### But du jeu
+
+Gagner la donne : en plaçant toutes ses cartes (tongits), ou avec le plus faible total de cartes non combinées lors d'un draw ou quand la pioche s'épuise.
+
+### Mise en place
+
+L'as est bas (as-2-3 est une suite, dame-roi-as non). Valeur des cartes restées en main : as 1, 2 à 10 leur valeur, figures 10.
+
+Avant chaque donne, chacun met 2 jetons dans une **cagnotte**. On distribue une à une : **13 cartes au donneur, 12 aux deux autres** ; le reste forme la pioche. Le gagnant d'une donne distribue la suivante.
+
+### Déroulement
+
+Le donneur joue le premier, sans piocher ; on tourne ensuite dans le sens inverse des aiguilles d'une montre. À chaque tour :
+
+1. **Piocher** à la pioche, ou prendre la dernière défausse, seulement si elle complète aussitôt une combinaison qu'on pose.
+2. **Poser** (facultatif) un **brelan**, un **carré** ou une **suite** de 3 cartes ou plus dans la même couleur. Qui a posé au moins une combinaison est **ouvert**. Un carré peut être posé face cachée : il ouvre sans se dévoiler.
+3. **Sapaw** (facultatif) : ajouter des cartes à n'importe quelle combinaison posée, la sienne ou celle d'un adversaire.
+4. **Défausser** une carte.
+
+**Fins de donne :**
+
+- **Tongits :** un joueur a placé toutes ses cartes en combinaisons et en sapaw ; il gagne.
+- **Draw :** au début de son tour, avant de piocher, un joueur ouvert annonce « draw ». C'est interdit si un adversaire a fait un sapaw sur ses combinaisons depuis son dernier tour, ou s'il en a fait un lui-même sur les siennes au tour précédent. Chaque adversaire ouvert se couche ou relève (challenge) ; un joueur non ouvert est couché d'office. Si tous se couchent, l'annonceur gagne ; sinon, le plus petit total de cartes non combinées gagne, et l'égalité profite au challenger.
+- **Pioche épuisée :** après le tour de qui a pris la dernière carte, le plus petit total parmi les joueurs ouverts gagne ; à égalité, celui qui a pris la dernière carte, sinon le joueur à sa droite.
+
+Qui n'a rien posé en fin de donne est **brûlé** (sunog) et perd d'office.
+
+### Décompte des points
+
+Chaque perdant paie au gagnant :
+
+- 1 jeton pour la donne ;
+- 1 jeton par as du gagnant (en main ou dans ses propres combinaisons) ;
+- 3 jetons par carré secret du gagnant (caché ou face cachée) ;
+- 3 jetons au lieu de 1 pour un tongits ou un draw gagné après challenge ;
+- 1 jeton de plus si le perdant est brûlé.
+
+La cagnotte revient à qui gagne deux donnes d'affilée.
+
+### Conseils de stratégie
+
+- **Ouvrez tôt :** rester fermé expose à être brûlé et interdit le draw.
+- **Videz les figures isolées :** un petit total est votre meilleure défense.
+- **Le sapaw est une arme :** une carte ajoutée à la combinaison d'un adversaire prêt à annoncer l'en empêche au tour suivant.
+- **Relevez avec discernement :** l'égalité vous profite, mais un challenge perdu coûte cher.
+
+### Variantes
+
+**Paiements réduits.** 2 jetons au lieu de 3 pour le carré secret, le tongits et le draw contesté.
+
+**Suite longue.** Certains groupes paient 3 jetons pour une suite de cinq cartes ou plus du gagnant.
+
+**Avec jokers.** Les applications proposent un mode à deux jokers, aux paiements propres.
+
+### Aide-mémoire {#memo-tongits}
+- **Donne :** 3 joueurs, 52 cartes ; 13 au donneur, 12 aux autres ; 2 jetons chacun à la cagnotte.
+- **Tour :** piocher (défausse seulement pour poser aussitôt), poser, sapaw, défausser.
+- **Combinaisons :** brelan, carré (posable face cachée), suite de 3+ de même couleur ; as bas.
+- **Valeurs :** as 1, 2 à 10 leur valeur, figures 10.
+- **Draw :** joueur ouvert, avant de piocher, sans sapaw subi ; égalité au challenger.
+- **Fin :** tongits, draw, pioche épuisée ; non ouvert = brûlé.
+- **Paiements :** 1, +1 par as, +3 par carré secret, 3 pour tongits ou draw contesté, +1 si brûlé.
+
+### Verdict
+
+Le Tongits est un excellent rami à trois, nerveux, qui ajoute au [Rami](#jeu-rami) un vrai jeu de bluff grâce au draw et au sapaw. Il convient parfaitement à un trio qui aime jouer quelques jetons. Ses limites : trois joueurs exactement, et des barèmes qui changent d'une table à l'autre.
+
 ## Cribbage {#jeu-cribbage}
 *Autres noms : Crib ; Cribbage à six cartes*
 
@@ -5518,7 +6384,7 @@ La partie se joue en 11 points ; si les deux camps dépassent 11 dans la même 
 
 **Scopa d'assi (ou Asso piglia tutto).** L'As jouée capture toutes les cartes de la table (sauf, selon les tables, si un autre As s'y trouve) ; cette prise ne compte pas comme une scopa. Variante très populaire, notamment dans le sud de l'Italie.
 
-**Scopa a quindici (Escoba).** On capture des cartes dont la somme, **avec** la carte jouée, fait 15. C'est le principe de l'Escoba espagnole, très jouée en Espagne et en Amérique latine.
+**Scopa a quindici (Escoba).** On capture des cartes dont la somme, **avec** la carte jouée, fait 15. C'est le principe de l'[Escoba](#jeu-escoba) espagnole, très jouée en Espagne et en Amérique latine, qui a sa propre fiche.
 
 **Scopa à 21 points.** Pour des parties plus longues, on joue en 21.
 
@@ -5602,6 +6468,87 @@ Identique à la Scopa : cartes, deniers, settebello, primiera, scopas. Beaucoup
 ### Verdict
 
 Un jeu exigeant et superbe, pour quatre joueurs qui aiment calculer et qui sont prêts à apprendre ensemble. Il déplaira à ceux qui veulent juste s'amuser en bavardant : au Scopone, on se concentre, et les reproches entre partenaires font partie du folklore.
+
+## Escoba {#jeu-escoba}
+*Autres noms : Escoba del quince, Escoba de 15*
+
+- **Famille :** pêche (capture de cartes sur la table)
+- **Joueurs :** 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
+- **Matériel :** 1 jeu espagnol de 40 cartes (ou un jeu de 52 sans les 8, 9 et 10) ; bloc et crayon
+- **Durée d'une partie :** environ 30 min
+- **Âge conseillé :** dès 7 ans
+- **Diffusion :** Très répandu en Espagne, en Argentine, en Uruguay, au Chili et au Paraguay
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 4/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
+- **Challenge :** 3/5 — un peu plus de calcul qu'à la Scopa, la même marge par la mémoire des cartes
+
+*Aller à l'[aide-mémoire](#memo-escoba).*
+
+### En bref
+
+L'Escoba est la sœur espagnole de la [Scopa](#jeu-scopa), dont elle reprend le déroulement et presque tout le décompte, avec une différence qui change tout : on capture des cartes qui, **ajoutées** à la carte jouée, font **15**. Un 5 prend un roi ; un as prend deux 7. Vider la table, c'est faire une « escoba » (balai) : un point.
+
+### Histoire et origine
+
+L'Escoba descend de la Scopa a quindici italienne, et son décompte de la « setenta » vient du Primero, jeu d'argent de la Renaissance. Elle s'est imposée en Espagne puis dans le Cône Sud, où elle est, avec le [Truco](#jeu-truco), l'un des grands jeux des cartes espagnoles. Le fabricant Fournier en a diffusé une règle simplifiée, d'où plusieurs manières de compter la setenta ; les usages varient d'un pays, voire d'une famille, à l'autre.
+
+### But du jeu
+
+Atteindre le premier **21 points** dans la règle de référence (15 dans beaucoup de familles), en marquant pour les escobas et pour certaines prises.
+
+### Mise en place
+
+**Le paquet.** 40 cartes : oros (deniers), copas (coupes), espadas (épées), bastos (bâtons). As à 7 à leur valeur, **sota** 8, **caballo** 9, **rey** 10 ; ces figures portent pourtant les numéros 10, 11 et 12, ce qui trompe les débutants. Avec un jeu de 52 sans les 8, 9 et 10 : carreaux pour les oros, valet 8, dame 9, roi 10.
+
+**La distribution.** On donne et on joue dans le sens inverse des aiguilles d'une montre (gardez votre sens habituel si vous préférez). Trois cartes à chacun, puis **4 cartes** face visible au centre. Si ces quatre cartes font exactement **15**, le donneur les ramasse et marque une escoba ; si elles font **30**, deux escobas. Le joueur suivant entame alors sur une table vide.
+
+### Déroulement
+
+1. Le joueur à droite du donneur commence.
+2. On joue une carte. Si elle fait **15** avec une ou plusieurs cartes de la table, on peut les capturer (une seule combinaison par coup) ; sinon, elle reste sur la table. Avec un 3 : un caballo et un 3, un 7 et un 5, ou un rey et un 2.
+3. **Prise libre ou obligatoire ?** La règle de référence la laisse libre ; beaucoup de tables, en Espagne comme en Argentine, sanctionnent au contraire la prise oubliée (*renuncio*), selon ce qui a été convenu.
+4. Une prise qui vide la table est une **escoba** : la carte preneuse se range face visible en travers du tas.
+5. Quand chacun a joué ses trois cartes, on en redonne trois, sans rien poser sur la table, jusqu'à épuisement du paquet ; les cartes restantes vont au dernier preneur, sans escoba.
+
+### Décompte des points
+
+1 point pour chacun de ces éléments, égalité = personne :
+
+- **Cartes :** le plus de cartes ;
+- **Oros :** le plus d'oros ;
+- **Siete de oros**, dit *siete de velo* ou *guindis* ;
+- **Setenta :** la meilleure primiera, calculée comme à la Scopa ; la règle simplifiée Fournier donne ce point à qui a pris le plus de 7 ;
+- **Escobas :** 1 point chacune.
+
+Si les deux camps passent le but dans la même donne, le plus haut gagne ; à égalité, on rejoue une donne.
+
+### Conseils de stratégie
+
+- **Comptez la table avant de jeter.** Si la table plus une carte de 1 à 10 peut faire 15, l'adversaire tient peut-être une escoba ; mieux vaut laisser un total d'au moins 15.
+- **À prise égale**, choisissez celle qui contient le 7 d'oros, un 7 ou des oros.
+- **Prenez large :** trois petites cartes valent mieux, pour le point des cartes, qu'une figure seule.
+- **Retenez les 7 sortis :** ce sont les cartes les plus précieuses.
+
+### Variantes
+
+**Bonus.** Selon les tables : 2 points pour les dix oros, 2 points pour plus de 30 cartes, 3 points pour les quatre 7.
+
+**Oros à 2 points.** Certaines tables espagnoles comptent 2 points pour la majorité d'oros.
+
+**Desescoba.** À l'envers : celui qui marque le moins gagne.
+
+### Aide-mémoire {#memo-escoba}
+- **Cartes :** 40 ; as à 7 à leur valeur, sota 8, caballo 9, rey 10 ; oros = carreaux.
+- **Donne :** 3 cartes chacun, 4 sur la table (15 = escoba au donneur, 30 = deux) ; puis 3 à chacun.
+- **Prise :** carte jouée + cartes de la table = 15 ; libre, ou obligatoire selon les tables.
+- **Escoba :** vider la table = 1 point.
+- **Fin de donne :** cartes restantes au dernier preneur, sans escoba.
+- **Points :** cartes, oros, 7 d'oros, setenta (ou majorité de 7), escobas.
+- **Fin de partie :** 21 points (ou 15).
+
+### Verdict
+
+L'Escoba plaira à ceux qui aiment la Scopa et veulent un peu plus d'arithmétique : la somme à 15 multiplie les prises et anime la table. Excellente à deux, très bonne en équipes, elle fait calculer les enfants sans qu'ils s'en aperçoivent. Seul défaut : la diversité des usages ; fixez le but, le renuncio et la setenta avant la première donne.
 
 ## Cassino {#jeu-cassino}
 *Autres noms : Casino, Royal Casino (variante)*
@@ -5760,6 +6707,101 @@ Les règles de capture sont celles de la Scopa : on joue une carte, on prend ob
 ### Verdict
 
 La Chkobba a tous les charmes de la Scopa et se joue avec un jeu de cartes ordinaire, ce qui la rend facile à sortir n'importe où. C'est un jeu de partage et de conversation, idéal pour initier les enfants au calcul mental. Les amateurs de stratégie pure lui préféreront le Scopone.
+
+## Ronda {#jeu-ronda}
+*Autres noms : Ronda marocaine, Rounda*
+
+- **Famille :** pêche
+- **Joueurs :** 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
+- **Matériel :** 1 jeu de 40 cartes espagnoles, ou 1 jeu de 52 cartes dont on retire les 8, 9 et 10 ; jetons ou bloc et crayon
+- **Durée d'une partie :** environ 20 à 40 min (partie en 41 points)
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Très répandu au Maroc ; présent dans la diaspora marocaine en France, en Espagne et en Belgique
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 5/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
+- **Challenge :** 3/5 — mémoire des cartes jouées et sens du moment, sans la profondeur arithmétique de la Scopa
+
+*Aller à l'[aide-mémoire](#memo-ronda).*
+
+### En bref
+
+La Ronda est le grand jeu de pêche du Maroc. On capture une carte de même valeur sur la table, et avec elle toute la suite qui la prolonge. On marque des points en cours de jeu : en annonçant une paire (**ronda**) ou un brelan (**tringa**) dans sa main, en « tapant » la carte que l'adversaire vient de poser, en vidant la table (**missa**). Le tout se joue en 41 points, souvent avec des jetons.
+
+### Histoire et origine
+
+Le jeu se joue avec les cartes espagnoles, très présentes au Maroc depuis le protectorat espagnol du Nord, et son vocabulaire mêle l'espagnol (*ronda*, *mesa*, *caída*), le français (*taper*) et l'arabe dialectal (*b'khamsa*, « cinq », *b'achra*, « dix »). Son origine exacte n'est pas documentée ; le nom renvoie à un jeu espagnol ancien, mais le lien précis entre les deux reste incertain. Pagat la décrit comme très populaire autour de Rabat, Marrakech et Fès, ainsi que dans le Nord (Tanger, Tétouan, Oujda, Ceuta, Melilla) ; on la rencontre aussi dans l'ouest de l'Algérie, selon des témoignages qu'il est difficile de recouper. Elle se transmet en famille et dans les cafés, et beaucoup de joueurs maghrébins de France la pratiquent à côté de la [Chkobba](#jeu-chkobba), sa cousine tunisienne.
+
+Ne confondez pas le jeu et l'annonce : dans d'autres jeux de pêche maghrébins, « ronda » désigne seulement la paire annoncée en début de donne.
+
+### But du jeu
+
+Être le premier camp à atteindre **41 points**, en cumulant les annonces, les captures spectaculaires et le surplus de cartes ramassées en fin de donne. La partie s'arrête dès que le total est atteint, même au milieu d'une donne.
+
+### Mise en place
+
+**Le paquet.** 40 cartes espagnoles (bâtons, coupes, épées, deniers) : 1 à 7, puis valet (10), cavalier (11) et roi (12). Avec un jeu français, on retire les 8, 9 et 10 : le Valet suit le 7, puis la Dame et le Roi. **Les couleurs ne comptent pas** : seules les valeurs servent.
+
+**L'ordre des suites** est 1, 2, 3, 4, 5, 6, 7, Valet, Dame (ou cavalier), Roi : le Valet est considéré comme voisin du 7.
+
+**La donne.** On joue dans le **sens inverse des aiguilles d'une montre**. Le joueur à gauche du donneur coupe. Le donneur distribue **3 cartes** à chacun, en commençant par son voisin de droite, puis pose **4 cartes face visible** sur la table. Ces 4 cartes doivent être de valeurs différentes et ne pas former une suite de quatre ; sinon, la carte fautive retourne dans le paquet et on la remplace.
+
+À 4 joueurs, les partenaires sont assis face à face et mettent leurs prises en commun. Le jeu à 3 existe, chacun pour soi.
+
+### Déroulement
+
+1. **Annonces.** Après avoir regardé ses 3 cartes et avant de jouer sa première carte, on annonce **« ronda »** si l'on a une paire, **« tringa »** (ou *tringla*) si l'on a un brelan. On ne dit pas la valeur.
+2. **Jouer.** Le voisin de droite du donneur commence. À son tour, on pose une carte face visible. Si elle a la même valeur qu'une carte de la table, **la prise est obligatoire** : on ramasse la carte jouée, la carte égale, et toutes les cartes qui suivent **en suite montante**. Exemple : un 6 joué sur une table 6, 7, Valet, Roi prend 6, 6, 7 et Valet ; le Roi reste, car la Dame manque. Sans carte égale, la carte reste sur la table. Les prises se gardent face cachée.
+3. **Taper (caída, este).** Prendre avec une carte égale la carte que le joueur précédent vient de poser rapporte **1 point** ; on annonce « un ». À 3 ou 4 joueurs, si le suivant pose une troisième carte égale, il annonce « cinq » (*b'khamsa*), marque **5 points** et prend les trois cartes ; une quatrième carte égale vaut **10 points** (*b'achra*). Le coup ne compte pas si la carte précédente est prise seulement comme élément d'une suite, ni si l'on prend la dernière carte d'une distribution avec la première de la suivante.
+4. **Missa (mesa).** Vider la table rapporte **1 point**. Combinée à un « taper », elle donne 2, 6 ou 11 points. Vider la table avec la toute dernière carte du donneur ne compte pas comme missa.
+5. **Redistribuer.** Quand toutes les mains sont vides, le donneur redonne 3 cartes à chacun, rien sur la table ; il prévient lors de la dernière distribution. On fait une nouvelle série d'annonces à chaque distribution.
+6. **Fin de donne.** Les cartes restées sur la table vont au dernier joueur qui a pris. La donne suivante passe à droite.
+
+### Décompte des points
+
+**Les annonces.** Une ronda vaut **1 point**, une tringa **5 points**. Si plusieurs camps annoncent, la meilleure annonce prend tout : une tringa bat une ronda, et à égalité de type la plus haute valeur l'emporte (Roi en haut, As en bas). Exemples : deux rondas, la meilleure marque 2 ; ronda contre tringa, la tringa marque 6 ; deux tringas, la meilleure marque 10. Deux rondas de même valeur se partagent les points.
+
+**Les pénalités.** Une ronda non annoncée et découverte en cours de jeu donne 1 point à l'adversaire, une tringa 5 points. Une fausse annonce est annulée et l'adversaire reçoit 1 ou 5 points.
+
+**Les cartes.** En fin de donne, à 2 ou 4 joueurs, le camp qui a plus de 20 cartes marque **1 point par carte au-delà de 20** (26 cartes valent 6 points). À 3 joueurs, chacun marque 1 point par carte au-delà de 13.
+
+**Fin de partie.** Le premier camp à **41 points** gagne, immédiatement. Une annonce seule peut donc conclure la partie avant même la première carte jouée.
+
+### Conseils de stratégie
+
+- **Ne posez pas une carte qui se laisse taper.** Jeter un 5 alors que deux 5 sont encore inconnus, c'est offrir un point, voire cinq. Préférez une valeur dont vous avez vu passer les trois autres exemplaires.
+- **Comptez les cartes par valeur.** Avec 4 exemplaires seulement, on sait très vite quelles valeurs sont « mortes » et lesquelles restent dangereuses.
+- **Surveillez les suites.** Une carte qui complète une suite sur la table (un 4 posé à côté de 5 et 6) prépare une grosse prise pour l'adversaire qui tiendra le 4 suivant.
+- **Gardez une carte égale à une carte de la table** pour le tour où elle vous rapportera le plus : une prise de suite ou une missa.
+- **La fin de donne compte double** : le dernier preneur ramasse la table. Le donneur, qui joue en dernier, doit garder une carte capable de prendre.
+- **Le bluff est permis.** Annoncer une ronda que l'on n'a pas peut retarder la victoire adverse quand l'issue se joue à un point, au prix d'une pénalité si l'on est démasqué. Contester une annonce est risqué : si l'on se trompe, le camp adverse gagne la partie.
+
+### Variantes
+
+**Partie en 25 points.** Plus courte, pratique pour l'apprentissage.
+
+**Devoir du donneur.** Dans le jeu avancé, la dernière carte du donneur doit prendre : s'il prend avec un Roi, son camp marque 5 points ; s'il ne prend rien, ou s'il joue un As, l'adversaire marque 5 points. Certaines tables appliquent cette règle dès qu'on joue en 41.
+
+**Mains de 4 cartes.** À 4 joueurs, la première distribution donne parfois 4 cartes à chacun sans carte sur la table ; à 2, certaines tables jouent toujours avec 4 cartes. Deux rondas valent alors 2 points ; quatre cartes égales comptent comme deux rondas, pas comme une tringa.
+
+**Paiement en cartes.** Au lieu de jetons, on paie chaque point en prenant des cartes dans le tas de l'adversaire ; le décompte de fin de donne se fait sur le tas final.
+
+**As maître.** Certaines tables font de l'As la meilleure ronda, devant le Roi.
+
+**Barèmes locaux du « taper ».** Selon les régions, le troisième « taper » vaut 6 points et le quatrième 15, ou une ronda cachée coûte 5 points comme une tringa. Fixez le barème avant de commencer.
+
+### Aide-mémoire {#memo-ronda}
+- **Cartes :** 40 cartes (sans 8, 9, 10 dans un jeu français) ; suite 1 à 7, Valet, Dame, Roi ; couleurs sans importance.
+- **Donne :** sens inverse des aiguilles d'une montre ; 3 cartes chacun et 4 sur la table (valeurs différentes, pas de suite de 4) ; puis 3 cartes chacun jusqu'à la fin du paquet.
+- **Annonces :** avant sa première carte ; ronda (paire) 1, tringa (brelan) 5 ; la meilleure annonce prend tout ; oubli ou fausse annonce : 1 ou 5 à l'adversaire.
+- **Prise :** obligatoire sur une carte égale ; on prend aussi la suite montante qui suit.
+- **Taper :** prendre la carte qui vient d'être jouée : 1 ; troisième carte égale : 5 ; quatrième : 10.
+- **Missa :** vider la table : 1 (2, 6 ou 11 avec un taper) ; pas avec la toute dernière carte.
+- **Fin de donne :** table au dernier preneur ; 1 point par carte au-delà de 20 (au-delà de 13 à 3 joueurs).
+- **Fin de partie :** 41 points, dès qu'ils sont atteints (25 en partie courte).
+
+### Verdict
+
+La Ronda est un jeu de pêche plus vif que la [Scopa](#jeu-scopa) : pas de sommes à calculer, mais des points qui tombent à chaque tour et une tension permanente sur la carte que l'on pose. Elle convient à tous les âges et se joue avec un jeu ordinaire amputé de trois valeurs. Ceux qui aiment le calcul et les combinaisons la trouveront plus légère que la Scopa ; ceux qui aiment la parole, le bluff et les coups de théâtre l'adopteront.
 
 ## Cuarenta {#jeu-cuarenta}
 *Autres noms : 40*
@@ -6200,6 +7242,96 @@ Le plus souvent, on ne compte pas : chaque manche a un gagnant. Pour une partie
 
 Un jeu d'enfance que des millions d'Allemands connaissent par cœur. Plus court et un peu plus serré que le Huit américain grâce au petit paquet, il a les mêmes qualités (simplicité, rythme) et les mêmes limites (forte part de chance). C'est un bon moyen de profiter d'un jeu de 32 cartes de belote quand les enfants sont trop jeunes pour les jeux de plis.
 
+## Kadi {#jeu-kadi}
+*Autres noms : Niko Kadi*
+
+- **Famille :** jeu de défausse
+- **Joueurs :** 2 à 5 (idéal : 3 ou 4)
+- **Matériel :** 1 jeu de 52 cartes et 2 jokers (54 cartes)
+- **Durée d'une partie :** 5 à 15 min par manche
+- **Âge conseillé :** dès 8 ans
+- **Diffusion :** Régional (très répandu au Kenya ; joué ailleurs en Afrique de l'Est)
+- **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
+- **Fun :** 4/5 — contre-attaques en chaîne, annonces criées et fins de manche à suspense
+- **Challenge :** 3/5 — la règle de sortie oblige à préparer sa dernière main, ce qui manque au Huit américain
+
+*Aller à l'[aide-mémoire](#memo-kadi).*
+
+### En bref
+
+Le Kadi est le grand jeu de défausse du Kenya, cousin du [Huit américain](#jeu-huit-americain) : on pose une carte de même couleur ou de même valeur, et les cartes spéciales font piocher, sauter un tour ou inverser le sens. Sa particularité est la sortie : on ne finit qu'avec certaines cartes, en un seul coup, après avoir prévenu la table au tour précédent par **« Niko kadi ! »** (*niko* signifie « je suis » en swahili, *kadi* vient de l'anglais *card* : « je suis à la carte »).
+
+### Histoire et origine
+
+Aucune source fiable ne retrace l'origine du Kadi. Il appartient à la famille des jeux « même couleur ou même valeur », avec le Huit américain, le [Mau-Mau](#jeu-mau-mau) et le Switch britannique ; la présence anglaise en Afrique de l'Est rend probable une filiation, sans que rien ne la prouve. On y joue partout au Kenya, en famille et entre amis, et de nombreuses applications l'ont adapté. L'expression « Niko kadi » est passée dans la langue courante : on l'a vue reprise pour dire qu'on est inscrit sur les listes électorales, c'est-à-dire qu'on a sa carte d'électeur.
+
+Il n'existe **pas de règle officielle**. La version ci-dessous recoupe les règles écrites les plus citées ; les points où elles divergent sont signalés.
+
+### But du jeu
+
+Être le premier à se débarrasser de toutes ses cartes, par un coup de sortie valide et annoncé.
+
+### Mise en place
+
+On utilise 54 cartes. Seuls comptent la couleur, la valeur et le rôle des cartes :
+
+- **Pénalité :** 2 (fait piocher 2 cartes), 3 (3 cartes), joker (5 cartes) ;
+- **Question :** Dame et 8 ;
+- **Saut :** Valet ;
+- **Retour :** Roi ;
+- **Changement de couleur :** As ;
+- **Réponse :** 4, 5, 6, 7, 9 et 10.
+
+Le donneur distribue **4 cartes** à chacun (3 dans certaines familles). Le reste forme la pioche. On retourne la carte du dessus pour lancer le talon ; si c'est une carte spéciale, on la remet dans le paquet et on en retourne une autre.
+
+### Déroulement
+
+1. Le voisin du donneur commence. On pose une carte de **même couleur ou de même valeur** que celle du talon. Selon la plupart des règles, on peut poser en une fois plusieurs cartes qui s'enchaînent, par exemple de même valeur.
+2. Si l'on ne peut ou ne veut pas jouer, on pioche une carte et le tour passe. Une carte posée à tort coûte une carte de pénalité.
+3. **Pénalités.** Après un 2, un 3 ou un joker, le suivant pioche 2, 3 ou 5 cartes, sauf s'il **contre** avec une carte de pénalité de même valeur (la pénalité s'additionne et passe au suivant) ou avec un **As**, qui l'annule.
+4. **Questions.** Après une Dame ou un 8, il faut aussitôt poser une carte réponse qui s'y accorde (en général de même couleur). Sans réponse, on pioche.
+5. **Valet.** Le suivant saute son tour, sauf s'il pose lui-même un Valet, qui renvoie l'effet plus loin.
+6. **Roi.** Le sens du jeu s'inverse ; un autre Roi peut le rétablir.
+7. **As.** Il se pose sur n'importe quelle carte et l'on demande la couleur qu'on veut.
+8. **Niko kadi.** Qui pourra sortir au tour suivant doit l'annoncer à la fin de son tour. Sans cette annonce, il ne peut pas sortir.
+9. **Sortir.** On pose **toutes ses cartes restantes en un seul coup**, en finissant par une carte réponse (une question suivie de sa réponse est acceptée). On ne sort jamais sur une carte de pénalité, un Valet, un Roi, un As ou un joker.
+10. Pioche vide : on garde la carte du dessus du talon et l'on mélange le reste.
+
+### Décompte des points
+
+Le Kadi se joue le plus souvent sans score : le premier sorti gagne la manche. Les règles écrites ne donnent pas de barème ; pour tenir un score, on peut compter les manches gagnées ou emprunter celui du Huit américain.
+
+### Conseils de stratégie
+
+- **Préparez la sortie.** Une main de cartes spéciales ne gagne pas : gardez une ou deux cartes réponse pour finir.
+- **Vérifiez à chaque fin de tour** si vous pouvez sortir au suivant : oublier « Niko kadi » ruine une main gagnante, mais l'annoncer attire les attaques.
+- **Gardez un As ou un 2** pour frapper le joueur qui vient d'annoncer.
+- **Ne gardez pas une question sans réponse** : elle vous oblige à piocher.
+- **Comptez les jokers** : une fois les deux tombés, la menace d'une pioche de cinq disparaît.
+
+### Variantes
+
+**Valet de pénalité.** Dans certaines régions, le Valet fait piocher 5 cartes au lieu de faire sauter un tour.
+
+**As de pique.** Certaines versions en font une carte plus puissante que les autres As ; son pouvoir exact varie.
+
+**As réponse.** Certaines règles comptent l'As parmi les cartes réponse et permettent de sortir avec lui.
+
+**Annonce à la dernière carte.** Certaines versions remplacent « Niko kadi » par l'obligation de dire « Kadi » quand il ne reste qu'une carte, comme le « Carte ! » du Huit américain.
+
+### Aide-mémoire {#memo-kadi}
+- **Cartes :** 54 (52 et 2 jokers) ; 4 cartes chacun (parfois 3) ; carte retournée jamais spéciale.
+- **Jouer :** même couleur ou même valeur ; sinon piocher une carte.
+- **Pénalités :** 2, 3, joker font piocher 2, 3, 5 ; contre par la même valeur (cumul) ou par un As.
+- **Questions :** Dame et 8 ; répondre aussitôt (4, 5, 6, 7, 9, 10), sinon piocher.
+- **Spéciales :** Valet fait sauter le suivant ; Roi inverse le sens ; As change la couleur.
+- **Niko kadi :** à annoncer à la fin du tour qui précède la sortie.
+- **Sortie :** toutes ses cartes en un coup, finissant par une carte réponse.
+
+### Verdict
+
+Le Kadi plaira à ceux qui aiment le Huit américain mais le trouvent trop simple : l'obligation d'annoncer et de sortir avec la bonne carte ajoute de la planification et beaucoup de tension en fin de manche. Il se joue vite, de 2 à 5, avec un jeu ordinaire. Son défaut est l'absence de règle commune : fixez le rôle des cartes spéciales avant la première donne.
+
 ## Sept {#jeu-sept}
 *Autres noms : Sevens, Domino, Card Dominoes, Fan Tan, Parliament (Grande-Bretagne), le Sept de carreau*
 
@@ -6529,7 +7661,7 @@ Chaque perdant paie au gagnant un point par carte restante (jusqu'à 9 cartes), 
 
 **Big Two à 3** : on donne 17 cartes chacun ; la 52e est posée face visible et revient au détenteur du 3 de carreau.
 
-**Tiến lên** (Vietnam) : sans mains de cinq cartes, mais avec des suites de toute longueur et des « bombes » (carré, suites de paires) qui coupent les 2.
+**[Tiến lên](#jeu-tien-len)** (Vietnam, voir sa fiche) : sans mains de cinq cartes, mais avec des suites de toute longueur et des « bombes » (carré, suites de paires) qui coupent les 2.
 
 ### Aide-mémoire {#memo-big-two}
 - **Cartes :** 52 ; ordre 3 … R, as, 2 ; couleurs carreau < trèfle < cœur < pique (Pusoy Dos : trèfle < pique < cœur < carreau).
@@ -6543,6 +7675,94 @@ Chaque perdant paie au gagnant un point par carte restante (jusqu'à 9 cartes), 
 ### Verdict
 
 Le Big Two est l'un des jeux de grimpe les plus équilibrés : chacun a treize cartes, il n'y a pas d'échange de cartes ni de hiérarchie, et la qualité de la planification fait la différence sur plusieurs manches. Ceux qui connaissent le poker en adopteront immédiatement le vocabulaire. Il lui manque l'aspect social du Président, mais pas grand-chose d'autre.
+
+## Tiến lên {#jeu-tien-len}
+*Autres noms : Tien len miền Nam (« du Sud »), Thirteen, Viet Cong ou VC (aux États-Unis), Killer*
+
+- **Famille :** défausse (jeu de grimpe)
+- **Joueurs :** 2 à 4 (idéal : 4, chacun pour soi)
+- **Matériel :** 1 jeu de 52 cartes, sans joker ; jetons pour les pénalités
+- **Durée d'une partie :** 5 à 10 min par donne
+- **Âge conseillé :** dès 10 ans
+- **Diffusion :** Très répandu au Vietnam et dans la diaspora vietnamienne ; Niche ailleurs
+- **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
+- **Fun :** 5/5 — couper un 2 adverse avec une bombe déclenche toujours un cri autour de la table
+- **Challenge :** 4/5 — découper sa main et choisir le moment de passer demandent du métier
+
+*Aller à l'[aide-mémoire](#memo-tien-len).*
+
+### En bref
+
+Le Tiến lên (« en avant ! ») est le grand jeu de cartes vietnamien. Comme au [Big Two](#jeu-big-two), chacun reçoit treize cartes et tente de s'en débarrasser en surenchérissant, le 2 étant la plus forte carte. Mais pas de mains de poker : on joue des suites de toute longueur et, surtout, des **bombes** qui « coupent » (chặt) les 2.
+
+### Histoire et origine
+
+Le jeu appartient à la famille des jeux de grimpe du sud de la Chine ; un ancêtre chinois, le *Tá T'ín Kau*, est décrit dès la fin du XIXe siècle. Au Vietnam, on le dit souvent jeu national : on y joue en famille, surtout pendant le Têt, pour de petites mises. La forme décrite ici est celle du Sud (miền Nam), la plus répandue. Les réfugiés l'ont emporté aux États-Unis après 1975, où il circule sous les noms de Thirteen ou Viet Cong. Les applications mobiles ont figé certains usages que les tables familiales appliquent plus librement.
+
+### But du jeu
+
+Se débarrasser de toutes ses cartes avant les autres, et surtout ne pas rester le dernier avec des cartes en main.
+
+### Mise en place
+
+Ordre des valeurs : 3, 4… 10, valet, dame, roi, as, **2** (« heo », le cochon). Ordre des couleurs, du plus faible au plus fort : **pique, trèfle, carreau, cœur**. Le 3 de pique est la plus petite carte, le 2 de cœur la plus grande ; la valeur prime toujours sur la couleur.
+
+Chacun reçoit **13 cartes** ; à deux ou trois, le reste est écarté sans être regardé (certaines tables donnent 17 cartes à trois). Le perdant de la donne précédente distribue.
+
+### Déroulement
+
+1. **Entame :** à la première donne, le détenteur du 3 de pique commence et doit l'inclure dans sa combinaison (s'il n'a pas été distribué, c'est la plus petite carte qui ouvre) ; ensuite, le gagnant précédent entame librement.
+2. **Combinaisons :** carte seule ; paire ; brelan ; carré (tứ quý) ; **suite** d'au moins trois valeurs consécutives, couleurs mélangées, sans 2 (3 à as au plus) ; **suite de paires** (đôi thông) d'au moins trois paires consécutives, comme 5-5-6-6-7-7.
+3. **Surenchérir :** on joue une combinaison de même type et de même longueur, plus haute (on compare la plus haute carte, valeur puis couleur), ou on passe.
+4. **Passer** exclut jusqu'à la prochaine entame, sauf pour placer une bombe.
+5. Quand tous les autres ont passé, le dernier à avoir joué ramasse et entame ; s'il n'a plus de cartes, la main passe au suivant.
+6. **Bombes (chặt).** Elles ne battent que des 2 ou d'autres bombes :
+   - un carré ou trois paires consécutives coupent un 2 seul ;
+   - un carré ou quatre paires consécutives coupent une paire de 2 ;
+   - quatre paires consécutives coupent aussi un carré ou trois paires consécutives ;
+   - une bombe plus haute du même type coupe une bombe (« chặt chồng ») ;
+   - un joueur qui a passé peut couper ; beaucoup de tables autorisent même quatre paires consécutives hors de son tour.
+   Selon l'usage courant, le joueur coupé paie une pénalité au coupeur, plus forte pour un 2 rouge que pour un 2 noir ; en cas de chặt chồng, c'est le dernier coupé qui paie le tout. Les montants varient.
+7. **Victoire immédiate (tới trắng).** Celui qui reçoit l'une de ces mains l'annonce avant de jouer et gagne la donne : les **quatre 2** ; la **suite dragon** (sảnh rồng), du 3 à l'as ; **six paires** quelconques. Beaucoup de tables ajoutent cinq paires consécutives et, à la première donne, les quatre 3 : convenez de la liste.
+
+### Décompte des points
+
+**Décompte des cartes (đếm lá)**, très courant : la donne s'arrête dès qu'un joueur sort ; chacun lui paie une unité par carte restante. Qui n'a encore rien posé est **cóng** (« gelé ») et paie une pénalité plus lourde, souvent au moins le prix des treize cartes.
+
+**Classement (nhất, nhì, ba, bét)** : on joue jusqu'au bout ; le premier sorti gagne le plus, le dernier perd le plus ; aux États-Unis, souvent, seul le dernier paie.
+
+Dans les deux cas, finir avec des 2 en main, c'est **thối heo** (« le cochon pourrit ») : pénalité par 2 restant, plus forte pour les rouges. Certaines tables pénalisent aussi les bombes restées en main.
+
+### Conseils de stratégie
+
+- Découpez votre main dès la donne : une longue suite évacue cinq ou six petites cartes d'un coup ; chaque carte isolée coûte un tour.
+- Gardez vos 2 pour reprendre la main au moment décisif, mais sans risquer le thối.
+- Une bombe en réserve rapporte une pénalité et redonne l'entame.
+- Avant de jouer un 2 seul, demandez-vous qui peut encore tenir une bombe : les cartes déjà tombées le disent souvent.
+- Passer exclut du tour : ne passez pas par simple prudence face à une suite qui vous gêne.
+- Contre un adversaire à une ou deux cartes, entamez en paires ou en suites.
+
+### Variantes
+
+**Tiến lên du Nord (miền Bắc).** Selon les descriptions courantes, il faut suivre dans la même couleur et les suites sont d'une seule couleur ; les détails varient selon les régions.
+
+**Viet Cong américain.** Les quatre 2 gagnent d'office ; il faut cinq paires consécutives pour couper une paire de 2, sept pour trois 2 ; échange de cartes facultatif.
+
+**Échange de cartes.** Comme au Président, le perdant donne ses deux meilleures cartes au gagnant, qui lui en rend deux.
+
+### Aide-mémoire {#memo-tien-len}
+- **Cartes :** 52 ; ordre 3 … roi, as, 2 ; couleurs pique < trèfle < carreau < cœur.
+- **Donne :** 13 cartes chacun ; le perdant donne.
+- **Entame :** 1re donne, 3 de pique inclus ; ensuite, le gagnant précédent.
+- **Combinaisons :** seule, paire, brelan, carré, suite de 3+ sans 2, suite de 3+ paires ; même type et longueur, plus haut.
+- **Passer :** exclu jusqu'à la prochaine entame, sauf pour couper.
+- **Bombes :** carré ou 3 paires consécutives sur un 2 ; carré ou 4 paires consécutives sur une paire de 2 ; bombe plus haute du même type sur une bombe.
+- **Tới trắng :** quatre 2, suite 3 à as, six paires (autres selon les tables).
+- **Pénalités :** une unité par carte restante ; cóng et thối heo plus lourds ; le coupé paie le coupeur.
+
+### Verdict
+
+Le Tiến lên est peut-être le plus vif des jeux de grimpe : pas de main de poker à retenir, des tours rapides, et la menace permanente d'une bombe sur un 2 qu'on croyait imparable. Idéal pour quatre amis avec quelques jetons. Son défaut : le foisonnement des usages locaux ; fixez bombes, victoires immédiates et barème avant la première donne.
 
 ## Dou Dizhu {#jeu-dou-dizhu}
 *Autres noms : Combattre le propriétaire terrien, Fight the Landlord*
@@ -13845,7 +15065,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 4/5, challenge 2/5
 - **[Yukon](#jeu-yukon)** : 1 ; fun 3/5, challenge 3/5
 
-**À deux** (107 jeux)
+**À deux** (117 jeux)
 
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
@@ -13856,6 +15076,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
@@ -13877,6 +15098,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
 - **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
@@ -13890,6 +15112,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
@@ -13902,6 +15125,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
@@ -13914,6 +15138,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
 - **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 5/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
@@ -13921,6 +15146,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
 - **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
@@ -13934,16 +15160,20 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
 - **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Speed](#jeu-speed)** : 2 ; fun 5/5, challenge 2/5
 - **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
@@ -13955,7 +15185,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 - **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 3/5, challenge 3/5
 
-**À trois** (117 jeux)
+**À trois** (129 jeux)
 
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
@@ -13966,6 +15196,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
 - **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
@@ -13992,6 +15223,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
@@ -14003,6 +15235,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
@@ -14015,6 +15248,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
@@ -14029,6 +15263,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
@@ -14039,6 +15274,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
@@ -14054,28 +15290,34 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
 - **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 4/5, challenge 3/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 - **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
-**À quatre** (124 jeux)
+**À quatre** (136 jeux)
 
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
@@ -14086,8 +15328,10 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
 - **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 4/5, challenge 3/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
 - **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 3/5, challenge 4/5
@@ -14119,6 +15363,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
@@ -14129,6 +15374,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
@@ -14141,6 +15387,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
@@ -14154,6 +15401,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
@@ -14165,6 +15413,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
 - **[Reversis](#jeu-reversis)** : 4, chacun pour soi ; fun 3/5, challenge 3/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
@@ -14180,20 +15429,25 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
 - **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 - **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
@@ -14202,7 +15456,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
-**À cinq ou six** (82 jeux)
+**À cinq ou six** (85 jeux)
 
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
@@ -14236,6 +15490,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 3/5, challenge 0/5
@@ -14255,6 +15510,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
 - **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
@@ -14273,6 +15529,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
 - **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
 - **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
@@ -14287,7 +15544,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
-**À sept et plus** (45 jeux)
+**À sept et plus** (47 jeux)
 
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
@@ -14319,6 +15576,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
@@ -14329,6 +15587,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
 - **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
@@ -14354,12 +15613,14 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Araignée](#jeu-araignee)** : 1 ; fun 4/5, challenge 4/5
 - **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
 - **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 3/5, challenge 4/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
@@ -14395,9 +15656,12 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 
 ## Les jeux les plus amusants (fun 4/5 et plus)
@@ -14406,6 +15670,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 5/5, challenge 3/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
 - **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
 - **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 5/5, challenge 2/5
@@ -14419,6 +15684,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
 - **[Speed](#jeu-speed)** : 2 ; fun 5/5, challenge 2/5
@@ -14426,6 +15692,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
@@ -14435,6 +15702,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
 - **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 4/5, challenge 3/5
 - **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
@@ -14462,6 +15730,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
 - **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
@@ -14471,6 +15740,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
 - **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Klondike](#jeu-klondike)** : 1 ; fun 4/5, challenge 3/5
@@ -14479,12 +15749,14 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
 - **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
 - **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 4/5, challenge 2/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
@@ -14500,16 +15772,22 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 4/5, challenge 3/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 4/5, challenge 2/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 
@@ -14538,6 +15816,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Coucou](#jeu-coucou)** : dès 7 ans ; 3 à 20 (idéal : 6 à 10)
 - **[Cuillères](#jeu-cuilleres)** : dès 7 ans ; 3 à 13 (idéal : 5 à 8)
 - **[Entre-deux](#jeu-entre-deux)** : dès 7 ans ; 3 à 10 (idéal : 4 à 8)
+- **[Escoba](#jeu-escoba)** : dès 7 ans ; 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
 - **[Exploding Kittens](#jeu-exploding-kittens)** : dès 7 ans ; 2 à 5 (jusqu'à 10 avec l'édition « Party Pack »)
 - **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : dès 7 ans ; 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs
 - **[Jungle Speed](#jeu-jungle-speed)** : dès 7 ans ; 2 à 8, davantage avec deux boîtes (idéal : 4 à 6)
@@ -14558,8 +15837,10 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dixit](#jeu-dixit)** : dès 8 ans ; 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6)
 - **[Fluxx](#jeu-fluxx)** : dès 8 ans ; 2 à 6 (idéal : 3 à 5)
 - **[Hanabi](#jeu-hanabi)** : dès 8 ans ; 2 à 5 (idéal : 3 ou 4)
+- **[Kadi](#jeu-kadi)** : dès 8 ans ; 2 à 5 (idéal : 3 ou 4)
 - **[Le jeu du 24](#jeu-le-jeu-du-24)** : dès 8 ans ; 1 à 6 (idéal : 2 à 4)
 - **[Ligretto](#jeu-ligretto)** : dès 8 ans ; 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes
+- **[Mendikot](#jeu-mendikot)** : dès 8 ans ; 4, en deux équipes de 2 (aussi 6 ou 8)
 - **[Menteur](#jeu-menteur)** : dès 8 ans ; 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6
 - **[Palace](#jeu-palace)** : dès 8 ans ; 2 à 6 (idéal : 3 à 5)
 - **[Patiences à deux](#jeu-patiences-a-deux)** : dès 8 ans ; 2 (jusqu'à 4 avec un jeu par joueur)
@@ -14568,9 +15849,11 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Président](#jeu-president)** : dès 8 ans ; 4 à 7 (idéal : 5 ou 6) ; jouable à 3
 - **[Rami](#jeu-rami)** : dès 8 ans (dès 10 ans pour le Rami 51 avec son ouverture à 51 points) ; 2 à 6 (idéal : 4)
 - **[Red Dog](#jeu-red-dog)** : dès 8 ans ; 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs)
+- **[Ronda](#jeu-ronda)** : dès 8 ans ; 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
 - **[Saboteur](#jeu-saboteur)** : dès 8 ans ; 3 à 10 (idéal : 5 à 8)
 - **[Schotten Totten](#jeu-schotten-totten)** : dès 8 ans ; 2
 - **[Skyjo](#jeu-skyjo)** : dès 8 ans ; 2 à 8 (idéal : 3 à 6)
+- **[Spar](#jeu-spar)** : dès 8 ans ; 2 à 7 (idéal : 3 ou 4, chacun pour soi)
 - **[Spite and Malice](#jeu-spite-and-malice)** : dès 8 ans ; 2 (variantes à 3 ou 4)
 - **[Sueca](#jeu-sueca)** : dès 8 ans ; 4, en deux équipes de 2
 - **[Sushi Go!](#jeu-sushi-go)** : dès 8 ans ; 2 à 5 (idéal : 4 ou 5)
@@ -14602,9 +15885,11 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Euchre](#jeu-euchre)** : Régional (Midwest américain, Ontario, Cornouailles, Australie, Nouvelle-Zélande)
 - **[Gops](#jeu-gops)** : Niche (connu des mathématiciens, des étudiants et des amateurs de théorie des jeux)
 - **[Hombre](#jeu-hombre)** : Niche (encore organisé en club au Danemark ; formes cousines en Espagne et en Amérique du Sud)
+- **[Kadi](#jeu-kadi)** : Régional (très répandu au Kenya ; joué ailleurs en Afrique de l'Est)
 - **[Kalooki](#jeu-kalooki)** : Régional (Jamaïque, Royaume-Uni, communautés caribéennes et juives britanniques)
 - **[Lansquenet](#jeu-lansquenet)** : Niche (historique)
 - **[Machiavelli](#jeu-machiavelli)** : Régional (Italie) ; mondialement connu sous sa forme en tuiles
+- **[Mendikot](#jeu-mendikot)** : Régional (ouest de l'Inde : Maharashtra, Gujarat)
 - **[Mouche](#jeu-mouche)** : Niche (jeu ancien, encore connu dans certaines familles)
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : Régional (Royaume-Uni, Irlande) ; niche ailleurs
 - **[Nerts](#jeu-nerts)** : Régional (États-Unis, Grande-Bretagne) ; Niche ailleurs
@@ -14621,7 +15906,9 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : Régional (Bavière, Franconie ; Wisconsin et Minnesota pour le Sheepshead)
 - **[Sept et demi](#jeu-sept-et-demi)** : Régional (Italie et Espagne, où il se joue en famille à Noël)
 - **[Short Deck](#jeu-short-deck)** : Niche (cercles de haut niveau en Asie, tournois spécialisés, et parties privées)
+- **[Spar](#jeu-spar)** : Régional (très répandu au Ghana ; jeux voisins dans toute l'Afrique de l'Ouest)
 - **[Teen Patti](#jeu-teen-patti)** : Régional (Inde et diaspora indienne, où il est extrêmement populaire)
+- **[Thunee](#jeu-thunee)** : Régional (communauté indienne d'Afrique du Sud, surtout au KwaZulu-Natal et à Durban ; diaspora au Canada, aux États-Unis, en Australie)
 - **[Trente-et-quarante](#jeu-trente-et-quarante)** : Niche (encore proposé dans quelques casinos français et monégasques)
 - **[Triomphe](#jeu-triomphe)** : Niche (jeu historique, reconstitué par des amateurs)
 - **[Twenty-Nine](#jeu-twenty-nine)** : Régional (Inde, surtout le Bengale-Occidental, Kerala et Népal ; Bangladesh ; Sri Lanka)
@@ -14643,8 +15930,10 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Barbu](#jeu-barbu)** (1. Les jeux de plis de tradition française)
 - **[Bataille](#jeu-bataille)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Bataille corse](#jeu-bataille-corse)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
+- **[Batak](#jeu-batak)** (2. Les jeux de plis du monde entier)
 - **[Belote](#jeu-belote)** (1. Les jeux de plis de tradition française)
 - **[Belote coinchée](#jeu-belote-coinchee)** (1. Les jeux de plis de tradition française)
+- **[Bid Whist](#jeu-bid-whist)** (2. Les jeux de plis du monde entier)
 - **[Big Two](#jeu-big-two)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Bisley](#jeu-bisley)** (6. Patiences et réussites : jouer seul)
 - **[Blackjack](#jeu-blackjack)** (5. Poker, jeux de mise et jeux de casino)
@@ -14686,6 +15975,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dou Dizhu](#jeu-dou-dizhu)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Durak](#jeu-durak)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Entre-deux](#jeu-entre-deux)** (5. Poker, jeux de mise et jeux de casino)
+- **[Escoba](#jeu-escoba)** (3. Rami, combinaisons et jeux de pêche)
 - **[Euchre](#jeu-euchre)** (2. Les jeux de plis du monde entier)
 - **[Exploding Kittens](#jeu-exploding-kittens)** (8. Les jeux de cartes modernes à paquet dédié)
 - **[Fluxx](#jeu-fluxx)** (8. Les jeux de cartes modernes à paquet dédié)
@@ -14702,6 +15992,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** (2. Les jeux de plis du monde entier)
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Jungle Speed](#jeu-jungle-speed)** (8. Les jeux de cartes modernes à paquet dédié)
+- **[Kadi](#jeu-kadi)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Kalooki](#jeu-kalooki)** (3. Rami, combinaisons et jeux de pêche)
 - **[Kems](#jeu-kems)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Klaverjas](#jeu-klaverjas)** (2. Les jeux de plis du monde entier)
@@ -14719,6 +16010,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Manille](#jeu-manille)** (1. Les jeux de plis de tradition française)
 - **[Mau-Mau](#jeu-mau-mau)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
+- **[Mendikot](#jeu-mendikot)** (2. Les jeux de plis du monde entier)
 - **[Menteur](#jeu-menteur)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Mille Bornes](#jeu-mille-bornes)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Montana](#jeu-montana)** (6. Patiences et réussites : jouer seul)
@@ -14737,6 +16029,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Pinochle](#jeu-pinochle)** (2. Les jeux de plis du monde entier)
 - **[Piquet](#jeu-piquet)** (1. Les jeux de plis de tradition française)
 - **[Pishti](#jeu-pishti)** (3. Rami, combinaisons et jeux de pêche)
+- **[Pitch](#jeu-pitch)** (2. Les jeux de plis du monde entier)
 - **[Plus ou moins](#jeu-plus-ou-moins)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** (5. Poker, jeux de mise et jeux de casino)
 - **[Port Royal](#jeu-port-royal)** (8. Les jeux de cartes modernes à paquet dédié)
@@ -14751,6 +16044,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Red Dog](#jeu-red-dog)** (5. Poker, jeux de mise et jeux de casino)
 - **[Reversis](#jeu-reversis)** (1. Les jeux de plis de tradition française)
 - **[Rikiki](#jeu-rikiki)** (1. Les jeux de plis de tradition française)
+- **[Ronda](#jeu-ronda)** (3. Rami, combinaisons et jeux de pêche)
 - **[Rummy 500](#jeu-rummy-500)** (3. Rami, combinaisons et jeux de pêche)
 - **[Russian Solitaire](#jeu-russian-solitaire)** (6. Patiences et réussites : jouer seul)
 - **[Saboteur](#jeu-saboteur)** (8. Les jeux de cartes modernes à paquet dédié)
@@ -14771,27 +16065,34 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Slapjack](#jeu-slapjack)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Snap](#jeu-snap)** (7. Jeux de famille, d'enfants, de bluff et de rapidité)
 - **[Spades](#jeu-spades)** (2. Les jeux de plis du monde entier)
+- **[Spar](#jeu-spar)** (2. Les jeux de plis du monde entier)
 - **[Speed](#jeu-speed)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Spite and Malice](#jeu-spite-and-malice)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** (5. Poker, jeux de mise et jeux de casino)
 - **[Sueca](#jeu-sueca)** (2. Les jeux de plis du monde entier)
 - **[Sushi Go!](#jeu-sushi-go)** (8. Les jeux de cartes modernes à paquet dédié)
+- **[Tarneeb](#jeu-tarneeb)** (2. Les jeux de plis du monde entier)
 - **[Tarot](#jeu-tarot)** (1. Les jeux de plis de tradition française)
 - **[Teen Patti](#jeu-teen-patti)** (5. Poker, jeux de mise et jeux de casino)
 - **[Texas Hold'em](#jeu-texas-hold-em)** (5. Poker, jeux de mise et jeux de casino)
 - **[The Crew](#jeu-the-crew)** (2. Les jeux de plis du monde entier)
 - **[The Game](#jeu-the-game)** (8. Les jeux de cartes modernes à paquet dédié)
 - **[The Mind](#jeu-the-mind)** (8. Les jeux de cartes modernes à paquet dédié)
+- **[Thunee](#jeu-thunee)** (2. Les jeux de plis du monde entier)
 - **[Tichu](#jeu-tichu)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
 - **[Time's Up!](#jeu-time-s-up)** (8. Les jeux de cartes modernes à paquet dédié)
+- **[Tiến lên](#jeu-tien-len)** (4. Se débarrasser de ses cartes : jeux de défausse et de grimpe)
+- **[Tongits](#jeu-tongits)** (3. Rami, combinaisons et jeux de pêche)
 - **[Tonk](#jeu-tonk)** (3. Rami, combinaisons et jeux de pêche)
 - **[Trente-et-quarante](#jeu-trente-et-quarante)** (5. Poker, jeux de mise et jeux de casino)
 - **[Tressette](#jeu-tressette)** (2. Les jeux de plis du monde entier)
 - **[Triomphe](#jeu-triomphe)** (1. Les jeux de plis de tradition française)
 - **[TriPeaks](#jeu-tripeaks)** (6. Patiences et réussites : jouer seul)
+- **[Trix](#jeu-trix)** (2. Les jeux de plis du monde entier)
 - **[Truco](#jeu-truco)** (2. Les jeux de plis du monde entier)
 - **[Tute](#jeu-tute)** (2. Les jeux de plis du monde entier)
 - **[Twenty-Nine](#jeu-twenty-nine)** (2. Les jeux de plis du monde entier)
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** (2. Les jeux de plis du monde entier)
 - **[Uno](#jeu-uno)** (8. Les jeux de cartes modernes à paquet dédié)
 - **[Whist](#jeu-whist)** (1. Les jeux de plis de tradition française)
 - **[Wizard](#jeu-wizard)** (2. Les jeux de plis du monde entier)
