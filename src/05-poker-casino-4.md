@@ -71,7 +71,7 @@ Une curiosité historique savoureuse, idéale pour une soirée à thème « west
 *Autres noms : Landsknecht (allemand) ; formes voisines : Zecchinetta (Italie), Skin (États-Unis)*
 
 - **Famille :** jeu de banque (jeu de hasard historique)
-- **Joueurs :** 3 à 10
+- **Joueurs :** 3 à 10 (idéal : 5 à 8)
 - **Matériel :** 1 jeu de 52 cartes (autrefois plusieurs mêlés) ; jetons
 - **Durée d'une partie :** à volonté ; un coup dure moins d'une minute
 - **Âge conseillé :** dès 10 ans (avec des jetons sans valeur)

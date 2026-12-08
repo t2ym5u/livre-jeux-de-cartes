@@ -24,7 +24,7 @@ Dépendances : `pandoc`, `rsvg-convert` (librsvg). Contrôle conseillé : `epubc
 
 Le script ajoute un identifiant `#jeu-<slug>` à chaque fiche, convertit les renvois
 `[[Nom du jeu]]` ou `[[Nom du jeu|texte]]` en liens, signale les liens cassés (code de sortie
-non nul), ajoute sous les repères de chaque fiche un lien vers son aide-mémoire, génère le chapitre d'index à partir des fiches, met en place les espaces insécables
+non nul), ajoute sous les repères de chaque fiche un lien vers son aide-mémoire, génère le chapitre d'index à partir des fiches (nombre idéal de joueurs, paquet, notes), met en place les espaces insécables
 de la typographie française et produit la couverture avec le nombre de jeux.
 
 ## Écrire une fiche

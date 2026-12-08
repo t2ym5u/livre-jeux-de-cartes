@@ -261,7 +261,7 @@ Un jeu simple, rapide, qui laisse assez de place à la mémoire et à l'entente 
 *Autres noms : Brisca (Espagne), Bisca (Portugal), Briscola in cinque (pour la chiamata)*
 
 - **Famille :** jeu de plis à points de cartes
-- **Joueurs :** 2 ou 4 (Briscola) ; 5 (Briscola chiamata)
+- **Joueurs :** 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata
 - **Matériel :** 1 jeu de 40 cartes italiennes (ou un jeu de 52 sans les 8, 9 et 10)
 - **Durée d'une partie :** environ 10 min par donne
 - **Âge conseillé :** dès 7 ans
@@ -431,7 +431,7 @@ Un jeu élégant et exigeant, qui récompense la mémoire et la coopération. Le
 *Autres noms : Tute corriente, Tute habanero, Tute arrastrado*
 
 - **Famille :** jeu de plis à points de cartes et annonces
-- **Joueurs :** 2 à 4 (à quatre, en équipes)
+- **Joueurs :** 2 à 4 (idéal : 4, en équipes)
 - **Matériel :** 1 jeu espagnol de 40 cartes (oros, copas, espadas, bastos)
 - **Durée d'une partie :** environ 30 min
 - **Âge conseillé :** dès 9 ans

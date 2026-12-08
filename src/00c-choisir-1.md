@@ -2,9 +2,8 @@
 
 Le plus difficile, souvent, n'est pas d'apprendre un jeu mais de choisir le bon : celui qui
 convient au nombre de joueurs, à leur âge, à l'humeur de la soirée et au paquet qui traîne dans
-le tiroir. Ce chapitre propose des sélections par situation. Chaque nom renvoie à sa fiche ;
-les notes entre parenthèses rappellent le fun et le challenge sur 5. Les index en fin de livre
-complètent ces suggestions par des listes exhaustives.
+le tiroir. Ce chapitre propose des sélections par situation. Chaque nom renvoie à sa fiche.
+Les index en fin de livre complètent ces suggestions par des listes exhaustives.
 
 ## Selon le nombre de joueurs
 
@@ -100,6 +99,38 @@ gagner ensemble.
 [[Texas Hold'em]] pour la stratégie, [[Blackjack]] pour comprendre les probabilités,
 [[Entre-deux]] et [[Sept et demi]] pour les enfants.
 
+## Selon le temps et l'envie d'apprendre
+
+Ces sélections s'appuient sur les notes de prise en main, de rapidité, de rythme et
+d'interaction des fiches. Les index en fin de livre donnent les listes complètes.
+
+**Expliqué en deux minutes, joué tout de suite.** [[Yaniv]], [[Menteur]], [[Cuillères]],
+[[6 qui prend !]], [[Time's Up!]], [[Skull]], [[The Mind]], [[Coucou]], [[Jungle Speed]],
+[[Dixit]] : la règle tient en quelques phrases et la première partie est déjà bonne.
+
+**Une pause courte, que l'on arrête quand on veut.** [[Président]], [[Tiến lên]], [[Tonk]],
+[[Speed]], [[Assassin]], une mission de [[The Crew]], et seul, une donne de [[TriPeaks]].
+
+**Simple à apprendre, long à maîtriser.** [[Gin Rummy]], [[Schnapsen / Sechsundsechzig|Schnapsen]],
+[[Whist]], [[Machiavelli]], [[Texas Hold'em]], [[Coup]], [[Les Cités perdues]],
+[[Codenames]], et seul, [[FreeCell]] : on joue correctement dès le premier soir, et l'on
+progresse encore des années plus tard. C'est la meilleure porte d'entrée vers les jeux de
+réflexion.
+
+**Exigeant au début, passionnant ensuite.** [[Belote coinchée]], [[Tichu]], [[Skat]],
+[[Doppelkopf]], [[Mus]], [[Sheng Ji (Tracteur)|Sheng Ji]] et, plus que tous, le [[Bridge]] :
+comptez quelques séances avant d'être à l'aise, mais l'effort est largement récompensé.
+Mieux vaut les apprendre avec un joueur qui les connaît.
+
+**Personne n'attend son tour.** [[Speed]], [[Nerts]], [[Ligretto]], [[Dobble]],
+[[Cuillères]], [[6 qui prend !]], [[7 Wonders]], [[Sushi Go!]] : tout le monde joue en même
+temps, ou presque.
+
+**Chacun dans son jeu, sans s'écharper.** [[Skyjo]], [[Golf à 6 cartes]], [[Dominion]],
+[[Race for the Galaxy]], et dans une moindre mesure le [[Rami]] : on construit son propre
+jeu et l'on surveille les autres de loin, ce qui convient aux joueurs qui n'aiment pas
+l'affrontement direct.
+
 ## Selon le matériel disponible
 
 **Un jeu de 32 cartes.** [[Belote]], [[Belote coinchée]], [[Manille]], [[Piquet]],
@@ -119,6 +150,8 @@ servir de jeu de 52 cartes un peu épais (retirez les Cavaliers).
 
 **Pas de cartes du tout.** Le [[Liar's Poker]] se joue à l'origine avec des numéros de
 billets de banque. Pour le reste, ce livre vous donnera envie d'en racheter un.
+
+Les index en fin de livre classent tous les jeux selon le paquet qu'ils demandent.
 
 ## Si vous aimez…, essayez…
 

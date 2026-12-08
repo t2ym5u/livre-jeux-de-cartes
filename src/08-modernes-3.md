@@ -310,7 +310,7 @@ Un classique incontournable pour un groupe de quatre à six joueurs qui aime le 
 *Autres noms : Chatons explosifs*
 
 - **Famille :** jeu d'élimination à cartes d'action (« roulette russe »)
-- **Joueurs :** 2 à 5 (jusqu'à 10 avec l'édition « Party Pack »)
+- **Joueurs :** 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack »)
 - **Matériel :** 56 cartes : 4 Chatons explosifs, 6 Désamorçages, 4 Attaques, 4 Passes, 4 Faveurs, 4 Mélanges, 5 Voir le futur, 5 Nope, 20 cartes Chat
 - **Durée d'une partie :** environ 15 min
 - **Âge conseillé :** dès 7 ans

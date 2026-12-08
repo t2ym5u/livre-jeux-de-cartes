@@ -252,7 +252,7 @@ Le meilleur jeu « grand groupe » du chapitre avec [[Time's Up!]] : jusqu'à di
 ## Ligretto
 
 - **Famille :** jeu de rapidité (patience simultanée)
-- **Joueurs :** 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes
+- **Joueurs :** 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4)
 - **Matériel :** 4 paquets de 40 cartes (dos différents), chaque paquet comprenant 4 couleurs numérotées de 1 à 10 ; bloc de score
 - **Durée d'une partie :** environ 20 min
 - **Âge conseillé :** dès 8 ans

@@ -74,6 +74,11 @@ de joueurs ou le matériel.
 Pour qui, dans quelle situation, ce qui plaît, ce qui peut déplaire.
 ```
 
+Repères lus par `build.py` pour les index : quand **Joueurs** donne une fourchette, indique le
+nombre idéal sous la forme `idéal : 4`, `idéal : 3 ou 4` ou `idéal : 4 à 6` ; **Matériel**
+commence par le paquet (`1 jeu de 32 cartes`, `1 jeu de 52 cartes`, `2 jeux de 52 cartes`,
+`1 jeu espagnol de 40 cartes`, `1 jeu de tarot`…), qui sert à l'index par paquet.
+
 Barèmes (sois honnête et nuancé, n'attribue pas 4/5 à tout le monde ; la demi-phrase dit
 ce qui est propre au jeu, sans répéter la durée ni le nombre de joueurs) :
 

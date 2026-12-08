@@ -288,7 +288,7 @@ Parfait pour les petits, très bon pour entraîner la mémoire à tout âge. Les
 *Autres noms : Higher or Lower (anglais)*
 
 - **Famille :** jeu de pronostic (prise de risque)
-- **Joueurs :** 1 à 8
+- **Joueurs :** 1 à 8 (idéal : 3 à 5)
 - **Matériel :** 1 jeu de 52 cartes ; jetons ou bloc pour les points
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 5 ans

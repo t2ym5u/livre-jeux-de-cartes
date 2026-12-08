@@ -210,9 +210,8 @@ fin d'ouvrage.
 
 Le plus difficile, souvent, n'est pas d'apprendre un jeu mais de choisir le bon : celui qui
 convient au nombre de joueurs, à leur âge, à l'humeur de la soirée et au paquet qui traîne dans
-le tiroir. Ce chapitre propose des sélections par situation. Chaque nom renvoie à sa fiche ;
-les notes entre parenthèses rappellent le fun et le challenge sur 5. Les index en fin de livre
-complètent ces suggestions par des listes exhaustives.
+le tiroir. Ce chapitre propose des sélections par situation. Chaque nom renvoie à sa fiche.
+Les index en fin de livre complètent ces suggestions par des listes exhaustives.
 
 ## Selon le nombre de joueurs
 
@@ -307,6 +306,38 @@ gagner ensemble.
 [Texas Hold'em](#jeu-texas-hold-em) pour la stratégie, [Blackjack](#jeu-blackjack) pour comprendre les probabilités,
 [Entre-deux](#jeu-entre-deux) et [Sept et demi](#jeu-sept-et-demi) pour les enfants.
 
+## Selon le temps et l'envie d'apprendre
+
+Ces sélections s'appuient sur les notes de prise en main, de rapidité, de rythme et
+d'interaction des fiches. Les index en fin de livre donnent les listes complètes.
+
+**Expliqué en deux minutes, joué tout de suite.** [Yaniv](#jeu-yaniv), [Menteur](#jeu-menteur), [Cuillères](#jeu-cuilleres),
+[6 qui prend !](#jeu-6-qui-prend), [Time's Up!](#jeu-time-s-up), [Skull](#jeu-skull), [The Mind](#jeu-the-mind), [Coucou](#jeu-coucou), [Jungle Speed](#jeu-jungle-speed),
+[Dixit](#jeu-dixit) : la règle tient en quelques phrases et la première partie est déjà bonne.
+
+**Une pause courte, que l'on arrête quand on veut.** [Président](#jeu-president), [Tiến lên](#jeu-tien-len), [Tonk](#jeu-tonk),
+[Speed](#jeu-speed), [Assassin](#jeu-assassin), une mission de [The Crew](#jeu-the-crew), et seul, une donne de [TriPeaks](#jeu-tripeaks).
+
+**Simple à apprendre, long à maîtriser.** [Gin Rummy](#jeu-gin-rummy), [Schnapsen](#jeu-schnapsen-sechsundsechzig),
+[Whist](#jeu-whist), [Machiavelli](#jeu-machiavelli), [Texas Hold'em](#jeu-texas-hold-em), [Coup](#jeu-coup), [Les Cités perdues](#jeu-les-cites-perdues),
+[Codenames](#jeu-codenames), et seul, [FreeCell](#jeu-freecell) : on joue correctement dès le premier soir, et l'on
+progresse encore des années plus tard. C'est la meilleure porte d'entrée vers les jeux de
+réflexion.
+
+**Exigeant au début, passionnant ensuite.** [Belote coinchée](#jeu-belote-coinchee), [Tichu](#jeu-tichu), [Skat](#jeu-skat),
+[Doppelkopf](#jeu-doppelkopf), [Mus](#jeu-mus), [Sheng Ji](#jeu-sheng-ji-tracteur) et, plus que tous, le [Bridge](#jeu-bridge) :
+comptez quelques séances avant d'être à l'aise, mais l'effort est largement récompensé.
+Mieux vaut les apprendre avec un joueur qui les connaît.
+
+**Personne n'attend son tour.** [Speed](#jeu-speed), [Nerts](#jeu-nerts), [Ligretto](#jeu-ligretto), [Dobble](#jeu-dobble),
+[Cuillères](#jeu-cuilleres), [6 qui prend !](#jeu-6-qui-prend), [7 Wonders](#jeu-7-wonders), [Sushi Go!](#jeu-sushi-go) : tout le monde joue en même
+temps, ou presque.
+
+**Chacun dans son jeu, sans s'écharper.** [Skyjo](#jeu-skyjo), [Golf à 6 cartes](#jeu-golf-a-6-cartes), [Dominion](#jeu-dominion),
+[Race for the Galaxy](#jeu-race-for-the-galaxy), et dans une moindre mesure le [Rami](#jeu-rami) : on construit son propre
+jeu et l'on surveille les autres de loin, ce qui convient aux joueurs qui n'aiment pas
+l'affrontement direct.
+
 ## Selon le matériel disponible
 
 **Un jeu de 32 cartes.** [Belote](#jeu-belote), [Belote coinchée](#jeu-belote-coinchee), [Manille](#jeu-manille), [Piquet](#jeu-piquet),
@@ -326,6 +357,8 @@ servir de jeu de 52 cartes un peu épais (retirez les Cavaliers).
 
 **Pas de cartes du tout.** Le [Liar's Poker](#jeu-liar-s-poker) se joue à l'origine avec des numéros de
 billets de banque. Pour le reste, ce livre vous donnera envie d'en racheter un.
+
+Les index en fin de livre classent tous les jeux selon le paquet qu'ils demandent.
 
 ## Si vous aimez…, essayez…
 
@@ -3112,7 +3145,7 @@ Un jeu simple, rapide, qui laisse assez de place à la mémoire et à l'entente 
 *Autres noms : Brisca (Espagne), Bisca (Portugal), Briscola in cinque (pour la chiamata)*
 
 - **Famille :** jeu de plis à points de cartes
-- **Joueurs :** 2 ou 4 (Briscola) ; 5 (Briscola chiamata)
+- **Joueurs :** 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata
 - **Matériel :** 1 jeu de 40 cartes italiennes (ou un jeu de 52 sans les 8, 9 et 10)
 - **Durée d'une partie :** environ 10 min par donne
 - **Âge conseillé :** dès 7 ans
@@ -3282,7 +3315,7 @@ Un jeu élégant et exigeant, qui récompense la mémoire et la coopération. Le
 *Autres noms : Tute corriente, Tute habanero, Tute arrastrado*
 
 - **Famille :** jeu de plis à points de cartes et annonces
-- **Joueurs :** 2 à 4 (à quatre, en équipes)
+- **Joueurs :** 2 à 4 (idéal : 4, en équipes)
 - **Matériel :** 1 jeu espagnol de 40 cartes (oros, copas, espadas, bastos)
 - **Durée d'une partie :** environ 30 min
 - **Âge conseillé :** dès 9 ans
@@ -4156,7 +4189,7 @@ Un petit bijou pour trois joueurs exigeants, plus subtil qu'il n'y paraît : ch
 
 ## Wizard {#jeu-wizard}
 - **Famille :** jeu de plis à contrat (levées), cartes spéciales
-- **Joueurs :** 3 à 6
+- **Joueurs :** 3 à 6 (idéal : 4 ou 5)
 - **Matériel :** 1 jeu Wizard de 60 cartes (52 cartes classiques, 4 Sorciers, 4 Bouffons) ; bloc de marque
 - **Durée d'une partie :** environ 45 min
 - **Âge conseillé :** dès 10 ans
@@ -10000,7 +10033,7 @@ Un jeu plein de vie, parfait pour un groupe nombreux qui veut des parties rapide
 
 - **Famille :** jeu de mise français à trois cartes
 - **Joueurs :** 4 ou 5 (idéal : 4)
-- **Matériel :** 1 jeu réduit (voir mise en place) ; jetons ; une « cave » égale pour chacun
+- **Matériel :** 1 jeu de 32 cartes réduit à 16, 20 ou 24 cartes (voir mise en place) ; jetons ; une « cave » égale pour chacun
 - **Durée d'une partie :** une soirée de 1 à 2 heures
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à peu près disparu)
@@ -10138,7 +10171,7 @@ Une curiosité historique savoureuse, idéale pour une soirée à thème « wes
 *Autres noms : Landsknecht (allemand) ; formes voisines : Zecchinetta (Italie), Skin (États-Unis)*
 
 - **Famille :** jeu de banque (jeu de hasard historique)
-- **Joueurs :** 3 à 10
+- **Joueurs :** 3 à 10 (idéal : 5 à 8)
 - **Matériel :** 1 jeu de 52 cartes (autrefois plusieurs mêlés) ; jetons
 - **Durée d'une partie :** à volonté ; un coup dure moins d'une minute
 - **Âge conseillé :** dès 10 ans (avec des jetons sans valeur)
@@ -12326,7 +12359,7 @@ Le meilleur jeu de rapidité avec un jeu ordinaire. Il plaît aux enfants dès 6
 
 ## Snap {#jeu-snap}
 - **Famille :** jeu de rapidité (annonce)
-- **Joueurs :** 2 à 6
+- **Joueurs :** 2 à 6 (idéal : 3 ou 4)
 - **Matériel :** 1 jeu de 52 cartes (ou un jeu illustré pour enfants)
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 4 ans
@@ -12386,7 +12419,7 @@ Un excellent premier jeu de rapidité pour les 4 à 7 ans, plus amusant que la B
 
 ## Slapjack {#jeu-slapjack}
 - **Famille :** jeu de rapidité (claque)
-- **Joueurs :** 2 à 8
+- **Joueurs :** 2 à 8 (idéal : 3 à 5)
 - **Matériel :** 1 jeu de 52 cartes
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 4 ans
@@ -12730,7 +12763,7 @@ Parfait pour les petits, très bon pour entraîner la mémoire à tout âge. Les
 *Autres noms : Higher or Lower (anglais)*
 
 - **Famille :** jeu de pronostic (prise de risque)
-- **Joueurs :** 1 à 8
+- **Joueurs :** 1 à 8 (idéal : 3 à 5)
 - **Matériel :** 1 jeu de 52 cartes ; jetons ou bloc pour les points
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 5 ans
@@ -13843,7 +13876,7 @@ Le meilleur jeu « grand groupe » du chapitre avec [Time's Up!](#jeu-time-s-u
 
 ## Ligretto {#jeu-ligretto}
 - **Famille :** jeu de rapidité (patience simultanée)
-- **Joueurs :** 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes
+- **Joueurs :** 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4)
 - **Matériel :** 4 paquets de 40 cartes (dos différents), chaque paquet comprenant 4 couleurs numérotées de 1 à 10 ; bloc de score
 - **Durée d'une partie :** environ 20 min
 - **Âge conseillé :** dès 8 ans
@@ -14706,7 +14739,7 @@ Un classique incontournable pour un groupe de quatre à six joueurs qui aime le 
 *Autres noms : Chatons explosifs*
 
 - **Famille :** jeu d'élimination à cartes d'action (« roulette russe »)
-- **Joueurs :** 2 à 5 (jusqu'à 10 avec l'édition « Party Pack »)
+- **Joueurs :** 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack »)
 - **Matériel :** 56 cartes : 4 Chatons explosifs, 6 Désamorçages, 4 Attaques, 4 Passes, 4 Faveurs, 4 Mélanges, 5 Voir le futur, 5 Nope, 20 cartes Chat
 - **Durée d'une partie :** environ 15 min
 - **Âge conseillé :** dès 7 ans
@@ -15778,11 +15811,13 @@ en général être de la même couleur.
 
 # Index pratiques
 
-Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de joueurs, puis les notes de fun et de challenge. Les noms renvoient aux fiches.
+Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de joueurs, puis les notes de fun et de challenge. Les noms renvoient aux fiches. Les notes de prise en main, rapidité, rythme et interaction ont chacune leur liste plus bas.
 
 ## Jeux classés par nombre de joueurs
 
 **Seul** (24 jeux)
+
+*Idéal à ce nombre (20) :*
 
 - **[Accordéon](#jeu-accordeon)** : 1 ; fun 2/5, challenge 2/5
 - **[Araignée](#jeu-araignee)** : 1 ; fun 3/5, challenge 4/5
@@ -15797,26 +15832,61 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Klondike](#jeu-klondike)** : 1 ; fun 3/5, challenge 3/5
 - **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
 - **[La Belle Lucie](#jeu-la-belle-lucie)** : 1 ; fun 3/5, challenge 3/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Montana](#jeu-montana)** : 1 ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
 - **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
 - **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 2/5, challenge 4/5
 - **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 2/5, challenge 4/5
 - **[Scorpion](#jeu-scorpion)** : 1 ; fun 3/5, challenge 3/5
-- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
 - **[Yukon](#jeu-yukon)** : 1 ; fun 3/5, challenge 3/5
 
+*Jouable aussi (4) :*
+
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+
 **À deux** (117 jeux)
+
+*Idéal à ce nombre (29) :*
+
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
+- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 3/5
+- **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
+- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
+- **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
+- **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
+- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
+- **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
+- **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
+- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 2/5, challenge 5/5
+- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
+- **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
+- **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 2/5, challenge 3/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
+- **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 2/5, challenge 3/5
+
+*Jouable aussi (88) :*
 
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
 - **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
-- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
@@ -15824,35 +15894,24 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
-- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 3/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
 - **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
-- **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
-- **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
-- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
 - **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
-- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
 - **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
@@ -15860,15 +15919,11 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
-- **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
@@ -15876,44 +15931,34 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
 - **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
-- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 2/5, challenge 5/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
 - **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
-- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
-- **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
-- **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
-- **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
 - **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
-- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
-- **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 2/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
 - **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
-- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
 - **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
@@ -15921,36 +15966,73 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
-- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Tute](#jeu-tute)** : 2 à 4 (idéal : 4, en équipes) ; fun 3/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
-- **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 2/5, challenge 3/5
 
 **À trois** (129 jeux)
+
+*Idéal à ce nombre (39) :*
+
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
+- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
+- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 4/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 2/5, challenge 5/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 5/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 3/5, challenge 3/5
+- **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 3/5, challenge 4/5
+
+*Jouable aussi (90) :*
 
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
-- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
 - **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
 - **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
 - **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
 - **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
-- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
@@ -15962,36 +16044,21 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
-- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
-- **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
-- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
 - **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
-- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
 - **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
-- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 4/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
 - **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
@@ -16000,26 +16067,17 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
 - **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 2/5, challenge 5/5
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
 - **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
-- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 5/5
-- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
@@ -16028,13 +16086,8 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
 - **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
@@ -16043,33 +16096,27 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
-- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
-- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
 - **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
-- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 3/5, challenge 3/5
-- **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Tute](#jeu-tute)** : 2 à 4 (idéal : 4, en équipes) ; fun 3/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 3/5, challenge 4/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
 **À quatre** (136 jeux)
 
+*Idéal à ce nombre (110) :*
+
 - **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
-- **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
 - **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
-- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
 - **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 3/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 3/5, challenge 3/5
@@ -16080,10 +16127,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
 - **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 2/5, challenge 4/5
 - **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
 - **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
@@ -16091,25 +16135,19 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
 - **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
 - **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
-- **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
-- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
 - **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
 - **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
@@ -16122,44 +16160,36 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
 - **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
 - **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
 - **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
 - **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
 - **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
 - **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
 - **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
 - **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
 - **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
 - **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
-- **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
 - **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
 - **[Reversis](#jeu-reversis)** : 4, chacun pour soi ; fun 2/5, challenge 3/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
-- **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
 - **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
@@ -16170,50 +16200,70 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
 - **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
 - **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
 - **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
-- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
-- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
 - **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
-- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
 - **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 3/5, challenge 4/5
-- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Tute](#jeu-tute)** : 2 à 4 (idéal : 4, en équipes) ; fun 3/5, challenge 3/5
 - **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
-- **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
+
+*Jouable aussi (26) :*
+
+- **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
+- **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
+- **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
+- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
+- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 
 **À cinq ou six** (85 jeux)
 
+*Idéal à ce nombre (54) :*
+
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
-- **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
 - **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
 - **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
-- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
-- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
 - **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
 - **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
 - **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
@@ -16221,121 +16271,134 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
 - **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
-- **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
-- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
 - **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
-- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
 - **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
-- **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
 - **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
-- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
 - **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
-- **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
 - **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
 - **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
 - **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
+
+*Jouable aussi (31) :*
+
+- **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
+- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
+- **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
-- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
 - **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
-- **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
-- **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
 **À sept et plus** (47 jeux)
 
+*Idéal à ce nombre (17) :*
+
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
-- **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
 - **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
 - **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
 - **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
-- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+
+*Jouable aussi (30) :*
+
+- **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
 - **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
 - **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
 - **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
 - **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
-- **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
 - **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
 - **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
-- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
 - **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 
 ## Les jeux les plus stimulants (challenge 4/5 et plus)
@@ -16455,7 +16518,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
 - **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
 - **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
@@ -16474,7 +16537,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
 - **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
 
 ## Faciles à apprendre, riches à creuser (prise en main et challenge 4/5 et plus)
 
@@ -16510,15 +16573,15 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
 - **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
 - **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
 - **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
 - **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Klondike](#jeu-klondike)** : 1 ; fun 3/5, challenge 3/5
@@ -16535,20 +16598,20 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Baker's Dozen](#jeu-baker-s-dozen)** : 1 ; fun 2/5, challenge 3/5
 - **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
 - **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
 - **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
 - **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
 - **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
 - **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
 - **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
 - **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
 
@@ -16571,7 +16634,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
 - **[Canfield](#jeu-canfield)** : 1 ; fun 2/5, challenge 3/5
 - **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
 - **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
 - **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
 - **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
@@ -16590,7 +16653,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
-- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
 - **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
 - **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
@@ -16598,8 +16661,8 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
 - **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
 - **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
 - **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
 
 ## Les plus interactifs (interaction 5/5)
@@ -16646,16 +16709,244 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
 - **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
 
+## Selon le paquet que vous avez
+
+Un jeu peut figurer sous plusieurs paquets quand sa fiche indique un paquet de remplacement.
+
+**Un jeu de 32 cartes** (19 jeux)
+
+- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
+- **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 2/5, challenge 5/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 5/5
+- **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
+- **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
+- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 2/5, challenge 3/5
+
+**Un jeu de 52 cartes (y compris les jeux qui en retirent des cartes)** (108 jeux)
+
+- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
+- **[Accordéon](#jeu-accordeon)** : 1 ; fun 2/5, challenge 2/5
+- **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
+- **[Baker's Dozen](#jeu-baker-s-dozen)** : 1 ; fun 2/5, challenge 3/5
+- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 3/5, challenge 4/5
+- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
+- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 3/5, challenge 3/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 3/5, challenge 4/5
+- **[Bisley](#jeu-bisley)** : 1 ; fun 3/5, challenge 3/5
+- **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 2/5, challenge 4/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
+- **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
+- **[Calculation](#jeu-calculation)** : 1 ; fun 2/5, challenge 4/5
+- **[Canfield](#jeu-canfield)** : 1 ; fun 2/5, challenge 3/5
+- **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
+- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 2/5, challenge 4/5
+- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
+- **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
+- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
+- **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
+- **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
+- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
+- **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
+- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
+- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 4/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
+- **[Klondike](#jeu-klondike)** : 1 ; fun 3/5, challenge 3/5
+- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
+- **[La Belle Lucie](#jeu-la-belle-lucie)** : 1 ; fun 3/5, challenge 3/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 (idéal : 5 à 8) ; fun 2/5, challenge 0/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
+- **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
+- **[Montana](#jeu-montana)** : 1 ; fun 3/5, challenge 3/5
+- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 2/5, challenge 5/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
+- **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
+- **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Reversis](#jeu-reversis)** : 4, chacun pour soi ; fun 2/5, challenge 3/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 2/5, challenge 4/5
+- **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
+- **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Scorpion](#jeu-scorpion)** : 1 ; fun 3/5, challenge 3/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 (idéal : 3 à 5) ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 1/5
+- **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
+- **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 3/5, challenge 3/5
+- **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
+- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 3/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 3/5, challenge 4/5
+- **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+- **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
+- **[Yukon](#jeu-yukon)** : 1 ; fun 3/5, challenge 3/5
+
+**Deux jeux ou plus** (27 jeux)
+
+- **[Araignée](#jeu-araignee)** : 1 ; fun 3/5, challenge 4/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
+- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 3/5
+- **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Carré de Napoléon](#jeu-carre-de-napoleon)** : 1 ; fun 3/5, challenge 3/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
+- **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
+- **[Pharaon](#jeu-pharaon)** : 1 banquier et autant de pontes qu'on le souhaite (idéal : 1 banquier et 4 à 8 pontes) ; fun 2/5, challenge 1/5
+- **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
+- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
+- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 2/5, challenge 4/5
+- **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
+- **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
+- **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 2/5, challenge 3/5
+- **[Trente-et-quarante](#jeu-trente-et-quarante)** : 1 banquier et autant de pontes qu'on le souhaite (idéal : 1 banquier et 3 à 8 pontes) ; fun 1/5, challenge 0/5
+
+**Un jeu de tarot** (1 jeu)
+
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
+
+**Un jeu espagnol ou italien (40 ou 48 cartes)** (13 jeux)
+
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata ; fun 3/5, challenge 2/5
+- **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
+- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
+- **[Tute](#jeu-tute)** : 2 à 4 (idéal : 4, en équipes) ; fun 3/5, challenge 3/5
+
+**Un jeu de Hanafuda** (1 jeu)
+
+- **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
+
+**La boîte du jeu** (34 jeux)
+
+- **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
+- **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
+- **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
+- **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4) ; fun 4/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
+- **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
+- **[Wizard](#jeu-wizard)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
+
 ## Pour jouer avec des enfants (dès 8 ans ou moins)
 
 - **[Bataille](#jeu-bataille)** : dès 3 ou 4 ans ; 2 (jouable à 3 ou 4)
 - **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : dès 4 ans ; 1 à 6 (idéal : 2 ou 3)
 - **[Pouilleux](#jeu-pouilleux)** : dès 4 ans ; 3 à 6 (idéal : 4)
-- **[Slapjack](#jeu-slapjack)** : dès 4 ans ; 2 à 8
-- **[Snap](#jeu-snap)** : dès 4 ans ; 2 à 6
+- **[Slapjack](#jeu-slapjack)** : dès 4 ans ; 2 à 8 (idéal : 3 à 5)
+- **[Snap](#jeu-snap)** : dès 4 ans ; 2 à 6 (idéal : 3 ou 4)
 - **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : dès 5 ans ; 2 à 6 (idéal : 3 ou 4)
 - **[L'Horloge](#jeu-l-horloge)** : dès 5 ans ; 1
-- **[Plus ou moins](#jeu-plus-ou-moins)** : dès 5 ans ; 1 à 8
+- **[Plus ou moins](#jeu-plus-ou-moins)** : dès 5 ans ; 1 à 8 (idéal : 3 à 5)
 - **[Pêche](#jeu-peche)** : dès 5 ans ; 2 à 6 (idéal : 3 à 5)
 - **[Bataille corse](#jeu-bataille-corse)** : dès 6 ans ; 2 à 6 (idéal : 3 ou 4)
 - **[Dobble](#jeu-dobble)** : dès 6 ans ; 2 à 8 (idéal : 3 à 5)
@@ -16666,13 +16957,13 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Sept et demi](#jeu-sept-et-demi)** : dès 6 ans ; 2 à 10 (idéal : 4 à 7)
 - **[Uno](#jeu-uno)** : dès 6 ans (7 ans selon la boîte) ; 2 à 10 (idéal : 4 à 6)
 - **[Assassin](#jeu-assassin)** : dès 7 ans ; 6 à 20 (idéal : 8 à 12)
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : dès 7 ans ; 2 ou 4 (Briscola) ; 5 (Briscola chiamata)
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : dès 7 ans ; 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; idéal : 2, ou 5 pour la chiamata
 - **[Chkobba](#jeu-chkobba)** : dès 7 ans ; 2 à 4 (idéal : 4, en deux équipes de 2)
 - **[Coucou](#jeu-coucou)** : dès 7 ans ; 3 à 20 (idéal : 6 à 10)
 - **[Cuillères](#jeu-cuilleres)** : dès 7 ans ; 3 à 13 (idéal : 5 à 8)
 - **[Entre-deux](#jeu-entre-deux)** : dès 7 ans ; 3 à 10 (idéal : 4 à 8)
 - **[Escoba](#jeu-escoba)** : dès 7 ans ; 2 à 4 (idéal : 2, ou 4 en deux équipes de 2)
-- **[Exploding Kittens](#jeu-exploding-kittens)** : dès 7 ans ; 2 à 5 (jusqu'à 10 avec l'édition « Party Pack »)
+- **[Exploding Kittens](#jeu-exploding-kittens)** : dès 7 ans ; 2 à 5 (idéal : 4 ou 5 ; jusqu'à 10 avec l'édition « Party Pack »)
 - **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : dès 7 ans ; 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs
 - **[Jungle Speed](#jeu-jungle-speed)** : dès 7 ans ; 2 à 8, davantage avec deux boîtes (idéal : 4 à 6)
 - **[Klondike](#jeu-klondike)** : dès 7 ans ; 1
@@ -16694,7 +16985,7 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[Hanabi](#jeu-hanabi)** : dès 8 ans ; 2 à 5 (idéal : 3 ou 4)
 - **[Kadi](#jeu-kadi)** : dès 8 ans ; 2 à 5 (idéal : 3 ou 4)
 - **[Le jeu du 24](#jeu-le-jeu-du-24)** : dès 8 ans ; 1 à 6 (idéal : 2 à 4)
-- **[Ligretto](#jeu-ligretto)** : dès 8 ans ; 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes
+- **[Ligretto](#jeu-ligretto)** : dès 8 ans ; 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes (idéal : 4)
 - **[Mendikot](#jeu-mendikot)** : dès 8 ans ; 4, en deux équipes de 2 (aussi 6 ou 8)
 - **[Menteur](#jeu-menteur)** : dès 8 ans ; 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6
 - **[Palace](#jeu-palace)** : dès 8 ans ; 2 à 6 (idéal : 3 à 5)

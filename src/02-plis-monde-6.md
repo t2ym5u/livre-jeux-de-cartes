@@ -419,7 +419,7 @@ Un petit bijou pour trois joueurs exigeants, plus subtil qu'il n'y paraît : cha
 ## Wizard
 
 - **Famille :** jeu de plis à contrat (levées), cartes spéciales
-- **Joueurs :** 3 à 6
+- **Joueurs :** 3 à 6 (idéal : 4 ou 5)
 - **Matériel :** 1 jeu Wizard de 60 cartes (52 cartes classiques, 4 Sorciers, 4 Bouffons) ; bloc de marque
 - **Durée d'une partie :** environ 45 min
 - **Âge conseillé :** dès 10 ans

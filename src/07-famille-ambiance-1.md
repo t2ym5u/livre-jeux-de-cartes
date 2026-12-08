@@ -154,7 +154,7 @@ Le meilleur jeu de rapidité avec un jeu ordinaire. Il plaît aux enfants dès 6
 ## Snap
 
 - **Famille :** jeu de rapidité (annonce)
-- **Joueurs :** 2 à 6
+- **Joueurs :** 2 à 6 (idéal : 3 ou 4)
 - **Matériel :** 1 jeu de 52 cartes (ou un jeu illustré pour enfants)
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 4 ans
@@ -214,7 +214,7 @@ Un excellent premier jeu de rapidité pour les 4 à 7 ans, plus amusant que la B
 ## Slapjack
 
 - **Famille :** jeu de rapidité (claque)
-- **Joueurs :** 2 à 8
+- **Joueurs :** 2 à 8 (idéal : 3 à 5)
 - **Matériel :** 1 jeu de 52 cartes
 - **Durée d'une partie :** 10 à 20 minutes
 - **Âge conseillé :** dès 4 ans

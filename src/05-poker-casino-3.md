@@ -383,7 +383,7 @@ Un jeu plein de vie, parfait pour un groupe nombreux qui veut des parties rapide
 
 - **Famille :** jeu de mise français à trois cartes
 - **Joueurs :** 4 ou 5 (idéal : 4)
-- **Matériel :** 1 jeu réduit (voir mise en place) ; jetons ; une « cave » égale pour chacun
+- **Matériel :** 1 jeu de 32 cartes réduit à 16, 20 ou 24 cartes (voir mise en place) ; jetons ; une « cave » égale pour chacun
 - **Durée d'une partie :** une soirée de 1 à 2 heures
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à peu près disparu)
