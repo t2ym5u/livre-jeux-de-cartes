@@ -10,8 +10,12 @@
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (surtout en Amérique du Nord)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — retourner ses cartes une à une crée un suspense délicieux
+- **Fun :** 3/5 — retourner ses cartes une à une crée un petit suspense
 - **Challenge :** 3/5 — mémoire, prise de risque et timing de la fin de manche
+- **Prise en main :** 4/5 — échanger pour faire baisser son score, vite compris
+- **Rapidité :** 3/5 — manches courtes, mais il faut les enchaîner toutes
+- **Rythme :** 4/5 — un tirage, un échange, au suivant
+- **Interaction :** 2/5 — chacun améliore sa grille, on surveille la défausse
 
 ### En bref
 
@@ -93,8 +97,12 @@ Le Golf est un excellent jeu familial, rapide à expliquer et plus subtil qu'il 
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (France, Europe centrale) ; en déclin
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les « Crapette ! » lancés à l'adversaire qui s'est trompé sont un grand plaisir
+- **Fun :** 4/5 — les « Crapette ! » lancés à l'adversaire fautif sont un grand plaisir
 - **Challenge :** 4/5 — beaucoup d'options à chaque tour et une règle de priorité exigeante
+- **Prise en main :** 3/5 — ordre de priorité exigeant à assimiler
+- **Rapidité :** 3/5 — une partie se joue jusqu'à épuisement d'une réserve
+- **Rythme :** 3/5 — tours longs riches en options, sous l'œil adverse
+- **Interaction :** 4/5 — on charge les piles adverses et l'on guette ses fautes
 
 ### En bref
 
@@ -180,8 +188,12 @@ La Crapette est l'une des rares patiences à deux joueurs dignes de ce nom : on 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu dans les pays anglo-saxons ; niche en France (mais son dérivé commercial Skip-Bo y est connu)
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
-- **Fun :** 3/5 — tranquille et prenant, avec de jolis enchaînements, mais peu d'interaction directe
+- **Fun :** 2/5 — tranquille et prenant, mais peu d'interaction directe
 - **Challenge :** 3/5 — la gestion des piles de défausse demande du soin et de l'anticipation
+- **Prise en main :** 4/5 — règles de patience familières, quelques piles à gérer
+- **Rapidité :** 3/5 — vider sa pile de départ demande plusieurs tours
+- **Rythme :** 3/5 — enchaînements réfléchis, attente pendant le tour adverse
+- **Interaction :** 3/5 — on bloque les piles centrales dont l'adversaire a besoin
 
 ### En bref
 Chacun possède une pile de cartes à écouler. Au centre, on construit des suites communes de l'as à la dame ; les rois sont des jokers. Le premier qui vide sa pile gagne. Le sel du jeu tient dans les quatre piles de défausse personnelles, qu'il faut organiser pour préparer de longues séquences sans offrir de cartes utiles à l'adversaire.
@@ -253,8 +265,12 @@ Un très bon jeu de couple ou de vacances, accessible aux enfants et assez tacti
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (surtout dans les pays anglophones)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexes
-- **Fun :** 5/5 — frénétique, bruyant, irrésistible
+- **Fun :** 4/5 — frénétique, bruyant, irrésistible, mais vite épuisant
 - **Challenge :** 2/5 — de la vivacité et de l'œil plus que du calcul
+- **Prise en main :** 5/5 — on comprend en une démonstration
+- **Rapidité :** 5/5 — manches éclair qu'on enchaîne à volonté
+- **Rythme :** 5/5 — jeu simultané, frénétique, sans aucun tour
+- **Interaction :** 4/5 — course directe sur les deux mêmes piles centrales
 
 ### En bref
 
@@ -314,8 +330,12 @@ Un jeu de réflexes jubilatoire, parfait pour des enfants ou des adultes qui ont
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (États-Unis, Grande-Bretagne) ; Niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % rapidité et observation
-- **Fun :** 5/5 — un chaos joyeux autour des fondations communes
+- **Fun :** 4/5 — un chaos joyeux autour des fondations communes
 - **Challenge :** 3/5 — rapidité, vision du jeu et sang-froid
+- **Prise en main :** 4/5 — une patience connue jouée en simultané
+- **Rapidité :** 3/5 — manches courtes, mais plusieurs pour atteindre le total
+- **Rythme :** 5/5 — tout le monde joue en même temps, sans pause
+- **Interaction :** 4/5 — course aux fondations communes, coups chipés aux autres
 
 ### En bref
 

@@ -10,8 +10,12 @@
 - **Diffusion :** Niche (recueils et logiciels)
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
 - **Taux de réussite :** l'une des patiences les plus « gagnables » : la grande majorité des donnes peut être résolue, et un joueur soigneux en gagne nettement plus de la moitié
-- **Fun :** 3/5 — un joli problème tranquille, sans mauvaise surprise
+- **Fun :** 2/5 — un joli problème tranquille, mais sans aucune surprise
 - **Challenge :** 3/5 — tout est visible, mais il faut planifier pour ne pas s'enfermer
+- **Prise en main :** 5/5 — treize colonnes et une carte à la fois
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — tout est visible, on planifie avant de jouer
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -76,8 +80,12 @@ Une patience reposante pour les amateurs de logique, qui voient tout et peuvent 
 - **Diffusion :** Niche, mais très estimée des amateurs
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Taux de réussite :** un joueur débutant gagne rarement ; un joueur expérimenté gagne la majorité de ses parties, les meilleurs revendiquent bien plus de la moitié, voire les trois quarts (chiffres d'amateurs, non vérifiés)
-- **Fun :** 3/5 — plaisir austère mais vif quand le plan se déroule
+- **Fun :** 2/5 — plaisir austère, vif seulement quand le plan se déroule
 - **Challenge :** 4/5 — une vraie marge de progression, qui récompense la mémoire et l'anticipation
+- **Prise en main :** 3/5 — fondations par pas différents, peu intuitives au départ
+- **Rapidité :** 4/5 — une donne se boucle en une courte pause
+- **Rythme :** 3/5 — chaque carte du talon demande un choix de pile
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -154,6 +162,10 @@ La patience idéale pour qui aime calculer et prévoir. Elle est peu spectaculai
 - **Taux de réussite :** avec deux redonnes, un joueur expérimenté gagne peut-être une partie sur vingt si l'on mélange les cartes à chaque redonne, environ une sur sept sans mélanger ; avec des redonnes illimitées, la victoire devient presque certaine
 - **Fun :** 3/5 — les cartes qui glissent une à une vers leur place, c'est hypnotique
 - **Challenge :** 3/5 — il faut bien choisir quelles cases remplir et dans quel ordre
+- **Prise en main :** 4/5 — cases vides et suites par couleur s'expliquent vite
+- **Rapidité :** 4/5 — trois passages avec redonnes, sans traîner
+- **Rythme :** 4/5 — les cartes glissent une à une, on enchaîne
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -218,8 +230,12 @@ Une patience originale et très visuelle, qui plaît beaucoup à ceux qui aiment
 - **Diffusion :** Répandu, notamment comme réussite « de bonne aventure »
 - **Hasard / réflexion :** 100 % hasard, aucune décision
 - **Taux de réussite :** exactement 1 chance sur 13, soit environ 7,7 % ; le joueur n'y peut rien
-- **Fun :** 2/5 — joli rituel et petite tension, mais rien à faire
+- **Fun :** 1/5 — aucune décision : on regarde le jeu se dérouler
 - **Challenge :** 0/5 — aucune décision : le résultat est fixé dès que le jeu est mélangé
+- **Prise en main :** 5/5 — il suffit de retourner et poser les cartes
+- **Rapidité :** 5/5 — le tour de l'horloge se fait en un instant
+- **Rythme :** 5/5 — on retourne les cartes sans jamais réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -282,6 +298,10 @@ Pas un jeu de réflexion, mais un petit rituel apaisant et un outil parfait pour
 - **Taux de réussite :** très difficile : réunir toutes les cartes en un seul tas n'arrive qu'environ une fois sur cent en jeu normal selon les recueils ; les études par ordinateur montrent pourtant qu'une grande partie des donnes serait gagnable en connaissant l'ordre des cartes
 - **Fun :** 2/5 — curieux et méditatif, mais on perd presque toujours
 - **Challenge :** 2/5 — de vrais choix, dont on mesure mal les conséquences
+- **Prise en main :** 5/5 — une seule règle de déplacement à retenir
+- **Rapidité :** 4/5 — une donne se joue en une courte pause
+- **Rythme :** 3/5 — les choix sont simples, leurs conséquences difficiles à mesurer
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -345,6 +365,10 @@ Une curiosité, à jouer pour la beauté du geste ou pour se lancer un défi pre
 - **Taux de réussite :** plutôt clément pour une patience à découvert : Morehead et Mott-Smith l'estiment à environ deux parties sur trois pour un joueur soigneux, mais une partie des donnes est bloquée d'emblée
 - **Fun :** 3/5 — le double sens des fondations donne un charme particulier
 - **Challenge :** 3/5 — tout est visible et chaque déplacement se réfléchit
+- **Prise en main :** 4/5 — fondations montantes et descendantes à comprendre
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — tout est visible, chaque déplacement se réfléchit
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -411,8 +435,12 @@ Une patience élégante et méconnue, idéale pour ceux qui ont fait le tour de 
 - **Diffusion :** Niche
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
 - **Taux de réussite :** une étude par ordinateur (2019) estime qu'environ deux donnes sur trois (68 %) sont gagnables avec un jeu parfait ; un joueur soigneux en gagne nettement moins, peut-être une sur trois
-- **Fun :** 3/5 — la disposition en château est belle et les parties sont tendues
+- **Fun :** 2/5 — un beau problème serré, réservé aux joueurs méthodiques
 - **Challenge :** 4/5 — tout se joue sur la planification, carte par carte
+- **Prise en main :** 4/5 — règle courte, sans case libre ni talon
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 2/5 — tout se planifie carte par carte, sans filet
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -479,8 +507,12 @@ Un vrai problème logique, plus serré que [[FreeCell]] car il n'y a pas de case
 - **Diffusion :** Répandu dans les familles, sous des règles variables
 - **Hasard / réflexion :** environ 50 % hasard, 50 % rapidité et attention
 - **Taux de réussite :** on ne gagne pas contre le jeu mais contre l'autre joueur : le plus efficace l'emporte
-- **Fun :** 4/5 — l'esprit de compétition transforme la patience en jeu animé
+- **Fun :** 3/5 — la compétition transforme la patience en jeu animé
 - **Challenge :** 2/5 — surtout de l'attention et des réflexes
+- **Prise en main :** 5/5 — un Klondike que chacun connaît, avec fondations communes
+- **Rapidité :** 4/5 — une manche se boucle vite, comme un Klondike
+- **Rythme :** 4/5 — à tour de rôle calme, frénétique en simultané
+- **Interaction :** 3/5 — course aux fondations communes, sans attaque directe
 
 ### En bref
 

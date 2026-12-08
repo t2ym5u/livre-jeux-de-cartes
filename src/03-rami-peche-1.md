@@ -23,6 +23,10 @@ Comment choisir ? Pour une soirée familiale à quatre ou plus, le Rami 51 reste
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — convivial, rythmé, on peut discuter en jouant
 - **Challenge :** 3/5 — de vraies décisions de garde et de défausse, mais la pioche pèse lourd
+- **Prise en main :** 4/5 — séries, suites et seuil de 51 points s'expliquent vite
+- **Rapidité :** 2/5 — plusieurs manches à enchaîner avant d'atteindre le total
+- **Rythme :** 3/5 — piocher et défausser va vite, la pose fait réfléchir
+- **Interaction :** 3/5 — on surveille et nourrit la défausse des voisins
 
 ### En bref
 
@@ -119,6 +123,10 @@ Le Rami est le jeu qu'on peut sortir avec n'importe qui : grands-parents, ados, 
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
 - **Fun :** 3/5 — de belles primes à décrocher, mais un barème touffu à apprendre
 - **Challenge :** 3/5 — entente avec le partenaire et choix des combinaisons à viser
+- **Prise en main :** 2/5 — barème de primes touffu, à fixer avant de jouer
+- **Rapidité :** 2/5 — partie en 1 500 points qui occupe une bonne soirée
+- **Rythme :** 3/5 — tours de rami classiques, avec des calculs de primes
+- **Interaction :** 4/5 — jeu d'équipe où l'on construit avec son partenaire
 
 ### En bref
 
@@ -213,6 +221,10 @@ Le Pinacle intéressera les amateurs de Canasta qui veulent des suites en plus d
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — un duel nerveux où chaque manche se joue en quelques minutes
 - **Challenge :** 4/5 — mémoire de la défausse, lecture de l'adversaire, art du « knock »
+- **Prise en main :** 4/5 — règle courte, seul le knock et son décompte demandent un essai
+- **Rapidité :** 3/5 — plusieurs manches courtes pour atteindre 100 points
+- **Rythme :** 4/5 — un geste par tour, l'adversaire rejoue aussitôt
+- **Interaction :** 3/5 — on lit et on prive l'adversaire par ses défausses
 
 ### En bref
 

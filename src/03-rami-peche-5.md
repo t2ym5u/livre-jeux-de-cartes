@@ -12,6 +12,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 5/5 — chaque « scopa » se claque sur la table avec fierté
 - **Challenge :** 3/5 — simple à apprendre, mais la mémoire des cartes et le jeu défensif font la différence
+- **Prise en main :** 4/5 — il suffit d'additionner jusqu'à 10 et de connaître les primes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 11 points
+- **Rythme :** 4/5 — une carte par tour, la prise est immédiate
+- **Interaction :** 4/5 — chaque carte posée offre ou ferme une prise à l'adversaire
 
 ### En bref
 
@@ -109,8 +113,12 @@ La Scopa est un merveilleux jeu familial : accessible aux enfants qui savent add
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (Italie, surtout dans le Centre et le Sud ; clubs et tournois)
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
-- **Fun :** 4/5 — tension constante, débats passionnés après chaque donne
+- **Fun :** 3/5 — tension constante, mais on se concentre plus qu'on ne rit
 - **Challenge :** 5/5 — un jeu de calcul et de mémoire comparable aux grands jeux de plis
+- **Prise en main :** 3/5 — règles de Scopa, mais conventions d'équipe à acquérir
+- **Rapidité :** 3/5 — quelques donnes très denses suffisent à une partie
+- **Rythme :** 3/5 — chaque carte se calcule, la table se tait
+- **Interaction :** 4/5 — jeu de partenaires où chaque carte parle à l'équipier
 
 ### En bref
 
@@ -174,8 +182,12 @@ Un jeu exigeant et superbe, pour quatre joueurs qui aiment calculer et qui sont 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Espagne, en Argentine, en Uruguay, au Chili et au Paraguay
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
+- **Fun :** 3/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
 - **Challenge :** 3/5 — un peu plus de calcul qu'à la Scopa, la même marge par la mémoire des cartes
+- **Prise en main :** 4/5 — la somme à 15 et les primes s'apprennent vite
+- **Rapidité :** 3/5 — quelques donnes jusqu'au but fixé
+- **Rythme :** 4/5 — une carte par tour, avec un petit calcul de somme
+- **Interaction :** 4/5 — chaque carte laissée sur la table peut servir l'adversaire
 
 ### En bref
 
@@ -257,6 +269,10 @@ L'Escoba plaira à ceux qui aiment la Scopa et veulent un peu plus d'arithmétiq
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 3/5 — agréable, mais moins de moments d'éclat que la Scopa
 - **Challenge :** 4/5 — les « constructions » ajoutent une vraie planification
+- **Prise en main :** 3/5 — constructions et leurs annonces demandent quelques donnes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 21 points
+- **Rythme :** 3/5 — les constructions font réfléchir avant chaque carte
+- **Interaction :** 4/5 — on vole ou on bloque les constructions de l'adversaire
 
 ### En bref
 
@@ -341,8 +357,12 @@ Le Cassino est un excellent jeu de pêche pour deux, plus tactique que la Scopa 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Tunisie ; répandu en Algérie, en Libye, et dans la diaspora maghrébine en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — un jeu de café vivant, ponctué de « chkobba ! » claqués sur la table
+- **Fun :** 4/5 — un jeu de café vivant, ponctué de « chkobba ! » claqués sur la table
 - **Challenge :** 3/5 — même profondeur que la Scopa, avec une forte part de mémoire
+- **Prise en main :** 4/5 — proche de la Scopa, primes à retenir en plus
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'au score convenu
+- **Rythme :** 4/5 — cartes posées vite, au fil de la conversation
+- **Interaction :** 4/5 — jeu en équipes où chaque carte ouvre ou ferme une prise
 
 ### En bref
 
@@ -413,8 +433,12 @@ La Chkobba a tous les charmes de la Scopa et se joue avec un jeu de cartes ordin
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu au Maroc ; présent dans la diaspora marocaine en France, en Espagne et en Belgique
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 5/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
+- **Fun :** 4/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
 - **Challenge :** 3/5 — mémoire des cartes jouées et sens du moment, sans la profondeur arithmétique de la Scopa
+- **Prise en main :** 4/5 — pas de somme à calculer, mais annonces à connaître
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 41 points
+- **Rythme :** 4/5 — des points tombent à chaque tour, sans calcul long
+- **Interaction :** 5/5 — on capture la carte adverse et on bluffe sur les annonces
 
 ### En bref
 
@@ -508,8 +532,12 @@ La Ronda est un jeu de pêche plus vif que la [[Scopa]] : pas de sommes à calcu
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Équateur, où c'est le jeu national ; communautés équatoriennes à l'étranger)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les « caídas » sur la carte adverse font rire et râler
+- **Fun :** 3/5 — les « caídas » sur la carte adverse font rire et râler
 - **Challenge :** 3/5 — le jeu en escalier ajoute une couche de calcul
+- **Prise en main :** 3/5 — escalier, caídas et règles locales à négocier
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à quarante points
+- **Rythme :** 4/5 — une carte par tour, prises immédiates
+- **Interaction :** 4/5 — chaque caída punit directement la carte que l'adversaire vient de poser
 
 ### En bref
 
@@ -575,8 +603,12 @@ Un jeu de pêche nerveux et original, dont l'escalier et les caídas renouvellen
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Turquie ; régional au Proche-Orient ; niche en France
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — rapide, bavard, ponctué de « pişti ! » triomphants
+- **Fun :** 3/5 — rapide, bavard, ponctué de « pişti ! » triomphants
 - **Challenge :** 2/5 — un peu de mémoire et de patience suffisent à bien jouer
+- **Prise en main :** 5/5 — on apprend en deux minutes, même les enfants
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 151 points
+- **Rythme :** 4/5 — une carte par tour, sans calcul
+- **Interaction :** 4/5 — on guette la carte adverse pour ramasser toute la pile
 
 ### En bref
 On joue une carte à la fois sur un tas central. Si elle a le même rang que la carte du dessus, on ramasse tout le tas ; un valet ramasse toujours. Capturer un tas réduit à une seule carte, c'est faire un **pişti**, qui rapporte un gros bonus. Simple comme la [[Bataille]], mais avec assez de mémoire et de calcul pour récompenser les bons joueurs.
@@ -652,6 +684,10 @@ Le jeu de pêche idéal pour initier des enfants ou animer une table de famille 
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — le pari du « koi-koi » crée un suspense délicieux
 - **Challenge :** 3/5 — reconnaître les cartes et peser le risque de continuer demande de la pratique
+- **Prise en main :** 3/5 — mois des cartes Hanafuda et combinaisons à mémoriser
+- **Rapidité :** 3/5 — douze manches courtes pour une partie complète
+- **Rythme :** 4/5 — appariements immédiats, un coup chacun
+- **Interaction :** 3/5 — on dispute les cartes du champ et on surveille les combinaisons adverses
 
 ### En bref
 

@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (deuxième poker des casinos et des sites en ligne)
 - **Hasard / réflexion :** 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — des mains énormes et des pots gigantesques à chaque tour
+- **Fun :** 4/5 — des mains énormes et des pots gigantesques à chaque tour
 - **Challenge :** 4/5 — les calculs sont plus serrés qu'au Hold'em, les erreurs coûtent cher
+- **Prise en main :** 3/5 — quatre cartes privées et obligation d'en jouer exactement deux
+- **Rapidité :** 1/5 — se joue en longues sessions de soirée
+- **Rythme :** 3/5 — les mains se lisent plus lentement qu'au Hold'em
+- **Interaction :** 5/5 — pots disputés à plusieurs, bluff et relances constants
 
 ### En bref
 
@@ -93,8 +97,12 @@ L'Omaha s'adresse aux joueurs qui connaissent déjà le Hold'em et en ont envie 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (la forme familiale par excellence, mais rare en casino)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — simple, rapide, idéal pour débuter et bluffer en famille
+- **Fun :** 3/5 — simple et bon enfant, mais peu d'information pour vibrer
 - **Challenge :** 3/5 — peu d'information, donc moins de profondeur que le Hold'em
+- **Prise en main :** 4/5 — une seule mise, un échange, une seconde mise
+- **Rapidité :** 2/5 — des donnes enchaînées sur une petite soirée
+- **Rythme :** 3/5 — donnes vives, entrecoupées de longues hésitations au tapis
+- **Interaction :** 5/5 — tout repose sur le bluff et la lecture des tirages
 
 ### En bref
 
@@ -168,8 +176,12 @@ C'est le meilleur point d'entrée dans le poker, en particulier avec des enfants
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (dominant jusqu'aux années 1990, aujourd'hui surtout dans les tournois mixtes et les parties privées)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — on suit la construction des mains carte après carte
+- **Fun :** 3/5 — on suit les mains se construire, mais l'ambiance reste studieuse
 - **Challenge :** 5/5 — mémoire des cartes vues, lecture des mains, calcul fin
+- **Prise en main :** 3/5 — cinq tours d'enchères et l'ordre de parole qui change
+- **Rapidité :** 1/5 — cinq tours de mise par main, la soirée y passe
+- **Rythme :** 3/5 — beaucoup de tours de parole, chacun plus réfléchi
+- **Interaction :** 5/5 — les cartes visibles nourrissent lectures et bluffs croisés
 
 ### En bref
 
@@ -241,8 +253,12 @@ Le Stud à 7 cartes est le poker des joueurs patients et observateurs. Il plaît
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (cercles de haut niveau en Asie, tournois spécialisés, et parties privées)
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — beaucoup de mains fortes et d'actions
+- **Fun :** 3/5 — des mains fortes plus souvent, mais le charme reste celui du Hold'em
 - **Challenge :** 3/5 — les probabilités changent, il faut désapprendre ses réflexes de Hold'em
+- **Prise en main :** 3/5 — facile pour qui connaît le Hold'em, déroutant sinon
+- **Rapidité :** 2/5 — se joue en session comme le Hold'em, un peu plus vive
+- **Rythme :** 3/5 — plus d'action par main, mais toujours des temps de réflexion
+- **Interaction :** 5/5 — affrontements fréquents et gros pots à défendre
 
 ### En bref
 
@@ -314,8 +330,12 @@ Un excellent dépaysement pour des joueurs de Hold'em qui veulent de l'action sa
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (surtout dans les parties privées)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — chacun a une main qui donne envie de jouer
+- **Fun :** 3/5 — chacun a de quoi jouer, mais on reste dans le Hold'em
 - **Challenge :** 3/5 — une décision de plus qu'au Hold'em, mais des mains moins lisibles
+- **Prise en main :** 3/5 — le Hold'em plus une défausse à placer au bon moment
+- **Rapidité :** 2/5 — se joue en session, comme le Hold'em
+- **Rythme :** 3/5 — la défausse ajoute un temps de réflexion à chaque main
+- **Interaction :** 5/5 — bluff et lecture des adversaires, comme au Hold'em
 
 ### En bref
 
@@ -374,8 +394,12 @@ Un Hold'em plus généreux, idéal pour des joueurs qui trouvent qu'ils se couch
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (dans les parties privées, surtout en Amérique du Nord)
 - **Hasard / réflexion :** très variable selon les jeux, souvent 70 % hasard
-- **Fun :** 5/5 — rires, surprises et règles farfelues
+- **Fun :** 4/5 — rires et surprises, mais trop de jokers lassent les puristes
 - **Challenge :** 2/5 — les cartes sauvages réduisent la stratégie ; on est là pour s'amuser
+- **Prise en main :** 2/5 — une règle nouvelle à expliquer à chaque donne
+- **Rapidité :** 1/5 — pensé pour occuper toute une soirée
+- **Rythme :** 3/5 — explications et cartes sauvages ralentissent certaines donnes
+- **Interaction :** 5/5 — chacun impose sa variante, bluff et chambrage permanents
 
 ### En bref
 

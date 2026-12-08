@@ -35,10 +35,22 @@ Chaque jeu commence par un encadré de repères, toujours dans le même ordre :
   confidentiel, souvent passionnant).
 - **Hasard / réflexion :** la part de la chance dans le résultat. Ce n'est pas un défaut : un
   jeu où le meilleur gagne toujours n'est pas forcément le plus amusant en famille.
-- **Fun :** de 0 à 5, le plaisir autour de la table : rires, tension, interaction, rythme.
+- **Fun :** de 1 à 5, le plaisir autour de la table : rires, tension, ambiance. Le 5 est
+  réservé à une vingtaine de jeux, ceux qui font les meilleures soirées.
 - **Challenge :** de 0 à 5, la profondeur de réflexion et la marge de progression. La bataille,
   où l'on ne prend aucune décision, vaut 0. Le bridge ou le skat, que l'on peut étudier
   toute une vie, frôlent le 5.
+- **Prise en main :** de 1 à 5, la facilité d'apprentissage. 5 : on l'explique en deux
+  minutes et l'on joue bien dès la première partie. 1 : il faut plusieurs séances et des
+  conventions à étudier. Avec le challenge, elle dessine la montée en compétence : un jeu
+  facile à prendre en main et riche en challenge (Gin Rummy, Schnapsen, Texas Hold'em) récompense longtemps.
+- **Rapidité :** de 1 à 5, la durée d'une partie complète. 5 : moins de dix minutes, ou des
+  donnes très courtes que l'on peut arrêter à tout moment. 1 : plus d'une heure et demie.
+- **Rythme :** de 1 à 5, la vivacité pendant la partie. 5 : tout le monde joue en même temps
+  ou presque. 1 : de longs silences de réflexion.
+- **Interaction :** de 1 à 5, à quel point l'on joue avec ou contre les autres. 5 : partenaires,
+  bluff ou négociation à chaque instant. 1 : chacun dans son coin. Sans objet pour les
+  patiences.
 
 Ces notes sont subjectives et assumées comme telles : elles servent à choisir un jeu pour une
 soirée, pas à classer les jeux dans l'absolu. Un jeu à 2/5 de challenge peut être le meilleur
@@ -356,6 +368,10 @@ Comment choisir ? À quatre, en équipes, la **Belote** est le jeu populaire pa
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rapide, bavard, ponctué de « belote, rebelote » sonores
 - **Challenge :** 3/5 — la mémoire et le jeu en équipe font la différence, mais la donne pèse lourd
+- **Prise en main :** 3/5 — une page de règles, ordre des atouts à retenir
+- **Rapidité :** 3/5 — plusieurs donnes rapides avant d'atteindre le total
+- **Rythme :** 3/5 — plis rapides, courte pause pour décider de prendre
+- **Interaction :** 4/5 — jeu d'équipe où l'on coupe et charge les plis
 
 *Aller à l'[aide-mémoire](#memo-belote).*
 
@@ -499,8 +515,12 @@ La Belote est le jeu idéal pour quatre personnes qui veulent parler, rire et s'
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu (dominant dans le Sud-Est et en Provence, présent partout)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — les coinches et surcoinches créent des moments de tension mémorables
+- **Fun :** 4/5 — les coinches et surcoinches créent des moments de tension mémorables
 - **Challenge :** 4/5 — enchères, conventions et décompte en font un jeu exigeant
+- **Prise en main :** 2/5 — enchères, conventions et décompte demandent plusieurs parties
+- **Rapidité :** 2/5 — partie en 2 000 points, nettement plus longue que la Belote
+- **Rythme :** 3/5 — enchères réfléchies puis jeu de la carte assez vif
+- **Interaction :** 5/5 — dialogue d'enchères avec le partenaire et duels de coinche
 
 *Aller à l'[aide-mémoire](#memo-belote-coinchee).*
 
@@ -610,8 +630,12 @@ La Coinche est le meilleur jeu de cartes populaire français pour qui aime réfl
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu (le grand jeu familial français, avec une fédération et des clubs)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — tension du chien, chasse au Petit, ambiance de tablée
+- **Fun :** 5/5 — tension du chien, chasse au Petit, ambiance de tablée
 - **Challenge :** 5/5 — décompte des atouts, gestion de l'Excuse, entames : on progresse toute sa vie
+- **Prise en main :** 3/5 — paquet spécial, contrats et décompte à expliquer posément
+- **Rapidité :** 2/5 — une série de donnes prend facilement plus d'une heure
+- **Rythme :** 3/5 — plis rapides, pauses pour l'écart et les enchères
+- **Interaction :** 4/5 — alliance changeante contre le preneur à chaque donne
 
 *Aller à l'[aide-mémoire](#memo-tarot).*
 
@@ -768,8 +792,12 @@ Le Tarot est peut-être le plus beau jeu de plis populaire français : chaque d
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (surtout dans le Nord, en Belgique, dans le Sud-Ouest et dans les milieux ruraux)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les variantes « muette » et « parlée » donnent beaucoup de sel aux échanges
+- **Fun :** 3/5 — les variantes « muette » et « parlée » donnent du sel aux échanges
 - **Challenge :** 3/5 — moins de mécanismes que la Coinche, mais une vraie science du jeu en équipe
+- **Prise en main :** 4/5 — pas d'annonces, une hiérarchie simple dominée par le 10
+- **Rapidité :** 3/5 — partie de café qui tient en une demi-heure
+- **Rythme :** 3/5 — jeu de la carte fluide, quelques temps de réflexion
+- **Interaction :** 5/5 — connivence entre partenaires, parlée ou muette, au cœur du jeu
 
 *Aller à l'[aide-mémoire](#memo-manille).*
 
@@ -854,8 +882,12 @@ La Manille est un excellent jeu d'équipe, plus épuré que la Belote : pas d'a
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (encore pratiqué par des amateurs en France et au Royaume-Uni)
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — duel élégant, mais le vocabulaire ancien et le comptage demandent un effort
+- **Fun :** 2/5 — duel élégant, mais vocabulaire ancien et comptage demandent un effort
 - **Challenge :** 5/5 — l'échange de cartes et la lecture de la main adverse sont d'une grande finesse
+- **Prise en main :** 2/5 — vocabulaire ancien, annonces et comptage à assimiler
+- **Rapidité :** 3/5 — six donnes forment une partie complète
+- **Rythme :** 2/5 — échange réfléchi et annonces comptées ralentissent chaque donne
+- **Interaction :** 4/5 — lecture constante de la main adverse et déductions
 
 *Aller à l'[aide-mémoire](#memo-piquet).*
 
@@ -929,8 +961,12 @@ Le Piquet est un bijou pour deux joueurs qui aiment calculer et déduire. Son vo
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (quasi disparu, mais encore connu des amateurs de jeux historiques)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 3/5 — rapide et nerveux, avec un petit frisson de pari
+- **Fun :** 2/5 — rapide et nerveux, mais trop aléatoire pour durer
 - **Challenge :** 3/5 — la décision de proposer ou de refuser l'échange demande du flair
+- **Prise en main :** 4/5 — cinq cartes, un échange, quelques règles de proposition
+- **Rapidité :** 4/5 — quelques donnes de cinq cartes suffisent
+- **Rythme :** 4/5 — donnes éclair, seule la proposition fait hésiter
+- **Interaction :** 4/5 — proposer ou refuser l'échange relève du bluff
 
 *Aller à l'[aide-mémoire](#memo-ecarte).*
 
@@ -993,8 +1029,12 @@ L'Écarté est parfait pour un quart d'heure de duel entre deux personnes, et sa
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (survit dans certaines familles et chez les amateurs, plus connu en Angleterre)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les grosses combinaisons, dont le fameux double bézigue, font rêver
+- **Fun :** 3/5 — les grosses combinaisons, dont le double bézigue, font rêver
 - **Challenge :** 3/5 — il faut savoir garder les bonnes cartes et sacrifier les autres
+- **Prise en main :** 3/5 — barème des combinaisons à garder sous les yeux
+- **Rapidité :** 3/5 — longue pioche ponctuée de combinaisons à poser
+- **Rythme :** 3/5 — tours simples, réflexion sur ce qu'il faut garder
+- **Interaction :** 3/5 — duel surtout tourné vers ses propres combinaisons
 
 *Aller à l'[aide-mémoire](#memo-bezigue).*
 
@@ -1072,8 +1112,12 @@ Le Bézigue est un jeu de duel convivial, plus léger que le Piquet et plus rich
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Bretagne du Sud, Vendée, Pays nantais, Charente-Maritime)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 5/5 — les grimaces autorisées entre partenaires provoquent des fous rires
+- **Fun :** 4/5 — les grimaces autorisées entre partenaires provoquent des fous rires
 - **Challenge :** 3/5 — il faut retenir la hiérarchie des cartes et lire les signes sans se faire voir
+- **Prise en main :** 3/5 — hiérarchie déroutante et code de signes à apprendre
+- **Rapidité :** 3/5 — partie en plusieurs manches de plis
+- **Rythme :** 4/5 — plis vifs entrecoupés de signes discrets
+- **Interaction :** 5/5 — signes et grimaces codés entre partenaires au cœur du plaisir
 
 *Aller à l'[aide-mémoire](#memo-aluette).*
 
@@ -1155,8 +1199,12 @@ L'Aluette est un trésor du patrimoine ludique de l'Ouest : un jeu où la commu
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (jeu historique, reconstitué par des amateurs)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — vif et simple, idéal pour découvrir les jeux de plis
+- **Fun :** 2/5 — vif et simple, mais vite épuisé hors initiation
 - **Challenge :** 2/5 — peu de cartes, peu de décisions
+- **Prise en main :** 4/5 — cinq cartes, un atout, des règles de plis élémentaires
+- **Rapidité :** 3/5 — partie en points de quelques donnes courtes
+- **Rythme :** 4/5 — donnes de cinq cartes jouées sans hésiter
+- **Interaction :** 4/5 — plis disputés, entraide entre partenaires en équipe
 
 *Aller à l'[aide-mémoire](#memo-triomphe).*
 
@@ -1217,8 +1265,12 @@ La Triomphe intéresse surtout l'amateur d'histoire des jeux et le parent qui ve
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu chez les joueurs de bridge et dans les grandes écoles ; connu en Belgique
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — sept jeux en un, des retournements constants et des contres vengeurs
+- **Fun :** 3/5 — sept jeux en un, mais la longueur use les moins passionnés
 - **Challenge :** 4/5 — chaque contrat demande une technique propre, et le choix du contrat est stratégique
+- **Prise en main :** 2/5 — sept contrats aux techniques et barèmes différents
+- **Rapidité :** 1/5 — sept contrats par donneur : il faut toute une soirée
+- **Rythme :** 3/5 — plis rapides, choix du contrat et contres réfléchis
+- **Interaction :** 4/5 — contres vengeurs et cartes refilées à l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-barbu).*
 
@@ -1296,6 +1348,10 @@ Le Barbu est un jeu de soirée remarquable pour quatre joueurs qui aiment les je
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — la Dame de pique qui tombe sur un voisin fait toujours rire
 - **Challenge :** 3/5 — le passage de cartes et la tentative de grand chelem demandent du métier
+- **Prise en main :** 4/5 — règles courtes, passage de cartes vite compris
+- **Rapidité :** 3/5 — on joue jusqu'à ce qu'un joueur atteigne 100
+- **Rythme :** 3/5 — plis rapides, passage de cartes à soupeser
+- **Interaction :** 4/5 — cartes refilées aux voisins et défausses vengeresses
 
 *Aller à l'[aide-mémoire](#memo-dame-de-pique).*
 
@@ -1365,8 +1421,12 @@ La Dame de pique est un excellent jeu de famille, simple à expliquer, animé et
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à redécouvrir)
 - **Hasard / réflexion :** 45 % hasard, 55 % réflexion
-- **Fun :** 3/5 — beaucoup de paiements et de petits drames autour du valet de cœur
+- **Fun :** 2/5 — petits drames autour du valet de cœur, mais paiements fastidieux
 - **Challenge :** 3/5 — la défausse et le timing du Quinola demandent de l'adresse
+- **Prise en main :** 2/5 — paiements en jetons et règles du Quinola à maîtriser
+- **Rapidité :** 3/5 — un tour complet de donnes suffit pour une partie
+- **Rythme :** 2/5 — chaque pli déclenche des paiements qui coupent l'élan
+- **Interaction :** 4/5 — on se refile Quinola et cœurs pour piéger les autres
 
 *Aller à l'[aide-mémoire](#memo-reversis).*
 
@@ -1449,8 +1509,12 @@ Le Reversis intéressera surtout les amateurs d'histoire des jeux et les joueurs
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu (jeu de famille et de soirée étudiante)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — les donnes à une carte et les pronostics ratés d'un pli déchaînent la table
+- **Fun :** 4/5 — les donnes à une carte et les pronostics ratés déchaînent la table
 - **Challenge :** 3/5 — l'estimation juste et le sabotage du voisin demandent de la finesse
+- **Prise en main :** 4/5 — plis classiques plus un pronostic, compris en une donne
+- **Rapidité :** 2/5 — la montée puis la descente des donnes prend du temps
+- **Rythme :** 4/5 — petites donnes enlevées, pronostics vite annoncés
+- **Interaction :** 4/5 — saboter le contrat du voisin est un plaisir constant
 
 *Aller à l'[aide-mémoire](#memo-rikiki).*
 
@@ -1520,6 +1584,10 @@ Le Rikiki est l'un des meilleurs jeux de cartes pour une tablée de cinq ou six 
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — sobre, silencieux, très plaisant entre joueurs attentifs
 - **Challenge :** 4/5 — le jeu de la carte est déjà celui du Bridge
+- **Prise en main :** 4/5 — plis avec atout sans enchères ni annonces
+- **Rapidité :** 3/5 — un robre se boucle en moins d'une heure
+- **Rythme :** 3/5 — jeu de la carte concentré, tours réguliers
+- **Interaction :** 4/5 — entente muette avec le partenaire par les signaux
 
 *Aller à l'[aide-mémoire](#memo-whist).*
 
@@ -1590,8 +1658,12 @@ Le Whist est le jeu idéal pour apprendre le jeu de la carte : entame, signalis
 - **Âge conseillé :** dès 14 ans
 - **Diffusion :** Niche (historique ; descendants très vivants en Belgique, aux Pays-Bas et en Russie)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 3/5 — variété de contrats, mais comptes à tenir
+- **Fun :** 2/5 — variété de contrats, mais comptes lourds à tenir
 - **Challenge :** 4/5 — évaluer sa main, choisir entre levées et misères, jouer seul contre trois
+- **Prise en main :** 2/5 — barèmes touffus, misères et contrats variés à connaître
+- **Rapidité :** 2/5 — une séance s'étire sur une bonne soirée
+- **Rythme :** 2/5 — enchères pesées et comptes à tenir entre les donnes
+- **Interaction :** 4/5 — alliances d'une donne et défense à trois contre un
 
 *Aller à l'[aide-mémoire](#memo-boston).*
 
@@ -1682,8 +1754,12 @@ Le Boston séduira les amateurs de [Whist](#jeu-whist) et de [Preferans](#jeu-pr
 - **Âge conseillé :** dès 12 ans (jeu de mise, à pratiquer avec des jetons)
 - **Diffusion :** Régional (Sud-Ouest de la France ; Louisiane cadienne, aux États-Unis)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — la peur d'être « bourré » et la cagnotte qui grossit font monter la tension
+- **Fun :** 3/5 — la peur d'être « bourré » et la cagnotte qui grossit font monter la tension
 - **Challenge :** 2/5 — décisions surtout liées au risque, peu de jeu de la carte
+- **Prise en main :** 4/5 — cinq cartes, une décision d'entrer, des obligations de plis
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — décision rapide d'entrer ou passer, plis expédiés
+- **Interaction :** 4/5 — obligation de monter et chasse au joueur menacé
 
 *Aller à l'[aide-mémoire](#memo-bourre).*
 
@@ -1748,8 +1824,12 @@ La Bourre est un jeu de tablée bruyant, rapide et joyeux, qui se joue idéaleme
 - **Âge conseillé :** dès 12 ans (avec des jetons)
 - **Diffusion :** Niche (jeu ancien, encore connu dans certaines familles)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — rapide et animé, avec un petit frisson de mise
+- **Fun :** 2/5 — rapide et animé, mais très hasardeux et vite lassant
 - **Challenge :** 2/5 — les décisions portent surtout sur le fait de jouer ou de passer
+- **Prise en main :** 4/5 — jouer ou passer, puis quelques plis simples
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — on décide vite de jouer ou de passer
+- **Interaction :** 3/5 — pression collective sur la cagnotte, peu de jeu de la carte
 
 *Aller à l'[aide-mémoire](#memo-mouche).*
 
@@ -1820,8 +1900,12 @@ Pour choisir : si vous êtes quatre et prêts à apprendre longtemps, le Bridge
 - **Âge conseillé :** dès 10 ans (minibridge), 12 ans pour les enchères
 - **Diffusion :** Très répandu (dans le monde entier, fédérations dans plus de 100 pays)
 - **Hasard / réflexion :** en partie libre, environ 30 % hasard, 70 % réflexion ; en duplicate, le hasard de la distribution est presque entièrement neutralisé
-- **Fun :** 4/5 — conversation à quatre, suspense de chaque contrat, mais parfois austère pour les débutants
+- **Fun :** 4/5 — conversation à quatre et suspense du contrat, austère au début
 - **Challenge :** 5/5 — une vie entière ne suffit pas à en faire le tour
+- **Prise en main :** 1/5 — enchères et conventions à étudier pendant des mois
+- **Rapidité :** 2/5 — un robre s'étire, un tournoi occupe l'après-midi
+- **Rythme :** 2/5 — longues réflexions aux enchères, le mort attend sans jouer
+- **Interaction :** 5/5 — dialogue codé avec le partenaire, défense serrée contre le déclarant
 
 *Aller à l'[aide-mémoire](#memo-bridge).*
 
@@ -2010,6 +2094,10 @@ Le Bridge est le jeu de plis le plus abouti qui soit : il récompense la logiqu
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — enchères rapides, coups de théâtre du « nil »
 - **Challenge :** 3/5 — plus simple que le Bridge, mais la gestion des « sacs » demande de la finesse
+- **Prise en main :** 4/5 — enchère simple en levées, pique toujours atout
+- **Rapidité :** 2/5 — plusieurs donnes nécessaires pour atteindre 500 points
+- **Rythme :** 4/5 — enchères d'un mot et plis enchaînés sans temps mort
+- **Interaction :** 4/5 — contrat commun avec le partenaire, chasse au nil adverse
 
 *Aller à l'[aide-mémoire](#memo-spades).*
 
@@ -2089,6 +2177,10 @@ Le Spades est un excellent jeu d'équipe pour les soirées où l'on veut parler,
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — donnes de cinq cartes, rythme effréné, ambiance de bar
 - **Challenge :** 3/5 — décisions vives sur l'atout et le « jeu seul »
+- **Prise en main :** 4/5 — les deux valets atouts déroutent, puis tout s'enchaîne
+- **Rapidité :** 3/5 — donnes de cinq plis vite jouées jusqu'à dix points
+- **Rythme :** 4/5 — cinq plis par donne, décision d'atout en un instant
+- **Interaction :** 4/5 — jeu d'équipe, le partenaire s'efface parfois pour le jeu seul
 
 *Aller à l'[aide-mémoire](#memo-euchre).*
 
@@ -2167,8 +2259,12 @@ Un jeu nerveux, convivial, idéal pour quatre amis autour d'une bière ou en fam
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (États-Unis, surtout les communautés d'origine allemande et le Midwest)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 3/5 — annonces spectaculaires, mais beaucoup de comptes
+- **Fun :** 2/5 — annonces spectaculaires, mais longs comptes à chaque donne
 - **Challenge :** 4/5 — enchères délicates, mémoire des cartes en double
+- **Prise en main :** 2/5 — paquet double, combinaisons nombreuses et obligations strictes
+- **Rapidité :** 2/5 — annonces et points à décompter à chaque donne
+- **Rythme :** 2/5 — phases d'annonces et de comptage qui cassent l'élan
+- **Interaction :** 4/5 — enchères disputées et jeu en équipe sur les plis
 
 *Aller à l'[aide-mémoire](#memo-pinochle).*
 
@@ -2253,8 +2349,12 @@ Un jeu riche et familial pour ceux qui aiment les belles annonces et les comptes
 - **Âge conseillé :** dès 11 ans
 - **Diffusion :** Régional (très répandu en Australie et en Nouvelle-Zélande, connu au Canada et aux États-Unis)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — enchères audacieuses, la misère ouverte fait toujours sensation
+- **Fun :** 3/5 — enchères audacieuses, la misère ouverte fait toujours sensation
 - **Challenge :** 4/5 — un petit Bridge plus rapide à apprendre
+- **Prise en main :** 3/5 — tableau des enchères et rôle du joker à assimiler
+- **Rapidité :** 2/5 — la course aux 500 points demande de nombreuses donnes
+- **Rythme :** 3/5 — enchères réfléchies, puis plis joués sans traîner
+- **Interaction :** 4/5 — contrat d'équipe face à une défense qui s'organise
 
 *Aller à l'[aide-mémoire](#memo-500-five-hundred).*
 
@@ -2337,6 +2437,10 @@ Le 500 est le meilleur compromis entre la convivialité de l'Euchre et la profon
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 4/5 — enchères tendues, retournement du skat, ambiance de café
 - **Challenge :** 5/5 — calcul de la valeur, mémoire de 32 cartes, jeu de défense à deux
+- **Prise en main :** 2/5 — enchères chiffrées et calcul de la valeur du jeu
+- **Rapidité :** 2/5 — une liste complète de donnes occupe la soirée
+- **Rythme :** 3/5 — donnes vives, mais l'enchère demande du calcul
+- **Interaction :** 4/5 — le déclarant affronte une alliance éphémère de deux défenseurs
 
 *Aller à l'[aide-mémoire](#memo-skat).*
 
@@ -2464,8 +2568,12 @@ Le Skat est un chef-d'œuvre d'équilibre pour trois joueurs : chaque donne opp
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Allemagne du Nord et de l'Ouest ; niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — on ne sait pas qui est son partenaire, les annonces font monter la tension
+- **Fun :** 5/5 — partenaire inconnu, annonces qui font monter la tension
 - **Challenge :** 4/5 — déduction des équipes, comptage de 48 cartes en double
+- **Prise en main :** 2/5 — longue liste d'atouts et règles maison à fixer
+- **Rapidité :** 2/5 — une séance traditionnelle enchaîne deux douzaines de donnes
+- **Rythme :** 4/5 — donnes courtes et plis enchaînés, peu d'attente
+- **Interaction :** 5/5 — équipes cachées à démasquer, annonces lancées contre les adversaires
 
 *Aller à l'[aide-mémoire](#memo-doppelkopf).*
 
@@ -2568,8 +2676,12 @@ Le Doppelkopf est l'un des jeux d'équipe les plus vivants qui soient : l'incer
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (Bavière, Franconie ; Wisconsin et Minnesota pour le Sheepshead)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — ambiance de brasserie, partenaire caché
+- **Fun :** 4/5 — ambiance de brasserie et partenaire caché par l'appel de l'As
 - **Challenge :** 4/5 — la logique des Ober et Unter et l'appel de l'As demandent du métier
+- **Prise en main :** 3/5 — hiérarchie des Ober et des Unter à mémoriser
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — donnes de quelques minutes, enchère réduite à un mot
+- **Interaction :** 5/5 — partenaire appelé à identifier, alliances qui changent à chaque donne
 
 *Aller à l'[aide-mémoire](#memo-schafkopf-sheepshead).*
 
@@ -2645,6 +2757,10 @@ Un jeu de brasserie authentique, rapide et sociable, plus intuitif que le Skat g
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — donnes éclair, retournements et décisions tranchantes
 - **Challenge :** 5/5 — comptage exact des points, timing de la fermeture : un jeu court mais d'une profondeur étonnante
+- **Prise en main :** 4/5 — vingt cartes et une poignée de règles
+- **Rapidité :** 3/5 — plusieurs donnes éclair pour boucler un Bummerl
+- **Rythme :** 4/5 — duel sans attente, coups joués du tac au tac
+- **Interaction :** 4/5 — duel direct où chaque carte répond à l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-schnapsen-sechsundsechzig).*
 
@@ -2746,6 +2862,10 @@ Le Schnapsen est peut-être le meilleur jeu de cartes à deux qui tienne dans vi
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — le jeu des bistrots suisses, les annonces animent la table
 - **Challenge :** 4/5 — choix de l'atout, comptage, coordination avec le partenaire
+- **Prise en main :** 3/5 — ordre des cartes particulier et choix entre trois modes
+- **Rapidité :** 2/5 — la course aux 1 000 points prend une bonne heure
+- **Rythme :** 3/5 — plis rapides, réflexion au moment de choisir le mode
+- **Interaction :** 4/5 — jeu d'équipe, le partenaire peut se voir confier l'atout
 
 *Aller à l'[aide-mémoire](#memo-jass-schieber-suisse).*
 
@@ -2826,8 +2946,12 @@ Un jeu d'équipe vif, convivial, au vocabulaire savoureux. La liberté de couper
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu aux Pays-Bas ; régional en Flandre
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — jeu de café par excellence, « roem » qui fait rire ou râler
+- **Fun :** 3/5 — jeu de café typique, le « roem » fait rire ou râler
 - **Challenge :** 4/5 — obligations strictes, gestion du risque du « nat »
+- **Prise en main :** 3/5 — obligations de couper et de surcouper à retenir
+- **Rapidité :** 2/5 — seize donnes avec décompte du roem à chaque pli
+- **Rythme :** 3/5 — plis vifs, réflexion au choix de l'atout
+- **Interaction :** 4/5 — jeu d'équipe sous la menace permanente du nat
 
 *Aller à l'[aide-mémoire](#memo-klaverjas).*
 
@@ -2907,8 +3031,12 @@ Un excellent jeu de quatre, familier aux amateurs de Belote mais avec ses propre
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu au Portugal ; répandu au Brésil, au Cap-Vert, en Angola
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — simple, rapide, propice aux échanges vifs entre partenaires
+- **Fun :** 3/5 — simple et rapide, propice aux échanges entre partenaires
 - **Challenge :** 3/5 — mémoire des cartes, sans enchères
+- **Prise en main :** 4/5 — sans enchères, seul l'ordre des cartes surprend
+- **Rapidité :** 3/5 — quelques donnes de dix plis suffisent
+- **Rythme :** 4/5 — aucune enchère, on enchaîne directement les plis
+- **Interaction :** 4/5 — coopération avec le partenaire pour capturer les points
 
 *Aller à l'[aide-mémoire](#memo-sueca).*
 
@@ -2990,8 +3118,12 @@ Un jeu simple, rapide, qui laisse assez de place à la mémoire et à l'entente 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Italie ; répandu en Espagne et dans les diasporas italiennes
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion (Briscola à deux)
-- **Fun :** 4/5 — rapide, bavard, avec des signes entre partenaires à quatre
+- **Fun :** 3/5 — léger et bavard, bien plus relevé dans la chiamata à cinq
 - **Challenge :** 2/5 à deux ; 4/5 pour la chiamata, avec son partenaire caché
+- **Prise en main :** 5/5 — trois cartes en main, aucune obligation de fournir
+- **Rapidité :** 4/5 — une donne se boucle vite, revanche immédiate
+- **Rythme :** 4/5 — trois cartes en main, décisions quasi instantanées
+- **Interaction :** 4/5 — signes entre partenaires, partenaire caché dans la chiamata
 
 *Aller à l'[aide-mémoire](#memo-briscola-et-briscola-chiamata).*
 
@@ -3076,8 +3208,12 @@ On compte les points des plis : 61 pour gagner, 60 à 60 donne nulle. La partie
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu en Italie (surtout le Sud et le Nord-Est), en Dalmatie et en Istrie
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — moins exubérant que la Briscola, plus concentré
+- **Fun :** 2/5 — concentré et peu exubérant, réservé aux amateurs de comptage
 - **Challenge :** 4/5 — sans atout, tout repose sur le comptage et les signaux autorisés
+- **Prise en main :** 3/5 — valeurs des cartes et signaux autorisés à apprendre
+- **Rapidité :** 3/5 — plusieurs donnes pour atteindre le score convenu
+- **Rythme :** 3/5 — plis réguliers, pauses pour compter les cartes tombées
+- **Interaction :** 5/5 — signaux codifiés échangés avec le partenaire à chaque pli
 
 *Aller à l'[aide-mémoire](#memo-tressette).*
 
@@ -3152,8 +3288,12 @@ Un jeu élégant et exigeant, qui récompense la mémoire et la coopération. Le
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Très répandu en Espagne ; répandu en Amérique latine
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les annonces de Roi et Cavalier font sensation
+- **Fun :** 3/5 — les annonces de Roi et Cavalier font sensation
 - **Challenge :** 3/5 — deux phases de jeu aux règles très différentes
+- **Prise en main :** 3/5 — deux phases de jeu aux règles bien différentes
+- **Rapidité :** 3/5 — quelques donnes avec annonces suffisent à conclure
+- **Rythme :** 3/5 — pioche rapide, puis phase finale plus réfléchie
+- **Interaction :** 4/5 — lutte pour les plis et cantes qui menacent l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-tute).*
 
@@ -3231,8 +3371,12 @@ Un jeu populaire, bavard, où les cantes et la menace d'un Tute donnent du relie
 - **Âge conseillé :** dès 14 ans
 - **Diffusion :** Niche (encore organisé en club au Danemark ; formes cousines en Espagne et en Amérique du Sud)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 3/5 — beaucoup de saveur et de mots étranges, mais il faut entrer dans sa logique
+- **Fun :** 2/5 — beaucoup de saveur, mais une logique ancienne à apprivoiser
 - **Challenge :** 4/5 — enchères, échange et jeu à un contre deux demandent un vrai jugement
+- **Prise en main :** 2/5 — ordre des cartes contre-intuitif et vocabulaire espagnol
+- **Rapidité :** 2/5 — on joue un nombre de tours convenu à l'avance
+- **Rythme :** 3/5 — donnes courtes, mais enchère et écart demandent réflexion
+- **Interaction :** 4/5 — l'hombre seul contre deux défenseurs alliés
 
 *Aller à l'[aide-mémoire](#memo-hombre).*
 
@@ -3330,6 +3474,10 @@ L'Hombre est un voyage dans le temps : jouer à la table de Madame de Sévigné
 - **Hasard / réflexion :** environ 40 % hasard, 60 % bluff et réflexion
 - **Fun :** 5/5 — défis à voix haute, mimiques, provocations rituelles
 - **Challenge :** 4/5 — bluff, lecture des adversaires, gestion des enchères
+- **Prise en main :** 3/5 — hiérarchie des cartes inhabituelle, rituels du truco et de l'envido
+- **Rapidité :** 3/5 — manches de trois cartes jusqu'à trente points
+- **Rythme :** 4/5 — défis et réponses fusent, presque aucun temps mort
+- **Interaction :** 5/5 — bluff, défis verbaux et signes au partenaire
 
 *Aller à l'[aide-mémoire](#memo-truco).*
 
@@ -3430,8 +3578,12 @@ Le Truco est l'un des jeux de cartes les plus joyeux et les plus sociaux du mond
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Espagne et au Pays basque (des deux côtés de la frontière) ; régional en Amérique latine
 - **Hasard / réflexion :** environ 40 % hasard, 60 % bluff et réflexion
-- **Fun :** 5/5 — paris, « órdago » qui joue toute la partie sur un coup
+- **Fun :** 4/5 — paris en équipe, « órdago » qui joue tout sur un coup
 - **Challenge :** 4/5 — lecture des signes, des adversaires et des probabilités
+- **Prise en main :** 2/5 — vocabulaire, signes et quatre lances à apprendre
+- **Rapidité :** 2/5 — plusieurs jeux à remporter pour gagner la partie
+- **Rythme :** 4/5 — mises et réponses s'enchaînent à chaque lance
+- **Interaction :** 5/5 — signes au partenaire, bluff et paris contre les adversaires
 
 *Aller à l'[aide-mémoire](#memo-mus).*
 
@@ -3512,8 +3664,12 @@ Un jeu fascinant et profondément culturel, où le bluff compte plus que les car
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Russie, en Ukraine, en Serbie, en Croatie, en Bulgarie ; régional ailleurs
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — passionnant pour les initiés, la marque est austère
+- **Fun :** 2/5 — passionnant pour les initiés, mais marque austère
 - **Challenge :** 5/5 — un Bridge à trois, avec défense coopérative et comptages subtils
+- **Prise en main :** 1/5 — marque en pulka et variantes nombreuses à maîtriser
+- **Rapidité :** 1/5 — une séance à la pulka s'étire sur toute la soirée
+- **Rythme :** 2/5 — enchères pesées et calcul fréquent de la marque
+- **Interaction :** 4/5 — défense coopérative à deux contre le déclarant
 
 *Aller à l'[aide-mémoire](#memo-preferans).*
 
@@ -3590,8 +3746,12 @@ Le Preferans est l'un des plus beaux jeux à trois, d'une profondeur comparable 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu en Inde du Nord et au Pakistan ; régional dans les diasporas
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le choix de l'atout sur cinq cartes crée du suspense, le « court » est spectaculaire
+- **Fun :** 3/5 — le choix de l'atout sur cinq cartes crée du suspense
 - **Challenge :** 3/5 — simple, mais demande mémoire et coordination
+- **Prise en main :** 4/5 — un whist sans enchère, atout choisi sur cinq cartes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'aux courts décisifs
+- **Rythme :** 4/5 — pas d'enchères, plis enchaînés sans attente
+- **Interaction :** 4/5 — jeu d'équipe pour réussir ou infliger un court
 
 *Aller à l'[aide-mémoire](#memo-court-piece-rang).*
 
@@ -3660,8 +3820,12 @@ Un jeu d'équipe simple et populaire, parfait pour quatre joueurs qui veulent un
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Chine et dans la diaspora chinoise ; niche en France
 - **Hasard / réflexion :** 30 % hasard, 70 % réflexion
-- **Fun :** 4/5 — les donnes basculent souvent au dernier pli, et le jeu d'équipe crée une vraie complicité
+- **Fun :** 4/5 — donnes qui basculent au dernier pli, vraie complicité d'équipe
 - **Challenge :** 5/5 — mémoire de deux paquets, lecture du partenaire, gestion de l'écart : on progresse pendant des années
+- **Prise en main :** 2/5 — ordre des atouts mouvant, paires et tracteurs à maîtriser
+- **Rapidité :** 1/5 — une partie complète jusqu'à l'as occupe la soirée
+- **Rythme :** 3/5 — plis combinés rapides, réflexion pour constituer l'écart
+- **Interaction :** 4/5 — jeu d'équipe constant, lecture du partenaire et des adversaires
 
 *Aller à l'[aide-mémoire](#memo-sheng-ji-tracteur).*
 
@@ -3771,8 +3935,12 @@ Le Sheng Ji est l'un des plus grands jeux de plis du monde, et l'un des moins co
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Inde, surtout le Bengale-Occidental, Kerala et Népal ; Bangladesh ; Sri Lanka)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — atout secret, révélation théâtrale
+- **Fun :** 3/5 — atout secret, révélation théâtrale
 - **Challenge :** 4/5 — enchères sur des points, déduction de l'atout caché
+- **Prise en main :** 3/5 — valeurs inhabituelles et règles de l'atout caché
+- **Rapidité :** 3/5 — quelques donnes suffisent pour gagner la partie
+- **Rythme :** 3/5 — enchères pesées, puis plis joués rapidement
+- **Interaction :** 4/5 — jeu d'équipe et déduction de l'atout du preneur
 
 *Aller à l'[aide-mémoire](#memo-twenty-nine).*
 
@@ -3853,8 +4021,12 @@ Le Twenty-Nine est sans doute le plus beau jeu de plis du sous-continent indien.
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (Royaume-Uni, Irlande) ; niche ailleurs
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — rapide et léger, enchères audacieuses
+- **Fun :** 2/5 — rapide et léger, mais le hasard décide souvent
 - **Challenge :** 2/5 — peu de cartes, peu de décisions
+- **Prise en main :** 5/5 — cinq cartes et une seule enchère en levées
+- **Rapidité :** 5/5 — donnes de quelques minutes, arrêt à tout moment
+- **Rythme :** 4/5 — cinq plis à peine, aucun temps mort
+- **Interaction :** 3/5 — alliance tacite contre le preneur, peu de cartes à jouer
 
 *Aller à l'[aide-mémoire](#memo-napoleon-nap).*
 
@@ -3918,8 +4090,12 @@ Un jeu de pub léger, amusant pour des parties sans prétention et les tables no
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (connu des amateurs de jeux de cartes au Royaume-Uni et en ligne)
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 3/5 — tendu et cérébral
+- **Fun :** 2/5 — tendu et cérébral, peu adapté à une soirée détendue
 - **Challenge :** 5/5 — l'un des jeux de levées les plus fins pour trois
+- **Prise en main :** 2/5 — annonce par cartes sacrifiées, encodage déroutant au départ
+- **Rapidité :** 2/5 — partie en plusieurs donnes de neuf plis
+- **Rythme :** 2/5 — annonces mûrement pesées et plis joués avec concentration
+- **Interaction :** 3/5 — chacun vise son contrat, gêner les autres reste secondaire
 
 *Aller à l'[aide-mémoire](#memo-ninety-nine).*
 
@@ -3988,6 +4164,10 @@ Un petit bijou pour trois joueurs exigeants, plus subtil qu'il n'y paraît : ch
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — annonces exactes, Sorciers qui renversent tout
 - **Challenge :** 3/5 — estimation des levées, lecture de l'atout
+- **Prise en main :** 4/5 — annonce des levées et deux cartes spéciales, vite compris
+- **Rapidité :** 2/5 — le nombre de cartes croît manche après manche
+- **Rythme :** 3/5 — annonces réfléchies dans les grosses manches
+- **Interaction :** 4/5 — on fait volontiers échouer l'annonce des voisins
 
 *Aller à l'[aide-mémoire](#memo-wizard).*
 
@@ -4059,6 +4239,10 @@ Un excellent jeu familial et de soirée : facile à expliquer, tendu à chaque 
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 5/5 — on gagne ou on perd ensemble, chaque échec donne envie de recommencer
 - **Challenge :** 4/5 — déduction à partir d'informations très limitées
+- **Prise en main :** 4/5 — règles de plis simples, missions introduites progressivement
+- **Rapidité :** 5/5 — tentatives de quelques minutes, arrêt à tout moment
+- **Rythme :** 3/5 — silence imposé et réflexion sur chaque carte posée
+- **Interaction :** 5/5 — coopération totale sous une communication très limitée
 
 *Aller à l'[aide-mémoire](#memo-the-crew).*
 
@@ -4130,8 +4314,12 @@ The Crew est une vraie révolution du jeu de plis : coopératif, très facile �
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu aux États-Unis, surtout dans le Midwest et en Nouvelle-Angleterre ; rare en France
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — donnes très courtes, enchères vives, retournements de score
+- **Fun :** 3/5 — donnes très courtes, enchères vives, retournements de score
 - **Challenge :** 3/5 — peu de cartes, mais savoir chasser le valet et le point de « jeu » demande du flair
+- **Prise en main :** 4/5 — quatre points à viser et une enchère simple
+- **Rapidité :** 4/5 — donnes éclair jusqu'à sept ou onze points
+- **Rythme :** 4/5 — six cartes, enchère en un tour, aucune attente
+- **Interaction :** 4/5 — chacun tente de saboter le contrat du preneur
 
 *Aller à l'[aide-mémoire](#memo-pitch).*
 
@@ -4208,8 +4396,12 @@ Le Pitch est un jeu de comptoir dans le meilleur sens du terme : on l'apprend e
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu aux États-Unis, surtout dans la communauté afro-américaine et dans l'armée ; rare ailleurs
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — un jeu de tablée, bavard et passionné, où chaque enchère se défend avec panache
+- **Fun :** 4/5 — jeu de tablée bavard, chaque enchère se défend avec panache
 - **Challenge :** 4/5 — choisir entre atout, sans-atout, « uptown » et « downtown » demande une vraie lecture de sa main
+- **Prise en main :** 3/5 — enchères uptown, downtown et sans-atout à assimiler
+- **Rapidité :** 3/5 — quelques donnes suffisent pour atteindre sept points
+- **Rythme :** 3/5 — enchère réfléchie, puis plis menés bon train
+- **Interaction :** 5/5 — partenaires solidaires et chambrage permanent entre équipes
 
 *Aller à l'[aide-mémoire](#memo-bid-whist).*
 
@@ -4292,8 +4484,12 @@ Le Bid Whist est un grand jeu de partenaires, plus riche que le [Spades](#jeu-sp
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Pologne, en Russie, en Ukraine, en Biélorussie et dans les pays voisins ; quasi inconnu en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — enchères qui montent vite, atout qui change en cours de donne, suspense de la fin de partie
+- **Fun :** 3/5 — atout qui change en pleine donne, mais fin de partie qui traîne
 - **Challenge :** 4/5 — évaluer sa main avant de voir le talon et compter les points demande de l'expérience
+- **Prise en main :** 3/5 — mariages, talon et seuils de fin de partie à retenir
+- **Rapidité :** 2/5 — la course aux 1 000 points piétine souvent près du but
+- **Rythme :** 3/5 — enchères vives, puis comptage des points à chaque donne
+- **Interaction :** 4/5 — enchères disputées et défense à deux contre le preneur
 
 *Aller à l'[aide-mémoire](#memo-tysiac-mille).*
 
@@ -4380,8 +4576,12 @@ Le Tysiąc est le jeu idéal pour trois joueurs qui aiment les jeux à mariages�
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Turquie ; régional dans les diasporas turques
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — tout le monde se ligue contre le preneur, chaque donne est un petit duel
+- **Fun :** 3/5 — tous ligués contre le preneur, chaque donne est un petit duel
 - **Challenge :** 3/5 — les obligations de jeu réduisent les choix, mais l'enchère et le compte des cartes font la différence
+- **Prise en main :** 4/5 — obligations de monter et de couper vite assimilées
+- **Rapidité :** 2/5 — de nombreuses donnes de treize plis
+- **Rythme :** 4/5 — obligations qui réduisent les choix, plis vite joués
+- **Interaction :** 4/5 — trois joueurs s'unissent pour faire couler le preneur
 
 *Aller à l'[aide-mémoire](#memo-batak).*
 
@@ -4460,8 +4660,12 @@ Le Batak est un excellent jeu à quatre pour qui aime les enchères franches : 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Levant (Liban, Syrie, Palestine, Jordanie) et dans les diasporas arabes ; régional ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — enchères nerveuses, parties courtes, chambrage garanti entre équipes
+- **Fun :** 3/5 — enchères nerveuses, chambrage garanti entre équipes
 - **Challenge :** 3/5 — plus simple que le bridge, mais l'enchère juste et le jeu en équipe demandent du métier
+- **Prise en main :** 4/5 — un vrai jeu d'équipe sans aucune convention
+- **Rapidité :** 3/5 — quelques donnes jusqu'au score cible
+- **Rythme :** 4/5 — enchère en un seul tour, plis enchaînés
+- **Interaction :** 4/5 — jeu d'équipe autour du contrat du preneur
 
 *Aller à l'[aide-mémoire](#memo-tarneeb).*
 
@@ -4544,8 +4748,12 @@ Le Tarneeb est le compagnon idéal de quatre joueurs qui veulent un vrai jeu d'�
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Levant (Liban, Syrie, Jordanie, Palestine), en Irak et dans le Golfe
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — cinq jeux en un, et la réussite finale renverse souvent les scores
+- **Fun :** 3/5 — cinq jeux en un, et la réussite finale renverse souvent les scores
 - **Challenge :** 4/5 — chaque contrat a sa technique, et l'ordre dans lequel on les choisit compte
+- **Prise en main :** 3/5 — cinq contrats aux règles et techniques distinctes
+- **Rapidité :** 1/5 — vingt donnes pour boucler le cycle complet des contrats
+- **Rythme :** 3/5 — contrats variés, réussite finale qui relance le jeu
+- **Interaction :** 4/5 — chacun refile pénalités et cartes dangereuses aux voisins
 
 *Aller à l'[aide-mémoire](#memo-trix).*
 
@@ -4625,8 +4833,12 @@ Le Trix plaira à ceux qui aiment le Barbu mais le trouvent long : plus court, 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (ouest de l'Inde : Maharashtra, Gujarat)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — tout tourne autour de quatre cartes, et l'atout caché ménage des surprises
+- **Fun :** 2/5 — simple et chaleureux, mais vite limité pour les joueurs aguerris
 - **Challenge :** 2/5 — règles simples, peu de choix à chaque pli
+- **Prise en main :** 5/5 — capture des dix, règles expliquées en deux minutes
+- **Rapidité :** 3/5 — quelques donnes jusqu'au mendikot ou au score
+- **Rythme :** 4/5 — peu de choix à chaque pli, on joue vite
+- **Interaction :** 4/5 — jeu d'équipe pour ravir les dix aux adversaires
 
 *Aller à l'[aide-mémoire](#memo-mendikot).*
 
@@ -4693,8 +4905,12 @@ Un jeu d'équipe simple et chaleureux, idéal pour initier des enfants aux plis�
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (communauté indienne d'Afrique du Sud, surtout au KwaZulu-Natal et à Durban ; diaspora au Canada, aux États-Unis, en Australie)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — annonces lancées en pleine partie, accusations, défis : la table ne reste jamais silencieuse
+- **Fun :** 3/5 — table bruyante et vivante, mais règles et pénalités pointilleuses
 - **Challenge :** 5/5 — enchères, comptage serré des points, annonces au bon moment et arbitrage pointilleux
+- **Prise en main :** 2/5 — vocabulaire, annonces et pénalités à apprendre avec des initiés
+- **Rapidité :** 2/5 — douze balls à remporter, avec litiges éventuels
+- **Rythme :** 3/5 — plis courts, mais réclamations et arbitrages interrompent le jeu
+- **Interaction :** 5/5 — annonces, accusations et défis lancés entre équipes
 
 *Aller à l'[aide-mémoire](#memo-thunee).*
 
@@ -4819,8 +5035,12 @@ Le Thunee est un jeu d'équipe riche et bruyant, pour des joueurs qui connaissen
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (très répandu au Ghana ; jeux voisins dans toute l'Afrique de l'Ouest)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — des donnes éclair et un dernier pli qui se joue comme un duel
+- **Fun :** 3/5 — donnes éclair et dernier pli joué comme un duel
 - **Challenge :** 3/5 — tout se joue sur la préparation des deux derniers plis, plus subtile qu'il n'y paraît
+- **Prise en main :** 5/5 — une règle en trois phrases, il suffit de fournir
+- **Rapidité :** 4/5 — donnes de deux minutes, partie aux points vite bouclée
+- **Rythme :** 4/5 — cinq cartes en main, décisions quasi instantanées
+- **Interaction :** 3/5 — seul le dernier pli compte, peu d'influence avant
 
 *Aller à l'[aide-mémoire](#memo-spar).*
 
@@ -4920,6 +5140,10 @@ Comment choisir ? Pour une soirée familiale à quatre ou plus, le Rami 51 rest
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — convivial, rythmé, on peut discuter en jouant
 - **Challenge :** 3/5 — de vraies décisions de garde et de défausse, mais la pioche pèse lourd
+- **Prise en main :** 4/5 — séries, suites et seuil de 51 points s'expliquent vite
+- **Rapidité :** 2/5 — plusieurs manches à enchaîner avant d'atteindre le total
+- **Rythme :** 3/5 — piocher et défausser va vite, la pose fait réfléchir
+- **Interaction :** 3/5 — on surveille et nourrit la défausse des voisins
 
 *Aller à l'[aide-mémoire](#memo-rami).*
 
@@ -5016,6 +5240,10 @@ Le Rami est le jeu qu'on peut sortir avec n'importe qui : grands-parents, ados,
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
 - **Fun :** 3/5 — de belles primes à décrocher, mais un barème touffu à apprendre
 - **Challenge :** 3/5 — entente avec le partenaire et choix des combinaisons à viser
+- **Prise en main :** 2/5 — barème de primes touffu, à fixer avant de jouer
+- **Rapidité :** 2/5 — partie en 1 500 points qui occupe une bonne soirée
+- **Rythme :** 3/5 — tours de rami classiques, avec des calculs de primes
+- **Interaction :** 4/5 — jeu d'équipe où l'on construit avec son partenaire
 
 *Aller à l'[aide-mémoire](#memo-pinacle).*
 
@@ -5110,6 +5338,10 @@ Le Pinacle intéressera les amateurs de Canasta qui veulent des suites en plus d
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — un duel nerveux où chaque manche se joue en quelques minutes
 - **Challenge :** 4/5 — mémoire de la défausse, lecture de l'adversaire, art du « knock »
+- **Prise en main :** 4/5 — règle courte, seul le knock et son décompte demandent un essai
+- **Rapidité :** 3/5 — plusieurs manches courtes pour atteindre 100 points
+- **Rythme :** 4/5 — un geste par tour, l'adversaire rejoue aussitôt
+- **Interaction :** 3/5 — on lit et on prive l'adversaire par ses défausses
 
 *Aller à l'[aide-mémoire](#memo-gin-rummy).*
 
@@ -5193,6 +5425,10 @@ Le Gin Rummy est le meilleur rami pour deux personnes qui aiment réfléchir san
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — les gros tas de défausse ramassés provoquent de vrais moments d'euphorie
 - **Challenge :** 4/5 — gestion du « gel » de la défausse, entente avec le partenaire, choix du moment de sortir
+- **Prise en main :** 3/5 — gel, ouvertures minimales et 3 spéciaux à assimiler
+- **Rapidité :** 1/5 — une partie en 5 000 points remplit toute la soirée
+- **Rythme :** 3/5 — tours fluides, ponctués de longues réflexions avant de ramasser
+- **Interaction :** 4/5 — entente avec le partenaire et bataille pour la défausse
 
 *Aller à l'[aide-mémoire](#memo-canasta).*
 
@@ -5308,8 +5544,12 @@ La Canasta est un grand jeu d'équipe, idéal pour quatre amis prêts à y passe
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (Amérique du Sud, États-Unis) ; plus rare en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — encore plus de cartes et de combinaisons spectaculaires que la Canasta
+- **Fun :** 3/5 — généreuse et spectaculaire, mais longue et encombrante
 - **Challenge :** 3/5 — plus généreux, donc un peu moins tendu que la Canasta
+- **Prise en main :** 2/5 — suppose de maîtriser déjà la Canasta et ses subtilités
+- **Rapidité :** 1/5 — trois paquets et 10 000 points : toute une soirée
+- **Rythme :** 2/5 — des mains énormes qui ralentissent chaque décision
+- **Interaction :** 4/5 — jeu d'équipe et lutte pour les tas de défausse
 
 *Aller à l'[aide-mémoire](#memo-samba).*
 
@@ -5385,6 +5625,10 @@ La Samba plaira à ceux qui aiment la Canasta et trouvent qu'il n'y a jamais ass
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — rythme vif, ramassages de défausse spectaculaires, et le suspense du « pozzetto »
 - **Challenge :** 4/5 — jeu d'équipe fin, codifié en compétition
+- **Prise en main :** 3/5 — plus simple que la Canasta, mais pozzetto et burraco à comprendre
+- **Rapidité :** 2/5 — partie en 2 000 points, plus courte qu'une Canasta
+- **Rythme :** 3/5 — tours vifs, avec des pauses pour ramasser ou poser
+- **Interaction :** 4/5 — jeu d'équipe fin, avec ramassages qui privent l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-burraco).*
 
@@ -5478,8 +5722,12 @@ Le Burraco est sans doute le meilleur point d'entrée dans la famille de la Cana
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (États-Unis, Royaume-Uni) ; peu connu en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — la défausse étalée donne des coups spectaculaires
+- **Fun :** 3/5 — la défausse étalée offre de jolis coups, dans un cadre de rami familial
 - **Challenge :** 3/5 — il faut calculer quand plonger dans la défausse
+- **Prise en main :** 4/5 — un rami classique avec une défausse ouverte en plus
+- **Rapidité :** 2/5 — on enchaîne les donnes jusqu'à 500 points
+- **Rythme :** 3/5 — le choix de plonger dans la défausse fait réfléchir
+- **Interaction :** 3/5 — chacun guette la défausse étalée et pose sur les combinaisons adverses
 
 *Aller à l'[aide-mémoire](#memo-rummy-500).*
 
@@ -5543,8 +5791,12 @@ Un très bon rami familial pour trois ou quatre joueurs, plus stratégique que l
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Italie) ; mondialement connu sous sa forme en tuiles
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 4/5 — des tours où l'on démonte la table pour placer une carte sont très satisfaisants
+- **Fun :** 3/5 — démonter la table pour placer une carte est satisfaisant, mais les tours peuvent s'éterniser
 - **Challenge :** 4/5 — demande une vraie vision combinatoire, et peut faire réfléchir longtemps
+- **Prise en main :** 4/5 — règles simples, c'est la recombinaison qui demande de l'habitude
+- **Rapidité :** 3/5 — se termine dès qu'un joueur vide sa main
+- **Rythme :** 2/5 — un joueur qui cherche sa recombinaison peut figer la table
+- **Interaction :** 3/5 — la table commune remaniée par tous profite à chacun
 
 *Aller à l'[aide-mémoire](#memo-machiavelli).*
 
@@ -5611,6 +5863,10 @@ Un des ramis les plus cérébraux, parfait pour les joueurs qui aiment les casse
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — le rêve du « chinchón » qui gagne la partie d'un coup
 - **Challenge :** 3/5 — on décide quand fermer avec quelle main, comme au Gin
+- **Prise en main :** 4/5 — un rami court à fermeture, vite compris par les habitués
+- **Rapidité :** 3/5 — donnes brèves, partie par élimination au score
+- **Rythme :** 4/5 — piocher, défausser, fermer : les tours filent
+- **Interaction :** 3/5 — on surveille les défausses et le moment où l'autre ferme
 
 *Aller à l'[aide-mémoire](#memo-chinchon).*
 
@@ -5676,8 +5932,12 @@ Un excellent rami court, très convivial, avec cette pointe de folie qu'apporte 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Jamaïque, Royaume-Uni, communautés caribéennes et juives britanniques)
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — jeu de famille très vivant, avec la chasse aux jokers
+- **Fun :** 3/5 — jeu de famille vivant, mais très proche du Rami 51
 - **Challenge :** 3/5 — proche du Rami 51 en complexité
+- **Prise en main :** 3/5 — suite de contrats et règles des jokers à retenir
+- **Rapidité :** 2/5 — toutes les manches à jouer avant le décompte
+- **Rythme :** 3/5 — tours de rami classiques, avec la chasse aux jokers
+- **Interaction :** 3/5 — on échange les jokers posés et on achète la défausse
 
 *Aller à l'[aide-mémoire](#memo-kalooki).*
 
@@ -5743,8 +6003,12 @@ Pour un lecteur français, le Kalooki ressemblera beaucoup au Rami 51 ; il vaut
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (Mexique, sud-ouest des États-Unis)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 3/5 — original, mais sec
+- **Fun :** 2/5 — original mais sec, surtout pour les curieux d'histoire des ramis
 - **Challenge :** 4/5 — chaque carte révélée et chaque « forçage » demandent du calcul
+- **Prise en main :** 3/5 — carte révélée, forçage et absence de main inhabituels
+- **Rapidité :** 4/5 — une manche suffit souvent à départager les deux joueurs
+- **Rythme :** 4/5 — chaque tour se résume à une carte révélée et une décision
+- **Interaction :** 4/5 — on force l'adversaire à prendre des cartes qui le gênent
 
 *Aller à l'[aide-mémoire](#memo-conquian).*
 
@@ -5813,6 +6077,10 @@ Un jeu historique passionnant et une curiosité pour les amateurs de ramis : on
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
 - **Fun :** 4/5 — donnes très rapides, coups de bluff au moment de « tomber »
 - **Challenge :** 2/5 — décisions simples, mais le moment de tomber se travaille
+- **Prise en main :** 5/5 — se comprend en une donne, comme un rami minimal
+- **Rapidité :** 5/5 — donnes éclair et arrêt quand on veut
+- **Rythme :** 4/5 — tours très courts, la donne peut s'arrêter d'un coup
+- **Interaction :** 3/5 — on pose sur les combinaisons adverses et on bluffe en tombant
 
 *Aller à l'[aide-mémoire](#memo-tonk).*
 
@@ -5890,8 +6158,12 @@ Le Tonk est un jeu de comptoir, nerveux et convivial, parfait pour une table de 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Chili ; inconnu ailleurs
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — une progression de contrats qui fait monter la tension
+- **Fun :** 3/5 — la montée des contrats tient en haleine, mais la partie s'étire
 - **Challenge :** 3/5 — plus de patience que de calcul
+- **Prise en main :** 4/5 — contrats successifs annoncés d'avance, faciles à suivre
+- **Rapidité :** 1/5 — toutes les manches de contrats occupent un après-midi
+- **Rythme :** 3/5 — tours de rami avec quelques réflexions pour compléter le contrat
+- **Interaction :** 3/5 — interaction surtout par la défausse et les poses sur les jeux adverses
 
 *Aller à l'[aide-mémoire](#memo-carioca).*
 
@@ -5966,8 +6238,12 @@ Un rami de longue haleine, chaleureux et accessible, parfait pour une réunion d
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (États-Unis, Royaume-Uni)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le système d'« achat » fait participer tout le monde à chaque tour
+- **Fun :** 3/5 — les achats impliquent tout le monde, mais la partie est longue et les écarts se creusent
 - **Challenge :** 3/5 — décisions d'achat et gestion de main intéressantes
+- **Prise en main :** 4/5 — contrats et achats s'expliquent en quelques minutes
+- **Rapidité :** 1/5 — sept contrats à enchaîner sur toute une soirée
+- **Rythme :** 4/5 — les achats gardent chacun attentif même hors de son tour
+- **Interaction :** 3/5 — chaque défausse peut être achetée par les autres joueurs
 
 *Aller à l'[aide-mémoire](#memo-contract-rummy).*
 
@@ -6045,6 +6321,10 @@ Un excellent jeu de groupe pour une longue soirée : chacun reste concerné à 
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rapide, plein de bluff et de cris de « Yaniv ! » et « Assaf ! »
 - **Challenge :** 3/5 — décider quand annoncer demande du flair
+- **Prise en main :** 5/5 — règles apprises en deux minutes, jouable dès la première donne
+- **Rapidité :** 3/5 — donnes courtes, mais l'élimination au score prend un moment
+- **Rythme :** 4/5 — un tour se joue en quelques secondes
+- **Interaction :** 3/5 — on guette les mains adverses pour les contrer d'un assaf
 
 *Aller à l'[aide-mémoire](#memo-yaniv).*
 
@@ -6113,8 +6393,12 @@ Un des meilleurs jeux de voyage : un seul paquet, des règles apprises en deux 
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu aux Philippines et dans la diaspora philippine ; Niche ailleurs
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — l'annonce d'un « draw » et la réponse des adversaires tiennent du poker
+- **Fun :** 3/5 — le draw a un parfum de poker, mais le jeu reste réservé aux trios
 - **Challenge :** 3/5 — rami classique, mais le moment du draw et du sapaw se travaille
+- **Prise en main :** 3/5 — draw, sapaw et barèmes locaux demandent quelques donnes
+- **Rapidité :** 5/5 — donnes très courtes, on joue autant qu'on veut
+- **Rythme :** 4/5 — tours vifs, relancés par les annonces de draw
+- **Interaction :** 4/5 — sapaw sur les combinaisons adverses et défis de draw
 
 *Aller à l'[aide-mémoire](#memo-tongits).*
 
@@ -6205,6 +6489,10 @@ Le Tongits est un excellent rami à trois, nerveux, qui ajoute au [Rami](#jeu-ra
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — on marque des points à chaque carte, la planchette rend la course très visuelle
 - **Challenge :** 4/5 — choix des cartes au « crib » et art du jeu en séquence demandent des années de pratique
+- **Prise en main :** 3/5 — comptes touffus au début, automatiques après quelques parties
+- **Rapidité :** 3/5 — une course à 121 points le temps d'un café
+- **Rythme :** 4/5 — le jeu en séquence alterne les cartes sans temps mort
+- **Interaction :** 4/5 — chaque carte posée offre ou refuse des points à l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-cribbage).*
 
@@ -6317,6 +6605,10 @@ Le Cribbage est l'un des plus beaux jeux de cartes pour deux joueurs. Il demande
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 5/5 — chaque « scopa » se claque sur la table avec fierté
 - **Challenge :** 3/5 — simple à apprendre, mais la mémoire des cartes et le jeu défensif font la différence
+- **Prise en main :** 4/5 — il suffit d'additionner jusqu'à 10 et de connaître les primes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 11 points
+- **Rythme :** 4/5 — une carte par tour, la prise est immédiate
+- **Interaction :** 4/5 — chaque carte posée offre ou ferme une prise à l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-scopa).*
 
@@ -6414,8 +6706,12 @@ La Scopa est un merveilleux jeu familial : accessible aux enfants qui savent ad
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (Italie, surtout dans le Centre et le Sud ; clubs et tournois)
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
-- **Fun :** 4/5 — tension constante, débats passionnés après chaque donne
+- **Fun :** 3/5 — tension constante, mais on se concentre plus qu'on ne rit
 - **Challenge :** 5/5 — un jeu de calcul et de mémoire comparable aux grands jeux de plis
+- **Prise en main :** 3/5 — règles de Scopa, mais conventions d'équipe à acquérir
+- **Rapidité :** 3/5 — quelques donnes très denses suffisent à une partie
+- **Rythme :** 3/5 — chaque carte se calcule, la table se tait
+- **Interaction :** 4/5 — jeu de partenaires où chaque carte parle à l'équipier
 
 *Aller à l'[aide-mémoire](#memo-scopone-scientifico).*
 
@@ -6479,8 +6775,12 @@ Un jeu exigeant et superbe, pour quatre joueurs qui aiment calculer et qui sont 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Espagne, en Argentine, en Uruguay, au Chili et au Paraguay
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
+- **Fun :** 3/5 — chercher le 15 est un petit calcul plaisant, et l'escoba fait toujours son effet
 - **Challenge :** 3/5 — un peu plus de calcul qu'à la Scopa, la même marge par la mémoire des cartes
+- **Prise en main :** 4/5 — la somme à 15 et les primes s'apprennent vite
+- **Rapidité :** 3/5 — quelques donnes jusqu'au but fixé
+- **Rythme :** 4/5 — une carte par tour, avec un petit calcul de somme
+- **Interaction :** 4/5 — chaque carte laissée sur la table peut servir l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-escoba).*
 
@@ -6562,6 +6862,10 @@ L'Escoba plaira à ceux qui aiment la Scopa et veulent un peu plus d'arithmétiq
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 3/5 — agréable, mais moins de moments d'éclat que la Scopa
 - **Challenge :** 4/5 — les « constructions » ajoutent une vraie planification
+- **Prise en main :** 3/5 — constructions et leurs annonces demandent quelques donnes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 21 points
+- **Rythme :** 3/5 — les constructions font réfléchir avant chaque carte
+- **Interaction :** 4/5 — on vole ou on bloque les constructions de l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-cassino).*
 
@@ -6646,8 +6950,12 @@ Le Cassino est un excellent jeu de pêche pour deux, plus tactique que la Scopa 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Tunisie ; répandu en Algérie, en Libye, et dans la diaspora maghrébine en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — un jeu de café vivant, ponctué de « chkobba ! » claqués sur la table
+- **Fun :** 4/5 — un jeu de café vivant, ponctué de « chkobba ! » claqués sur la table
 - **Challenge :** 3/5 — même profondeur que la Scopa, avec une forte part de mémoire
+- **Prise en main :** 4/5 — proche de la Scopa, primes à retenir en plus
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'au score convenu
+- **Rythme :** 4/5 — cartes posées vite, au fil de la conversation
+- **Interaction :** 4/5 — jeu en équipes où chaque carte ouvre ou ferme une prise
 
 *Aller à l'[aide-mémoire](#memo-chkobba).*
 
@@ -6718,8 +7026,12 @@ La Chkobba a tous les charmes de la Scopa et se joue avec un jeu de cartes ordin
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu au Maroc ; présent dans la diaspora marocaine en France, en Espagne et en Belgique
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 5/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
+- **Fun :** 4/5 — annonces lancées à voix haute, cartes claquées sur celle de l'adversaire, bluff : un vrai jeu de café
 - **Challenge :** 3/5 — mémoire des cartes jouées et sens du moment, sans la profondeur arithmétique de la Scopa
+- **Prise en main :** 4/5 — pas de somme à calculer, mais annonces à connaître
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 41 points
+- **Rythme :** 4/5 — des points tombent à chaque tour, sans calcul long
+- **Interaction :** 5/5 — on capture la carte adverse et on bluffe sur les annonces
 
 *Aller à l'[aide-mémoire](#memo-ronda).*
 
@@ -6813,8 +7125,12 @@ La Ronda est un jeu de pêche plus vif que la [Scopa](#jeu-scopa) : pas de somm
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Équateur, où c'est le jeu national ; communautés équatoriennes à l'étranger)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les « caídas » sur la carte adverse font rire et râler
+- **Fun :** 3/5 — les « caídas » sur la carte adverse font rire et râler
 - **Challenge :** 3/5 — le jeu en escalier ajoute une couche de calcul
+- **Prise en main :** 3/5 — escalier, caídas et règles locales à négocier
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à quarante points
+- **Rythme :** 4/5 — une carte par tour, prises immédiates
+- **Interaction :** 4/5 — chaque caída punit directement la carte que l'adversaire vient de poser
 
 *Aller à l'[aide-mémoire](#memo-cuarenta).*
 
@@ -6880,8 +7196,12 @@ Un jeu de pêche nerveux et original, dont l'escalier et les caídas renouvellen
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Turquie ; régional au Proche-Orient ; niche en France
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — rapide, bavard, ponctué de « pişti ! » triomphants
+- **Fun :** 3/5 — rapide, bavard, ponctué de « pişti ! » triomphants
 - **Challenge :** 2/5 — un peu de mémoire et de patience suffisent à bien jouer
+- **Prise en main :** 5/5 — on apprend en deux minutes, même les enfants
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'à 151 points
+- **Rythme :** 4/5 — une carte par tour, sans calcul
+- **Interaction :** 4/5 — on guette la carte adverse pour ramasser toute la pile
 
 *Aller à l'[aide-mémoire](#memo-pishti).*
 
@@ -6957,6 +7277,10 @@ Le jeu de pêche idéal pour initier des enfants ou animer une table de famille�
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — le pari du « koi-koi » crée un suspense délicieux
 - **Challenge :** 3/5 — reconnaître les cartes et peser le risque de continuer demande de la pratique
+- **Prise en main :** 3/5 — mois des cartes Hanafuda et combinaisons à mémoriser
+- **Rapidité :** 3/5 — douze manches courtes pour une partie complète
+- **Rythme :** 4/5 — appariements immédiats, un coup chacun
+- **Interaction :** 3/5 — on dispute les cartes du champ et on surveille les combinaisons adverses
 
 *Aller à l'[aide-mémoire](#memo-koi-koi).*
 
@@ -7065,8 +7389,12 @@ Pour choisir : avec de jeunes enfants ou une grande tablée familiale, le Huit 
 - **Âge conseillé :** dès 6 ans (dès 5 ans sans cartes spéciales)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** environ 65 % hasard, 35 % réflexion
-- **Fun :** 4/5 — les attaques à coups de « 2 » et les retournements de dernière seconde font crier toute la table
+- **Fun :** 3/5 — les attaques à coups de « 2 » font crier, mais le hasard lasse
 - **Challenge :** 2/5 — quelques vraies décisions (garder ses 8, choisir la couleur), mais la main dicte souvent le jeu
+- **Prise en main :** 5/5 — expliqué en une minute, même aux jeunes enfants
+- **Rapidité :** 4/5 — manches éclair, partie aux points un peu plus longue
+- **Rythme :** 4/5 — on pose ou on pioche, presque sans réfléchir
+- **Interaction :** 4/5 — attaques de « 2 » et changements de couleur ciblés
 
 *Aller à l'[aide-mémoire](#memo-huit-americain).*
 
@@ -7176,8 +7504,12 @@ Le Huit américain est la porte d'entrée idéale vers les jeux de cartes : rè
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Très répandu en Allemagne et en Europe centrale ; Régional ailleurs
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 3/5 — vif et convivial, l'annonce « Mau-Mau ! » finale est un petit plaisir
+- **Fun :** 2/5 — vif et convivial, mais très simple et vite répétitif
 - **Challenge :** 2/5 — un peu plus tendu que le Huit à cause du petit paquet, mais toujours léger
+- **Prise en main :** 5/5 — règles d'enfance, quelques cartes spéciales seulement
+- **Rapidité :** 5/5 — manches éclair, on rejoue ou on s'arrête à volonté
+- **Rythme :** 4/5 — tours instantanés, on pose ou on pioche
+- **Interaction :** 3/5 — quelques cartes spéciales gênent ponctuellement le voisin
 
 *Aller à l'[aide-mémoire](#memo-mau-mau).*
 
@@ -7252,8 +7584,12 @@ Un jeu d'enfance que des millions d'Allemands connaissent par cœur. Plus court 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (très répandu au Kenya ; joué ailleurs en Afrique de l'Est)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — contre-attaques en chaîne, annonces criées et fins de manche à suspense
+- **Fun :** 3/5 — contre-attaques en chaîne et annonces criées, mais beaucoup de hasard
 - **Challenge :** 3/5 — la règle de sortie oblige à préparer sa dernière main, ce qui manque au Huit américain
+- **Prise en main :** 4/5 — cartes spéciales et règle de sortie à fixer d'abord
+- **Rapidité :** 4/5 — manches courtes enchaînées en série
+- **Rythme :** 4/5 — tours rapides, contre-attaques en chaîne
+- **Interaction :** 4/5 — attaques renvoyées et pénalités qui ricochent
 
 *Aller à l'[aide-mémoire](#memo-kadi).*
 
@@ -7342,8 +7678,12 @@ Le Kadi plaira à ceux qui aiment le Huit américain mais le trouvent trop simpl
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 3/5 — calme, avec une tension sourde quand on bloque délibérément les autres
+- **Fun :** 2/5 — calme, avec une tension sourde quand on bloque les autres
 - **Challenge :** 3/5 — l'art de retenir ses 7 et ses 6 est plus subtil qu'il n'y paraît
+- **Prise en main :** 5/5 — poser à côté de ce qui existe, rien de plus
+- **Rapidité :** 4/5 — quelques manches suffisent à désigner un vainqueur
+- **Rythme :** 4/5 — on pose ou on passe sans longue réflexion
+- **Interaction :** 3/5 — blocage délibéré des autres en retenant ses 7
 
 *Aller à l'[aide-mémoire](#memo-sept).*
 
@@ -7418,8 +7758,12 @@ Le Sept est un jeu tranquille, parfait pour une grande tablée intergénération
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (étudiants, colonies de vacances, soirées entre amis)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 5/5 — la hiérarchie sociale de la table, les échanges forcés et le chambrage en font un jeu d'ambiance redoutable
+- **Fun :** 5/5 — hiérarchie sociale, échanges forcés et chambrage font un jeu d'ambiance redoutable
 - **Challenge :** 3/5 — vraie gestion de main et lecture des adversaires, mais l'avantage du Président rend la remontée difficile
+- **Prise en main :** 4/5 — combinaisons et échanges compris en une manche d'essai
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours très courts, on passe ou on monte
+- **Interaction :** 4/5 — échanges forcés et chambrage entre rangs sociaux
 
 *Aller à l'[aide-mémoire](#memo-president).*
 
@@ -7537,8 +7881,12 @@ Le Président est un jeu social avant d'être un jeu de cartes : l'échange for
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Japon ; Niche ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — les révolutions et les règles locales provoquent des renversements spectaculaires
+- **Fun :** 3/5 — révolutions et règles locales offrent de beaux renversements
 - **Challenge :** 4/5 — les règles additionnelles demandent vigilance et calcul
+- **Prise en main :** 3/5 — liste de règles additionnelles à mémoriser
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours courts, vigilance sur les règles spéciales
+- **Interaction :** 4/5 — révolutions et échanges qui renversent la hiérarchie
 
 *Aller à l'[aide-mémoire](#memo-daifugo).*
 
@@ -7611,8 +7959,12 @@ Pour qui aime le Président et en a fait le tour, le Daifugō est une excellente
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Asie du Sud-Est, à Hong Kong et à Taïwan ; Niche en Europe
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les combinaisons à cinq cartes, empruntées au poker, donnent du panache
+- **Fun :** 3/5 — les combinaisons de poker donnent du panache, plus cérébral que festif
 - **Challenge :** 4/5 — la planification de sa main entière est un vrai casse-tête
+- **Prise en main :** 3/5 — hiérarchie des combinaisons de poker à connaître
+- **Rapidité :** 4/5 — plusieurs manches cumulées pour un score final
+- **Rythme :** 3/5 — tours rapides, planification de toute la main
+- **Interaction :** 4/5 — il faut barrer la sortie de l'adversaire le plus avancé
 
 *Aller à l'[aide-mémoire](#memo-big-two).*
 
@@ -7686,8 +8038,12 @@ Le Big Two est l'un des jeux de grimpe les plus équilibrés : chacun a treize 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Vietnam et dans la diaspora vietnamienne ; Niche ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 5/5 — couper un 2 adverse avec une bombe déclenche toujours un cri autour de la table
+- **Fun :** 4/5 — couper un 2 adverse avec une bombe déclenche toujours un cri
 - **Challenge :** 4/5 — découper sa main et choisir le moment de passer demandent du métier
+- **Prise en main :** 4/5 — combinaisons simples, bombes et usages locaux à fixer
+- **Rapidité :** 5/5 — donnes courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours vifs, bombes qui surgissent sans prévenir
+- **Interaction :** 4/5 — bombes lancées sur les 2 adverses
 
 *Aller à l'[aide-mémoire](#memo-tien-len).*
 
@@ -7774,8 +8130,12 @@ Le Tiến lên est peut-être le plus vif des jeux de grimpe : pas de main de p
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Chine (des centaines de millions de joueurs en ligne) ; Niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — l'alliance temporaire contre le propriétaire et les bombes qui doublent l'enjeu sont très excitantes
+- **Fun :** 4/5 — l'alliance contre le propriétaire et les bombes doublent l'excitation
 - **Challenge :** 4/5 — enchères, coopération muette et combinaisons variées
+- **Prise en main :** 3/5 — enchères et nombreuses combinaisons à mémoriser
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — enchaînements rapides de combinaisons
+- **Interaction :** 5/5 — coopération muette des paysans contre le propriétaire
 
 *Aller à l'[aide-mémoire](#memo-dou-dizhu).*
 
@@ -7856,8 +8216,12 @@ Le Dou Dizhu est l'un des meilleurs jeux à trois joueurs, configuration pourtan
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu chez les amateurs de jeux de société (très populaire en Allemagne, en Grèce, en Corée, en Europe du Nord) ; Niche dans le grand public
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — annonces audacieuses, bombes, coups de théâtre et complicité avec le partenaire
+- **Fun :** 5/5 — annonces audacieuses, bombes, coups de théâtre et complicité
 - **Challenge :** 5/5 — l'un des jeux de cartes en équipe les plus profonds qui soient
+- **Prise en main :** 2/5 — cartes spéciales et décompte déroutent les premières manches
+- **Rapidité :** 2/5 — nombreuses manches avant qu'une équipe atteigne le total
+- **Rythme :** 3/5 — grimpe enlevée, pauses pour peser annonces et bombes
+- **Interaction :** 5/5 — jeu en équipe, annonces risquées et bombes sur l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-tichu).*
 
@@ -7975,8 +8339,12 @@ Le Tichu est souvent cité par les amateurs comme le meilleur jeu de cartes mode
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu dans l'est de la Chine (Jiangsu, Anhui) ; Niche ailleurs
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — les grosses bombes et la montée des niveaux créent un vrai feuilleton
+- **Fun :** 3/5 — bombes et montée des niveaux, mais lourd à tenir en main
 - **Challenge :** 5/5 — mains énormes, carte joker variable et jeu d'équipe très fin
+- **Prise en main :** 2/5 — joker variable, niveaux et mains énormes à maîtriser
+- **Rapidité :** 2/5 — plusieurs manches nécessaires pour gravir tous les niveaux
+- **Rythme :** 3/5 — mains énormes à organiser avant chaque coup
+- **Interaction :** 5/5 — jeu d'équipe très fin et bombes contre les adversaires
 
 *Aller à l'[aide-mémoire](#memo-guandan).*
 
@@ -8053,6 +8421,10 @@ Le Guandan est un très grand jeu, au moins aussi riche que le [Tichu](#jeu-tich
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — attaques coordonnées, défenses désespérées et la honte du « durak » final
 - **Challenge :** 4/5 — beaucoup de mémoire et de lecture de jeu
+- **Prise en main :** 3/5 — mécanique d'attaque et de défense sans équivalent occidental
+- **Rapidité :** 4/5 — manches assez courtes, le perdant est vite désigné
+- **Rythme :** 4/5 — plusieurs attaquants relancent presque en même temps
+- **Interaction :** 5/5 — attaques à plusieurs contre le défenseur et vengeances
 
 *Aller à l'[aide-mémoire](#memo-durak).*
 
@@ -8130,8 +8502,12 @@ Le Durak est un jeu malin et social, où l'on ne se contente pas de jouer ses ca
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (jeu de routards et d'auberges de jeunesse)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — les cartes cachées retournées à l'aveugle et les ramassages de tas énormes font rire
+- **Fun :** 3/5 — cartes cachées à l'aveugle et ramassages énormes, mais beaucoup de hasard
 - **Challenge :** 2/5 — quelques choix réels, mais la fin se joue à l'aveugle
+- **Prise en main :** 4/5 — quelques cartes spéciales et trois zones de cartes
+- **Rapidité :** 4/5 — manches courtes enchaînées volontiers
+- **Rythme :** 4/5 — on pose sur le tas sans longue hésitation
+- **Interaction :** 3/5 — faire ramasser le tas au voisin, sans plus
 
 *Aller à l'[aide-mémoire](#memo-palace).*
 
@@ -8206,8 +8582,12 @@ Le Palace est un excellent jeu de soirée, simple à apprendre et plein de rebon
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (surtout en Amérique du Nord)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — retourner ses cartes une à une crée un suspense délicieux
+- **Fun :** 3/5 — retourner ses cartes une à une crée un petit suspense
 - **Challenge :** 3/5 — mémoire, prise de risque et timing de la fin de manche
+- **Prise en main :** 4/5 — échanger pour faire baisser son score, vite compris
+- **Rapidité :** 3/5 — manches courtes, mais il faut les enchaîner toutes
+- **Rythme :** 4/5 — un tirage, un échange, au suivant
+- **Interaction :** 2/5 — chacun améliore sa grille, on surveille la défausse
 
 *Aller à l'[aide-mémoire](#memo-golf-a-6-cartes).*
 
@@ -8289,8 +8669,12 @@ Le Golf est un excellent jeu familial, rapide à expliquer et plus subtil qu'il 
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (France, Europe centrale) ; en déclin
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les « Crapette ! » lancés à l'adversaire qui s'est trompé sont un grand plaisir
+- **Fun :** 4/5 — les « Crapette ! » lancés à l'adversaire fautif sont un grand plaisir
 - **Challenge :** 4/5 — beaucoup d'options à chaque tour et une règle de priorité exigeante
+- **Prise en main :** 3/5 — ordre de priorité exigeant à assimiler
+- **Rapidité :** 3/5 — une partie se joue jusqu'à épuisement d'une réserve
+- **Rythme :** 3/5 — tours longs riches en options, sous l'œil adverse
+- **Interaction :** 4/5 — on charge les piles adverses et l'on guette ses fautes
 
 *Aller à l'[aide-mémoire](#memo-crapette).*
 
@@ -8376,8 +8760,12 @@ La Crapette est l'une des rares patiences à deux joueurs dignes de ce nom : on
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu dans les pays anglo-saxons ; niche en France (mais son dérivé commercial Skip-Bo y est connu)
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
-- **Fun :** 3/5 — tranquille et prenant, avec de jolis enchaînements, mais peu d'interaction directe
+- **Fun :** 2/5 — tranquille et prenant, mais peu d'interaction directe
 - **Challenge :** 3/5 — la gestion des piles de défausse demande du soin et de l'anticipation
+- **Prise en main :** 4/5 — règles de patience familières, quelques piles à gérer
+- **Rapidité :** 3/5 — vider sa pile de départ demande plusieurs tours
+- **Rythme :** 3/5 — enchaînements réfléchis, attente pendant le tour adverse
+- **Interaction :** 3/5 — on bloque les piles centrales dont l'adversaire a besoin
 
 *Aller à l'[aide-mémoire](#memo-spite-and-malice).*
 
@@ -8449,8 +8837,12 @@ Un très bon jeu de couple ou de vacances, accessible aux enfants et assez tacti
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (surtout dans les pays anglophones)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexes
-- **Fun :** 5/5 — frénétique, bruyant, irrésistible
+- **Fun :** 4/5 — frénétique, bruyant, irrésistible, mais vite épuisant
 - **Challenge :** 2/5 — de la vivacité et de l'œil plus que du calcul
+- **Prise en main :** 5/5 — on comprend en une démonstration
+- **Rapidité :** 5/5 — manches éclair qu'on enchaîne à volonté
+- **Rythme :** 5/5 — jeu simultané, frénétique, sans aucun tour
+- **Interaction :** 4/5 — course directe sur les deux mêmes piles centrales
 
 *Aller à l'[aide-mémoire](#memo-speed).*
 
@@ -8510,8 +8902,12 @@ Un jeu de réflexes jubilatoire, parfait pour des enfants ou des adultes qui ont
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (États-Unis, Grande-Bretagne) ; Niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % rapidité et observation
-- **Fun :** 5/5 — un chaos joyeux autour des fondations communes
+- **Fun :** 4/5 — un chaos joyeux autour des fondations communes
 - **Challenge :** 3/5 — rapidité, vision du jeu et sang-froid
+- **Prise en main :** 4/5 — une patience connue jouée en simultané
+- **Rapidité :** 3/5 — manches courtes, mais plusieurs pour atteindre le total
+- **Rythme :** 5/5 — tout le monde joue en même temps, sans pause
+- **Interaction :** 4/5 — course aux fondations communes, coups chipés aux autres
 
 *Aller à l'[aide-mémoire](#memo-nerts).*
 
@@ -8644,6 +9040,10 @@ Si les cinq cartes sont de même rang des deux côtés, il y a **égalité** et 
 - **Hasard / réflexion :** sur une main, 70 % hasard ; sur une soirée, 30 % hasard, 70 % réflexion
 - **Fun :** 5/5 — tension, bluff, retournements de dernière carte
 - **Challenge :** 5/5 — simple à apprendre, une vie entière pour le maîtriser
+- **Prise en main :** 4/5 — la hiérarchie des mains et les enchères à assimiler d'abord
+- **Rapidité :** 1/5 — un tournoi entre amis occupe toute la soirée
+- **Rythme :** 3/5 — beaucoup de mains couchées, mais chaque coup se suit
+- **Interaction :** 5/5 — bluff, lecture des adversaires et duels de mises
 
 *Aller à l'[aide-mémoire](#memo-texas-hold-em).*
 
@@ -8766,8 +9166,12 @@ Le Texas Hold'em mérite sa réputation : les règles tiennent sur une page, et
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (deuxième poker des casinos et des sites en ligne)
 - **Hasard / réflexion :** 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — des mains énormes et des pots gigantesques à chaque tour
+- **Fun :** 4/5 — des mains énormes et des pots gigantesques à chaque tour
 - **Challenge :** 4/5 — les calculs sont plus serrés qu'au Hold'em, les erreurs coûtent cher
+- **Prise en main :** 3/5 — quatre cartes privées et obligation d'en jouer exactement deux
+- **Rapidité :** 1/5 — se joue en longues sessions de soirée
+- **Rythme :** 3/5 — les mains se lisent plus lentement qu'au Hold'em
+- **Interaction :** 5/5 — pots disputés à plusieurs, bluff et relances constants
 
 *Aller à l'[aide-mémoire](#memo-omaha).*
 
@@ -8850,8 +9254,12 @@ L'Omaha s'adresse aux joueurs qui connaissent déjà le Hold'em et en ont envie 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (la forme familiale par excellence, mais rare en casino)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — simple, rapide, idéal pour débuter et bluffer en famille
+- **Fun :** 3/5 — simple et bon enfant, mais peu d'information pour vibrer
 - **Challenge :** 3/5 — peu d'information, donc moins de profondeur que le Hold'em
+- **Prise en main :** 4/5 — une seule mise, un échange, une seconde mise
+- **Rapidité :** 2/5 — des donnes enchaînées sur une petite soirée
+- **Rythme :** 3/5 — donnes vives, entrecoupées de longues hésitations au tapis
+- **Interaction :** 5/5 — tout repose sur le bluff et la lecture des tirages
 
 *Aller à l'[aide-mémoire](#memo-poker-ferme-a-5-cartes).*
 
@@ -8925,8 +9333,12 @@ C'est le meilleur point d'entrée dans le poker, en particulier avec des enfants
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (dominant jusqu'aux années 1990, aujourd'hui surtout dans les tournois mixtes et les parties privées)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — on suit la construction des mains carte après carte
+- **Fun :** 3/5 — on suit les mains se construire, mais l'ambiance reste studieuse
 - **Challenge :** 5/5 — mémoire des cartes vues, lecture des mains, calcul fin
+- **Prise en main :** 3/5 — cinq tours d'enchères et l'ordre de parole qui change
+- **Rapidité :** 1/5 — cinq tours de mise par main, la soirée y passe
+- **Rythme :** 3/5 — beaucoup de tours de parole, chacun plus réfléchi
+- **Interaction :** 5/5 — les cartes visibles nourrissent lectures et bluffs croisés
 
 *Aller à l'[aide-mémoire](#memo-stud-a-7-cartes).*
 
@@ -8998,8 +9410,12 @@ Le Stud à 7 cartes est le poker des joueurs patients et observateurs. Il plaît
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (cercles de haut niveau en Asie, tournois spécialisés, et parties privées)
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — beaucoup de mains fortes et d'actions
+- **Fun :** 3/5 — des mains fortes plus souvent, mais le charme reste celui du Hold'em
 - **Challenge :** 3/5 — les probabilités changent, il faut désapprendre ses réflexes de Hold'em
+- **Prise en main :** 3/5 — facile pour qui connaît le Hold'em, déroutant sinon
+- **Rapidité :** 2/5 — se joue en session comme le Hold'em, un peu plus vive
+- **Rythme :** 3/5 — plus d'action par main, mais toujours des temps de réflexion
+- **Interaction :** 5/5 — affrontements fréquents et gros pots à défendre
 
 *Aller à l'[aide-mémoire](#memo-short-deck).*
 
@@ -9071,8 +9487,12 @@ Un excellent dépaysement pour des joueurs de Hold'em qui veulent de l'action sa
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (surtout dans les parties privées)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — chacun a une main qui donne envie de jouer
+- **Fun :** 3/5 — chacun a de quoi jouer, mais on reste dans le Hold'em
 - **Challenge :** 3/5 — une décision de plus qu'au Hold'em, mais des mains moins lisibles
+- **Prise en main :** 3/5 — le Hold'em plus une défausse à placer au bon moment
+- **Rapidité :** 2/5 — se joue en session, comme le Hold'em
+- **Rythme :** 3/5 — la défausse ajoute un temps de réflexion à chaque main
+- **Interaction :** 5/5 — bluff et lecture des adversaires, comme au Hold'em
 
 *Aller à l'[aide-mémoire](#memo-pineapple).*
 
@@ -9131,8 +9551,12 @@ Un Hold'em plus généreux, idéal pour des joueurs qui trouvent qu'ils se couch
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (dans les parties privées, surtout en Amérique du Nord)
 - **Hasard / réflexion :** très variable selon les jeux, souvent 70 % hasard
-- **Fun :** 5/5 — rires, surprises et règles farfelues
+- **Fun :** 4/5 — rires et surprises, mais trop de jokers lassent les puristes
 - **Challenge :** 2/5 — les cartes sauvages réduisent la stratégie ; on est là pour s'amuser
+- **Prise en main :** 2/5 — une règle nouvelle à expliquer à chaque donne
+- **Rapidité :** 1/5 — pensé pour occuper toute une soirée
+- **Rythme :** 3/5 — explications et cartes sauvages ralentissent certaines donnes
+- **Interaction :** 5/5 — chacun impose sa variante, bluff et chambrage permanents
 
 *Aller à l'[aide-mémoire](#memo-dealer-s-choice).*
 
@@ -9202,8 +9626,12 @@ La formule idéale pour une bande d'amis qui aime le poker sans le prendre au s�
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (le jeu de cartes le plus joué des casinos)
 - **Hasard / réflexion :** 80 % hasard, 20 % réflexion (les décisions sont connues et calculées)
-- **Fun :** 4/5 — rapide, tendu, chacun joue sa main
+- **Fun :** 3/5 — rapide et tendu, mais chacun reste face au croupier
 - **Challenge :** 2/5 — une fois la stratégie de base apprise, peu de décisions ouvertes
+- **Prise en main :** 4/5 — le principe est immédiat, la stratégie de base demande une table
+- **Rapidité :** 5/5 — des coups éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — les décisions sont rapides et les coups s'enchaînent
+- **Interaction :** 2/5 — chacun joue contre le croupier, pas contre ses voisins
 
 *Aller à l'[aide-mémoire](#memo-blackjack).*
 
@@ -9326,8 +9754,12 @@ Un excellent jeu de casino à reproduire en famille : on apprend le calcul ment
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (premier jeu des casinos de Macao et d'Asie)
 - **Hasard / réflexion :** 99 % hasard en Punto Banco ; un peu de choix en Chemin de fer
-- **Fun :** 3/5 — rituel élégant et suspense du retournement, mais aucune décision
+- **Fun :** 2/5 — rituel élégant, mais regarder sans décider lasse vite
 - **Challenge :** 1/5 — en Punto Banco, tout est imposé ; 2/5 en Chemin de fer
+- **Prise en main :** 5/5 — on mise sur Joueur, Banque ou égalité, rien de plus
+- **Rapidité :** 5/5 — un coup se règle en quelques gestes, arrêt libre
+- **Rythme :** 4/5 — le tirage est imposé, les coups défilent
+- **Interaction :** 1/5 — tout le monde parie sur le même tirage, sans s'affronter
 
 *Aller à l'[aide-mémoire](#memo-baccara).*
 
@@ -9414,8 +9846,12 @@ Le baccara est un jeu d'ambiance plus qu'un jeu de réflexion : son charme tien
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Royaume-Uni, surtout dans les pubs et les familles)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — le jeu à l'aveugle crée des situations comiques et tendues
+- **Fun :** 3/5 — le jeu à l'aveugle crée des situations comiques et tendues
 - **Challenge :** 3/5 — beaucoup de bluff, peu de calcul
+- **Prise en main :** 3/5 — une hiérarchie des mains propre et le jeu à l'aveugle
+- **Rapidité :** 3/5 — une suite de donnes qu'on arrête à sa guise
+- **Rythme :** 4/5 — une seule distribution puis des mises qui s'enchaînent
+- **Interaction :** 5/5 — mises à l'aveugle, bluff et duels jusqu'à l'abattage
 
 *Aller à l'[aide-mémoire](#memo-brag).*
 
@@ -9490,8 +9926,12 @@ Un jeu nerveux et convivial, parfait pour qui aime l'idée du poker sans sa comp
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Inde et diaspora indienne, où il est extrêmement populaire)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — rapide et bruyant, avec le jeu à l'aveugle
+- **Fun :** 3/5 — rapide et bruyant, avec le jeu à l'aveugle
 - **Challenge :** 3/5 — bluff et gestion du risque, peu de calcul
+- **Prise en main :** 3/5 — trois cartes, mais mises à l'aveugle et demandes de comparaison
+- **Rapidité :** 3/5 — une suite de donnes jouées en session de fête
+- **Rythme :** 4/5 — donnes courtes et mises qui tournent vite
+- **Interaction :** 5/5 — bluff, défis de comparaison et jeu à l'aveugle
 
 *Aller à l'[aide-mémoire](#memo-teen-patti).*
 
@@ -9565,8 +10005,12 @@ Un jeu plein de vie, parfait pour un groupe nombreux qui veut des parties rapide
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à peu près disparu)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — curieux et vivant, mais le décompte final demande de l'habitude
+- **Fun :** 2/5 — curieuse pièce d'histoire, qu'on apprécie surtout par goût du patrimoine
 - **Challenge :** 3/5 — bluff et mémoire des cartes d'un jeu réduit
+- **Prise en main :** 2/5 — jeu réduit, brelan carré et décompte final à apprivoiser
+- **Rapidité :** 2/5 — une soirée découpée en tours de cave
+- **Rythme :** 3/5 — enchères vives, puis un décompte final plus lent
+- **Interaction :** 5/5 — bluff et relances entre joueurs à chaque coup
 
 *Aller à l'[aide-mémoire](#memo-bouillotte).*
 
@@ -9632,8 +10076,12 @@ Un jeu pour les curieux d'histoire et les tablées qui aiment ressusciter de vie
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (jeu historique, disparu des casinos)
 - **Hasard / réflexion :** 95 % hasard, 5 % réflexion
-- **Fun :** 3/5 — tension à chaque paire de cartes, ambiance de saloon
+- **Fun :** 2/5 — une curiosité de saloon, vite répétitive faute de choix
 - **Challenge :** 1/5 — à part le dernier tour, aucune décision qui compte
+- **Prise en main :** 4/5 — le tableau des mises et le coppering à comprendre
+- **Rapidité :** 4/5 — un paquet complet se joue d'une traite
+- **Rythme :** 4/5 — les paires se retournent sans attendre
+- **Interaction :** 1/5 — chaque ponte joue contre la banque, pas contre les autres
 
 *Aller à l'[aide-mémoire](#memo-pharaon).*
 
@@ -9696,8 +10144,12 @@ Une curiosité historique savoureuse, idéale pour une soirée à thème « wes
 - **Âge conseillé :** dès 10 ans (avec des jetons sans valeur)
 - **Diffusion :** Niche (historique)
 - **Hasard / réflexion :** 95 % hasard, 5 % décision (mises, garder ou passer la banque)
-- **Fun :** 3/5 — suspense pur à chaque carte retournée, pour quelques tours
+- **Fun :** 2/5 — suspense pur, plaisant le temps de quelques coups
 - **Challenge :** 0/5 — aucune décision ne change les chances
+- **Prise en main :** 5/5 — on mise, on retourne les cartes, c'est tout
+- **Rapidité :** 5/5 — coups très courts, on s'arrête quand on veut
+- **Rythme :** 4/5 — les cartes tombent une à une sans délibération
+- **Interaction :** 2/5 — la banque tourne, mais personne ne gêne personne
 
 *Aller à l'[aide-mémoire](#memo-lansquenet).*
 
@@ -9760,8 +10212,12 @@ Le Lansquenet ne vaut pas par sa profondeur, qui est nulle, mais par ce qu'il ra
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (encore proposé dans quelques casinos français et monégasques)
 - **Hasard / réflexion :** 100 % hasard
-- **Fun :** 3/5 — rituel élégant, suspense de la ligne qui s'allonge
+- **Fun :** 1/5 — cérémonieux et sans décision, ennuyeux hors d'un vrai casino
 - **Challenge :** 0/5 — aucune décision une fois la mise posée
+- **Prise en main :** 4/5 — le décompte des deux lignes demande un peu d'attention
+- **Rapidité :** 5/5 — un coup se règle aussitôt, arrêt libre
+- **Rythme :** 4/5 — les lignes se tirent sans aucune décision à attendre
+- **Interaction :** 1/5 — chacun mise contre la banque, aucun échange entre pontes
 
 *Aller à l'[aide-mémoire](#memo-trente-et-quarante).*
 
@@ -9820,8 +10276,12 @@ Un jeu de pur hasard, mais d'une élégance désuète qui plaît dans une soiré
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Régional (Italie et Espagne, où il se joue en famille à Noël)
 - **Hasard / réflexion :** 75 % hasard, 25 % réflexion
-- **Fun :** 4/5 — rapide, festif, tout le monde participe
+- **Fun :** 3/5 — festif et rapide, mais la décision unique tourne vite en rond
 - **Challenge :** 2/5 — une seule décision, mais elle se discute
+- **Prise en main :** 5/5 — tirer ou s'arrêter avant de dépasser sept et demi
+- **Rapidité :** 3/5 — il faut laisser la banque faire le tour
+- **Rythme :** 4/5 — une seule décision par joueur à chaque coup
+- **Interaction :** 3/5 — le banquier affronte chaque joueur, la table commente
 
 *Aller à l'[aide-mémoire](#memo-sept-et-demi).*
 
@@ -9893,8 +10353,12 @@ Le jeu de mise familial par excellence : on l'explique en une minute aux enfant
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (dans les familles et les soirées, surtout en Amérique du Nord)
 - **Hasard / réflexion :** 85 % hasard, 15 % réflexion
-- **Fun :** 4/5 — le moment où l'on mise le pot entier est électrique
+- **Fun :** 3/5 — le pot entier misé est électrique, le reste du temps on attend
 - **Challenge :** 2/5 — une seule décision : combien miser
+- **Prise en main :** 5/5 — deux cartes, une mise, la troisième tombe
+- **Rapidité :** 3/5 — on joue jusqu'à ce que le pot soit vidé
+- **Rythme :** 4/5 — un tour se règle d'une décision et d'une carte
+- **Interaction :** 2/5 — un pot commun, mais chacun joue seul contre les cartes
 
 *Aller à l'[aide-mémoire](#memo-entre-deux).*
 
@@ -9960,8 +10424,12 @@ Le jeu idéal pour initier des enfants aux mises et aux probabilités : on voit
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (quelques casinos américains et sites en ligne)
 - **Hasard / réflexion :** 90 % hasard, 10 % réflexion
-- **Fun :** 3/5 — tension simple, paiements variés
+- **Fun :** 2/5 — tension simple qui s'émousse vite sans vraie décision
 - **Challenge :** 1/5 — une seule décision, facile à calculer
+- **Prise en main :** 5/5 — on mise, on relance ou non, on retourne
+- **Rapidité :** 5/5 — des coups très courts, arrêt à tout moment
+- **Rythme :** 4/5 — une seule décision par coup, vite prise
+- **Interaction :** 1/5 — chaque joueur affronte la banque, isolé des autres
 
 *Aller à l'[aide-mémoire](#memo-red-dog).*
 
@@ -10019,8 +10487,12 @@ Un petit jeu rapide, plus cadré que l'Entre-deux. Il apprend le lien entre risq
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (version billets dans le monde financier américain) ; version cartes : Niche
 - **Hasard / réflexion :** 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — annonces de plus en plus folles, et l'instant du « menteur ! »
+- **Fun :** 4/5 — annonces folles et « menteur ! » libérateur, pour amateurs de bluff
 - **Challenge :** 4/5 — estimer, déduire, bluffer : beaucoup de finesse
+- **Prise en main :** 4/5 — des annonces à surenchérir sur les numéros des billets
+- **Rapidité :** 3/5 — quelques manches de surenchères suffisent à une partie
+- **Rythme :** 4/5 — les annonces tournent vite, avec de courtes hésitations
+- **Interaction :** 5/5 — surenchères, bluffs et contestations directes
 
 *Aller à l'[aide-mémoire](#memo-liar-s-poker).*
 
@@ -10094,8 +10566,12 @@ Pour choisir, retenez ceci : si vous voulez un jeu détendu, prenez Klondike ou
 - **Diffusion :** Très répandu, sans doute la patience la plus jouée au monde
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion en pioche 1 ; davantage de réflexion en pioche 3
 - **Taux de réussite :** selon les études par ordinateur, environ 80 % des donnes (82 % selon le calcul le plus cité) sont gagnables avec une connaissance parfaite des cartes ; un joueur attentif en gagne environ 30 à 40 % en pioche 1 et 10 à 20 % en pioche 3
-- **Fun :** 4/5 — le plaisir simple de voir les colonnes se dégager, et des parties courtes qu'on enchaîne
+- **Fun :** 3/5 — le plaisir simple de dégager les colonnes, en parties qu'on enchaîne
 - **Challenge :** 3/5 — plus de décisions qu'il n'y paraît, surtout en pioche 3, mais beaucoup de donnes sont perdues d'avance
+- **Prise en main :** 5/5 — la patience que presque tout le monde connaît déjà
+- **Rapidité :** 4/5 — une donne se boucle vite, gagnée ou bloquée
+- **Rythme :** 4/5 — on enchaîne les coups, les blocages arrivent vite
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-klondike).*
 
@@ -10191,6 +10667,10 @@ Klondike est la patience des pauses et des soirées calmes, idéale pour commenc
 - **Taux de réussite :** presque 100 % des donnes sont gagnables (sur les 32 000 donnes numérotées de Windows, une seule est réputée impossible, la n° 11982) ; un joueur régulier gagne 80 à 95 % de ses parties, un expert presque toutes
 - **Fun :** 4/5 — la satisfaction de résoudre un vrai problème, sans jamais accuser la malchance
 - **Challenge :** 4/5 — certaines donnes demandent de planifier quinze coups à l'avance
+- **Prise en main :** 5/5 — quatre cases libres et descente alternée, rien de plus
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — on planifie plusieurs coups avant de bouger une carte
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-freecell).*
 
@@ -10270,8 +10750,12 @@ FreeCell est la patience des esprits logiques, de ceux qui veulent pouvoir dire 
 - **Diffusion :** Très répandu, surtout sur ordinateur
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion à quatre couleurs ; nettement plus de hasard à une couleur, où presque tout réussit
 - **Taux de réussite :** à une couleur, la quasi-totalité des donnes sont gagnables et un joueur régulier en gagne la grande majorité ; à deux couleurs, un bon joueur gagne environ la moitié de ses parties ; à quatre couleurs, la plupart des donnes seraient gagnables par un jeu parfait (les estimations varient), mais un joueur ordinaire n'en gagne que 5 à 20 %, un expert patient peut-être 30 à 50 %
-- **Fun :** 4/5 — le plaisir de démêler peu à peu un enchevêtrement, et le « clac » d'une suite complète qui s'envole
+- **Fun :** 3/5 — démêler un enchevêtrement et voir une suite s'envoler, sans hâte
 - **Challenge :** 4/5 — à quatre couleurs, c'est l'une des patiences les plus exigeantes qui soient
+- **Prise en main :** 4/5 — règle simple, mais deux jeux et une grande installation
+- **Rapidité :** 3/5 — courte à une couleur, longue à quatre couleurs
+- **Rythme :** 3/5 — des coups faciles entrecoupés de longues hésitations
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-araignee).*
 
@@ -10370,8 +10854,12 @@ L'Araignée est la patience des longues soirées : à une couleur, c'est une do
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
 - **Taux de réussite :** avec un seul passage du talon et la règle stricte (vider aussi le talon), on gagne environ une partie sur cinquante selon les estimations courantes ; en ne vidant que la pyramide, un peu plus ; avec trois passages, une partie sur cinq ou un peu plus ; même avec un jeu parfait, beaucoup de donnes restent impossibles
-- **Fun :** 3/5 — rapide et plaisant, mais souvent perdu
+- **Fun :** 2/5 — rapide, mais souvent perdue et vite lassante
 - **Challenge :** 2/5 — quelques vrais choix entre plusieurs paires, peu de planification
+- **Prise en main :** 5/5 — retirer des paires qui font 13, rien de plus
+- **Rapidité :** 5/5 — une donne se joue en un instant
+- **Rythme :** 4/5 — les paires s'enchaînent, quelques choix entre elles
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-pyramide).*
 
@@ -10440,8 +10928,12 @@ Une patience courte, idéale pour une pause ou pour faire réviser les additions
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** une part notable des donnes serait gagnable en connaissant toutes les cartes, sans chiffre établi ; en pratique, on vide entièrement le tableau dans une minorité de donnes, de l'ordre d'une sur dix (estimation prudente)
-- **Fun :** 3/5 — vif et rythmé, surtout avec le score façon golf
+- **Fun :** 2/5 — vif, mais le hasard décide trop pour qu'on s'y attache
 - **Challenge :** 2/5 — les choix existent, mais restent simples
+- **Prise en main :** 5/5 — une carte de plus ou de moins sur le talon
+- **Rapidité :** 5/5 — chaque donne se règle en un clin d'œil
+- **Rythme :** 5/5 — on enchaîne les cartes presque sans réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-golf-patience).*
 
@@ -10513,8 +11005,12 @@ Une petite patience nerveuse et très plaisante, pour quelques minutes de jeu. L
 - **Diffusion :** Répandu, surtout sur ordinateur et téléphone
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** selon l'analyse par ordinateur de son inventeur, plus de 90 % des donnes sont gagnables en voyant toutes les cartes ; en pratique, avec les cartes cachées, un joueur attentif réussit environ une donne sur trois à la moitié des donnes, selon la règle du « tour » (estimation prudente)
-- **Fun :** 4/5 — les longues chaînes qui font tomber les trois pics sont très satisfaisantes
+- **Fun :** 3/5 — les longues chaînes qui font tomber les pics sont satisfaisantes
 - **Challenge :** 2/5 — un peu plus de choix qu'au Golf, mais le hasard décide souvent
+- **Prise en main :** 5/5 — le principe du Golf, sur trois pics
+- **Rapidité :** 5/5 — une donne se règle en un clin d'œil
+- **Rythme :** 5/5 — les chaînes de cartes s'enchaînent à toute allure
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-tripeaks).*
 
@@ -10592,6 +11088,10 @@ Le meilleur « Golf » qui soit, parfait pour quelques minutes de détente. On
 - **Taux de réussite :** il n'y a pas de talon, donc pas de « mauvaise pioche » ; selon les estimations disponibles, une large majorité des donnes est gagnable avec un jeu parfait, et un joueur attentif en gagne environ un quart à la moitié (chiffres à prendre avec prudence)
 - **Fun :** 3/5 — on déplace de grands blocs, c'est spectaculaire
 - **Challenge :** 3/5 — beaucoup de coups possibles, donc beaucoup de façons de se tromper
+- **Prise en main :** 4/5 — un Klondike sans talon où l'on bouge des blocs entiers
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 3/5 — beaucoup de coups possibles à peser
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-yukon).*
 
@@ -10668,8 +11168,12 @@ Une excellente patience pour qui connaît le Klondike et veut plus de liberté. 
 - **Diffusion :** Niche
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Taux de réussite :** nettement plus difficile que Yukon ; un joueur expérimenté gagne environ une partie sur cinq à une sur dix, et une part importante des donnes semble impossible même avec un jeu parfait (pas de chiffre fiable connu)
-- **Fun :** 3/5 — tendu, mais souvent frustrant
+- **Fun :** 2/5 — tendu, mais souvent frustrant
 - **Challenge :** 4/5 — il faut prévoir loin pour libérer la bonne carte au bon moment
+- **Prise en main :** 4/5 — le Yukon avec une construction en couleur
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 2/5 — chaque déplacement se prépare plusieurs coups à l'avance
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-russian-solitaire).*
 
@@ -10729,6 +11233,10 @@ Pour les amateurs de Yukon qui veulent un vrai défi. La construction en couleur
 - **Taux de réussite :** réputé difficile ; un joueur attentif gagne environ une partie sur cinq à une sur trois, et une partie des donnes est impossible quoi qu'on fasse (pas d'estimation fiable connue)
 - **Fun :** 3/5 — on démêle un nœud de cartes en grands mouvements
 - **Challenge :** 3/5 — de bons choix à faire, mais beaucoup de parties se jouent sur les cartes cachées
+- **Prise en main :** 4/5 — proche du Yukon, avec des suites en couleur
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 3/5 — de grands mouvements, mais il faut penser en blocs
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-scorpion).*
 
@@ -10803,6 +11311,10 @@ Une patience originale, à mi-chemin de l'Araignée et du Yukon, qui demande de 
 - **Taux de réussite :** avec deux redonnes et le « merci », un joueur réfléchi gagne de l'ordre d'une partie sur cinq à une sur trois selon les sources ; sans redonne, très peu de parties aboutissent
 - **Fun :** 3/5 — élégante et rapide à installer, avec le petit suspense du « merci »
 - **Challenge :** 3/5 — tout est visible, mais les blocages sont fréquents et il faut anticiper
+- **Prise en main :** 4/5 — éventails, redonnes et « merci » s'expliquent vite
+- **Rapidité :** 4/5 — trois passages au plus, vite joués
+- **Rythme :** 3/5 — tout est visible, mais chaque blocage fait réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-la-belle-lucie).*
 
@@ -10872,8 +11384,12 @@ Une belle patience classique, facile à installer, dont le charme tient au « m
 - **Diffusion :** Répandu, surtout dans le monde anglo-saxon
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** difficile ; un joueur ordinaire ne gagne qu'une petite fraction des parties (de l'ordre de quelques pour cent à une partie sur dix), alors qu'un solveur informatique a trouvé environ 70 % des donnes gagnables en connaissant toutes les cartes ; un expert pourrait viser autour d'une partie sur trois (chiffres variables selon les sources)
-- **Fun :** 3/5 — rapide, nerveux, avec un parfum de casino
+- **Fun :** 2/5 — nerveux, mais perdu si souvent qu'il en devient fatigant
 - **Challenge :** 3/5 — le maniement de la réserve et du talon demande de l'attention
+- **Prise en main :** 4/5 — réserve, talon et fondations mobiles à assimiler
+- **Rapidité :** 5/5 — une donne se joue en quelques minutes
+- **Rythme :** 4/5 — talon et réserve s'enchaînent sans longue réflexion
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-canfield).*
 
@@ -10948,8 +11464,12 @@ Une patience courte, parfaite pour qui aime les défis rapides et l'ambiance «�
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Taux de réussite :** l'une des patiences classiques les plus difficiles ; un bon joueur gagne autour d'une partie sur dix, peut-être un peu plus, et une part notable des donnes est impossible quoi qu'on fasse (estimations variables)
-- **Fun :** 3/5 — les parties sont longues et souvent perdues, mais chaque victoire se savoure
+- **Fun :** 2/5 — longue et souvent perdue, réservée aux amateurs de défis rudes
 - **Challenge :** 4/5 — chaque déplacement compte, et le talon ne passe qu'une fois
+- **Prise en main :** 4/5 — règle sobre, mais deux jeux et beaucoup de place
+- **Rapidité :** 3/5 — une donne exigeante qui demande de la patience
+- **Rythme :** 2/5 — le talon unique oblige à peser chaque déplacement
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-quarante-voleurs).*
 
@@ -11022,6 +11542,10 @@ Pour les joueurs patients qui aiment les défis rudes et les parties longues. Su
 - **Taux de réussite :** bien plus clément que Quarante Voleurs : la grande majorité des donnes se gagne avec un jeu soigneux (les estimations vont d'environ trois parties sur quatre à neuf sur dix)
 - **Fun :** 3/5 — les suites qui se déplacent en bloc donnent du souffle aux parties
 - **Challenge :** 3/5 — le talon unique oblige à planifier, mais les erreurs se rattrapent mieux
+- **Prise en main :** 4/5 — version assouplie de Quarante Voleurs, avec déplacements en bloc
+- **Rapidité :** 3/5 — une donne longue à deux jeux
+- **Rythme :** 3/5 — le talon unique impose de planifier, sans paralyser
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-carre-de-napoleon).*
 
@@ -11086,8 +11610,12 @@ Pour les joueurs qui trouvent Quarante Voleurs trop cruel : on garde le charme 
 - **Diffusion :** Niche (recueils et logiciels)
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
 - **Taux de réussite :** l'une des patiences les plus « gagnables » : la grande majorité des donnes peut être résolue, et un joueur soigneux en gagne nettement plus de la moitié
-- **Fun :** 3/5 — un joli problème tranquille, sans mauvaise surprise
+- **Fun :** 2/5 — un joli problème tranquille, mais sans aucune surprise
 - **Challenge :** 3/5 — tout est visible, mais il faut planifier pour ne pas s'enfermer
+- **Prise en main :** 5/5 — treize colonnes et une carte à la fois
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — tout est visible, on planifie avant de jouer
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-baker-s-dozen).*
 
@@ -11152,8 +11680,12 @@ Une patience reposante pour les amateurs de logique, qui voient tout et peuvent 
 - **Diffusion :** Niche, mais très estimée des amateurs
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Taux de réussite :** un joueur débutant gagne rarement ; un joueur expérimenté gagne la majorité de ses parties, les meilleurs revendiquent bien plus de la moitié, voire les trois quarts (chiffres d'amateurs, non vérifiés)
-- **Fun :** 3/5 — plaisir austère mais vif quand le plan se déroule
+- **Fun :** 2/5 — plaisir austère, vif seulement quand le plan se déroule
 - **Challenge :** 4/5 — une vraie marge de progression, qui récompense la mémoire et l'anticipation
+- **Prise en main :** 3/5 — fondations par pas différents, peu intuitives au départ
+- **Rapidité :** 4/5 — une donne se boucle en une courte pause
+- **Rythme :** 3/5 — chaque carte du talon demande un choix de pile
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-calculation).*
 
@@ -11230,6 +11762,10 @@ La patience idéale pour qui aime calculer et prévoir. Elle est peu spectaculai
 - **Taux de réussite :** avec deux redonnes, un joueur expérimenté gagne peut-être une partie sur vingt si l'on mélange les cartes à chaque redonne, environ une sur sept sans mélanger ; avec des redonnes illimitées, la victoire devient presque certaine
 - **Fun :** 3/5 — les cartes qui glissent une à une vers leur place, c'est hypnotique
 - **Challenge :** 3/5 — il faut bien choisir quelles cases remplir et dans quel ordre
+- **Prise en main :** 4/5 — cases vides et suites par couleur s'expliquent vite
+- **Rapidité :** 4/5 — trois passages avec redonnes, sans traîner
+- **Rythme :** 4/5 — les cartes glissent une à une, on enchaîne
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-montana).*
 
@@ -11294,8 +11830,12 @@ Une patience originale et très visuelle, qui plaît beaucoup à ceux qui aiment
 - **Diffusion :** Répandu, notamment comme réussite « de bonne aventure »
 - **Hasard / réflexion :** 100 % hasard, aucune décision
 - **Taux de réussite :** exactement 1 chance sur 13, soit environ 7,7 % ; le joueur n'y peut rien
-- **Fun :** 2/5 — joli rituel et petite tension, mais rien à faire
+- **Fun :** 1/5 — aucune décision : on regarde le jeu se dérouler
 - **Challenge :** 0/5 — aucune décision : le résultat est fixé dès que le jeu est mélangé
+- **Prise en main :** 5/5 — il suffit de retourner et poser les cartes
+- **Rapidité :** 5/5 — le tour de l'horloge se fait en un instant
+- **Rythme :** 5/5 — on retourne les cartes sans jamais réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-l-horloge).*
 
@@ -11358,6 +11898,10 @@ Pas un jeu de réflexion, mais un petit rituel apaisant et un outil parfait pour
 - **Taux de réussite :** très difficile : réunir toutes les cartes en un seul tas n'arrive qu'environ une fois sur cent en jeu normal selon les recueils ; les études par ordinateur montrent pourtant qu'une grande partie des donnes serait gagnable en connaissant l'ordre des cartes
 - **Fun :** 2/5 — curieux et méditatif, mais on perd presque toujours
 - **Challenge :** 2/5 — de vrais choix, dont on mesure mal les conséquences
+- **Prise en main :** 5/5 — une seule règle de déplacement à retenir
+- **Rapidité :** 4/5 — une donne se joue en une courte pause
+- **Rythme :** 3/5 — les choix sont simples, leurs conséquences difficiles à mesurer
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-accordeon).*
 
@@ -11421,6 +11965,10 @@ Une curiosité, à jouer pour la beauté du geste ou pour se lancer un défi pre
 - **Taux de réussite :** plutôt clément pour une patience à découvert : Morehead et Mott-Smith l'estiment à environ deux parties sur trois pour un joueur soigneux, mais une partie des donnes est bloquée d'emblée
 - **Fun :** 3/5 — le double sens des fondations donne un charme particulier
 - **Challenge :** 3/5 — tout est visible et chaque déplacement se réfléchit
+- **Prise en main :** 4/5 — fondations montantes et descendantes à comprendre
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — tout est visible, chaque déplacement se réfléchit
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-bisley).*
 
@@ -11487,8 +12035,12 @@ Une patience élégante et méconnue, idéale pour ceux qui ont fait le tour de 
 - **Diffusion :** Niche
 - **Hasard / réflexion :** environ 15 % hasard, 85 % réflexion
 - **Taux de réussite :** une étude par ordinateur (2019) estime qu'environ deux donnes sur trois (68 %) sont gagnables avec un jeu parfait ; un joueur soigneux en gagne nettement moins, peut-être une sur trois
-- **Fun :** 3/5 — la disposition en château est belle et les parties sont tendues
+- **Fun :** 2/5 — un beau problème serré, réservé aux joueurs méthodiques
 - **Challenge :** 4/5 — tout se joue sur la planification, carte par carte
+- **Prise en main :** 4/5 — règle courte, sans case libre ni talon
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 2/5 — tout se planifie carte par carte, sans filet
+- **Interaction :** sans objet (jeu solitaire)
 
 *Aller à l'[aide-mémoire](#memo-chateau-assiege).*
 
@@ -11555,8 +12107,12 @@ Un vrai problème logique, plus serré que [FreeCell](#jeu-freecell) car il n'y 
 - **Diffusion :** Répandu dans les familles, sous des règles variables
 - **Hasard / réflexion :** environ 50 % hasard, 50 % rapidité et attention
 - **Taux de réussite :** on ne gagne pas contre le jeu mais contre l'autre joueur : le plus efficace l'emporte
-- **Fun :** 4/5 — l'esprit de compétition transforme la patience en jeu animé
+- **Fun :** 3/5 — la compétition transforme la patience en jeu animé
 - **Challenge :** 2/5 — surtout de l'attention et des réflexes
+- **Prise en main :** 5/5 — un Klondike que chacun connaît, avec fondations communes
+- **Rapidité :** 4/5 — une manche se boucle vite, comme un Klondike
+- **Rythme :** 4/5 — à tour de rôle calme, frénétique en simultané
+- **Interaction :** 3/5 — course aux fondations communes, sans attaque directe
 
 *Aller à l'[aide-mémoire](#memo-patiences-a-deux).*
 
@@ -11635,8 +12191,12 @@ Pour choisir : avec des enfants de 4 à 6 ans, Bataille, Memory, Snap et Sept f
 - **Âge conseillé :** dès 3 ou 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 100 % hasard : l'issue est entièrement fixée par la distribution
-- **Fun :** 2/5 — les « batailles » font crier les petits, mais les adultes s'ennuient vite
+- **Fun :** 1/5 — les petits crient aux batailles, les adultes s'ennuient vite
 - **Challenge :** 0/5 — aucune décision à prendre, à aucun moment
+- **Prise en main :** 5/5 — on retourne une carte, la plus forte gagne
+- **Rapidité :** 3/5 — une partie peut s'éterniser si on ne l'arrête pas
+- **Rythme :** 4/5 — on pose et ramasse mécaniquement, sans réfléchir
+- **Interaction :** 1/5 — aucune décision, donc aucune prise sur l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-bataille).*
 
@@ -11702,6 +12262,10 @@ Un jeu pour les tout-petits, et pour les adultes qui jouent avec eux. Il plaît 
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexes et attention
 - **Fun :** 4/5 — cris, mains qui s'entassent et retournements permanents
 - **Challenge :** 1/5 — on progresse en vigilance, presque pas en réflexion
+- **Prise en main :** 4/5 — les règles des honneurs et des tapes à retenir
+- **Rapidité :** 3/5 — les retournements prolongent souvent la partie
+- **Rythme :** 5/5 — tapes sur le tas et retournements constants
+- **Interaction :** 4/5 — on tape pour voler le tas des autres
 
 *Aller à l'[aide-mémoire](#memo-bataille-corse).*
 
@@ -11768,8 +12332,12 @@ Le meilleur jeu de rapidité avec un jeu ordinaire. Il plaît aux enfants dès 6
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Répandu (surtout dans les pays anglophones)
 - **Hasard / réflexion :** 70 % hasard, 30 % attention
-- **Fun :** 3/5 — vif et drôle avec les petits, vite répétitif ensuite
+- **Fun :** 2/5 — drôle avec les petits, vite répétitif pour les grands
 - **Challenge :** 1/5 — seule l'attention compte
+- **Prise en main :** 5/5 — crier « Snap ! » dès que deux cartes concordent
+- **Rapidité :** 4/5 — les tas se vident ou se gagnent vite
+- **Rythme :** 5/5 — tout le monde guette la paire en même temps
+- **Interaction :** 4/5 — une course directe pour crier le premier
 
 *Aller à l'[aide-mémoire](#memo-snap).*
 
@@ -11824,8 +12392,12 @@ Un excellent premier jeu de rapidité pour les 4 à 7 ans, plus amusant que la B
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Répandu (surtout aux États-Unis)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexes
-- **Fun :** 3/5 — des claques franches et des fous rires, mais un seul ressort
+- **Fun :** 2/5 — claques et fous rires, mais un seul ressort qui s'use
 - **Challenge :** 1/5 — réflexe pur
+- **Prise en main :** 5/5 — on tape sur chaque valet, rien de plus
+- **Rapidité :** 4/5 — une partie file vite, à force de claques
+- **Rythme :** 5/5 — chacun guette le valet, prêt à frapper
+- **Interaction :** 4/5 — une course aux réflexes contre toute la table
 
 *Aller à l'[aide-mémoire](#memo-slapjack).*
 
@@ -11880,8 +12452,12 @@ Pour les petits de 4 à 7 ans qui veulent un jeu physique et bruyant. Simple, ra
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 85 % hasard, 15 % bluff (le visage du porteur du Pouilleux)
-- **Fun :** 3/5 — la peur de tirer la carte maudite crée un vrai petit frisson
+- **Fun :** 2/5 — un vrai petit frisson, surtout pour les enfants
 - **Challenge :** 1/5 — presque tout est joué d'avance, sauf la comédie
+- **Prise en main :** 5/5 — former des paires et éviter la carte maudite
+- **Rapidité :** 5/5 — une partie se boucle en quelques tours
+- **Rythme :** 4/5 — on tire une carte chez le voisin, sans délai
+- **Interaction :** 4/5 — on pioche chez l'autre et on joue la comédie
 
 *Aller à l'[aide-mémoire](#memo-pouilleux).*
 
@@ -11948,8 +12524,12 @@ Un jeu court et drôle pour les 4 à 8 ans, idéal pour apprendre les paires et 
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Très répandu (en France, un classique absolu)
 - **Hasard / réflexion :** 50 % hasard, 50 % mémoire
-- **Fun :** 3/5 — la formule « Dans la famille… je voudrais… » amuse toujours
+- **Fun :** 2/5 — la formule amuse les enfants, moins les grands
 - **Challenge :** 2/5 — retenir qui a demandé quoi donne un vrai avantage
+- **Prise en main :** 5/5 — demander une carte précise, compléter des familles
+- **Rapidité :** 4/5 — la partie se termine quand les familles sont réunies
+- **Rythme :** 4/5 — les demandes s'enchaînent vite, avec un peu de mémoire
+- **Interaction :** 4/5 — on vise un joueur précis pour lui prendre ses cartes
 
 *Aller à l'[aide-mémoire](#memo-jeu-des-sept-familles).*
 
@@ -12022,8 +12602,12 @@ Un incontournable pour les 5 à 10 ans et pour les réunions de famille où peti
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 55 % hasard, 45 % mémoire et déduction
-- **Fun :** 3/5 — on se pique ses cartes, on crie « Va à la pêche ! »
+- **Fun :** 2/5 — amusant avec les enfants, sans grande surprise pour les adultes
 - **Challenge :** 2/5 — un bon mémorisateur bat régulièrement les autres
+- **Prise en main :** 5/5 — demander une valeur, sinon « Va à la pêche ! »
+- **Rapidité :** 4/5 — les carrés se posent vite, la pioche s'épuise
+- **Rythme :** 4/5 — tours très courts, à peine un temps de mémoire
+- **Interaction :** 4/5 — on pique directement les cartes des autres
 
 *Aller à l'[aide-mémoire](#memo-peche).*
 
@@ -12087,8 +12671,12 @@ Un très bon jeu pour les 5 à 9 ans, plus rythmé que les sept familles et joua
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 30 % hasard, 70 % mémoire
-- **Fun :** 3/5 — les enfants battent souvent les adultes, ce qui les ravit
+- **Fun :** 2/5 — les enfants adorent battre les adultes, ceux-ci se lassent
 - **Challenge :** 2/5 — un pur entraînement de mémoire visuelle
+- **Prise en main :** 5/5 — retourner deux cartes et retenir leur place
+- **Rapidité :** 4/5 — la grille se vide plus ou moins vite selon la mémoire
+- **Rythme :** 3/5 — chacun cherche dans sa mémoire avant de retourner
+- **Interaction :** 3/5 — on profite des cartes que les autres ont révélées
 
 *Aller à l'[aide-mémoire](#memo-memory-avec-un-jeu-de-cartes).*
 
@@ -12148,8 +12736,12 @@ Parfait pour les petits, très bon pour entraîner la mémoire à tout âge. Les
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** 75 % hasard, 25 % calcul de risque
-- **Fun :** 3/5 — le « encore une ! » donne des sueurs froides
+- **Fun :** 2/5 — quelques sueurs froides, mais un ressort unique
 - **Challenge :** 1/5 — un peu de probabilité et beaucoup de cran
+- **Prise en main :** 5/5 — deviner si la carte suivante est plus haute ou plus basse
+- **Rapidité :** 4/5 — une série se joue d'une traite, on rejoue aussitôt
+- **Rythme :** 4/5 — un pari instantané à chaque carte
+- **Interaction :** 1/5 — chacun parie seul contre le paquet
 
 *Aller à l'[aide-mémoire](#memo-plus-ou-moins).*
 
@@ -12217,6 +12809,10 @@ Un jeu court pour toutes les générations, qui fait sentir aux enfants ce qu'es
 - **Hasard / réflexion :** 15 % hasard (l'ordre des lots), 85 % réflexion et psychologie
 - **Fun :** 3/5 — tendu et mystérieux, mais austère et sans ambiance
 - **Challenge :** 5/5 — aucune solution simple : chaque enchère est un pari sur l'esprit adverse
+- **Prise en main :** 5/5 — une carte misée en secret pour remporter un trophée
+- **Rapidité :** 4/5 — treize enchères et c'est fini
+- **Rythme :** 4/5 — enchères simultanées, avec un temps de réflexion
+- **Interaction :** 5/5 — chaque mise est un pari sur l'esprit adverse
 
 *Aller à l'[aide-mémoire](#memo-gops).*
 
@@ -12285,8 +12881,12 @@ Le Gops est un bijou pour les esprits analytiques : un jeu où les deux camps o
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (écoles, clubs de mathématiques)
 - **Hasard / réflexion :** 20 % hasard, 80 % calcul
-- **Fun :** 3/5 — grisant pour les amateurs de calcul, frustrant pour les autres
+- **Fun :** 2/5 — grisant pour les amateurs de calcul, frustrant pour les autres
 - **Challenge :** 4/5 — certaines combinaisons résistent aux meilleurs
+- **Prise en main :** 5/5 — atteindre vingt-quatre avec quatre cartes et les opérations
+- **Rapidité :** 4/5 — on enchaîne les tirages et on s'arrête quand on veut
+- **Rythme :** 5/5 — tous calculent en même temps, premier qui trouve
+- **Interaction :** 3/5 — une course de calcul mental, sans gêner les autres
 
 *Aller à l'[aide-mémoire](#memo-le-jeu-du-24).*
 
@@ -12364,6 +12964,10 @@ Un formidable jeu pour les enfants de 8 à 14 ans qui aiment les nombres, et pou
 - **Hasard / réflexion :** 30 % hasard, 70 % bluff, mémoire et lecture des autres
 - **Fun :** 5/5 — mentir effrontément et se faire prendre, c'est irrésistible
 - **Challenge :** 3/5 — compter les cartes et doser ses mensonges demande du métier
+- **Prise en main :** 5/5 — poser face cachée en annonçant, ou crier « menteur ! »
+- **Rapidité :** 4/5 — la main se vide vite quand les mensonges passent
+- **Rythme :** 4/5 — on pose et on annonce, les accusations fusent
+- **Interaction :** 5/5 — bluff et accusations directes à chaque pose
 
 *Aller à l'[aide-mémoire](#memo-menteur).*
 
@@ -12455,6 +13059,10 @@ L'un des meilleurs jeux de société que l'on puisse faire avec un simple paquet
 - **Hasard / réflexion :** 35 % hasard, 65 % vitesse, observation et complicité
 - **Fun :** 5/5 — les signaux secrets et les « contre-Kems » déclenchent des éclats de rire
 - **Challenge :** 3/5 — inventer, cacher et décrypter des signaux devient un vrai métier
+- **Prise en main :** 4/5 — règles simples, mais signaux et contre-Kems à mettre en place
+- **Rapidité :** 3/5 — plusieurs manches jusqu'au score décidé
+- **Rythme :** 5/5 — échanges simultanés au centre, sans tour de jeu
+- **Interaction :** 5/5 — signaux secrets entre partenaires, surveillance des adversaires
 
 *Aller à l'[aide-mémoire](#memo-kems).*
 
@@ -12550,6 +13158,10 @@ Un des meilleurs jeux d'ambiance que l'on puisse jouer avec un paquet ordinaire,
 - **Hasard / réflexion :** 50 % hasard, 50 % vitesse et vigilance
 - **Fun :** 5/5 — la ruée sur les cuillères est un moment de chaos joyeux
 - **Challenge :** 1/5 — on progresse en vitesse de tri, pas en réflexion
+- **Prise en main :** 5/5 — faire passer les cartes, former un carré, saisir une cuillère
+- **Rapidité :** 4/5 — des manches éclair, avec élimination progressive
+- **Rythme :** 5/5 — tout le monde passe les cartes en même temps
+- **Interaction :** 4/5 — la ruée sur les cuillères oppose toute la table
 
 *Aller à l'[aide-mémoire](#memo-cuilleres).*
 
@@ -12619,6 +13231,10 @@ Un des jeux les plus hilarants pour un grand groupe, de 7 à 77 ans. Il fonction
 - **Hasard / réflexion :** 60 % hasard, 40 % déduction et bluff
 - **Fun :** 4/5 — des tours très courts, de la tension et beaucoup de rires
 - **Challenge :** 2/5 — un peu de déduction sur ce que gardent ou échangent les autres
+- **Prise en main :** 5/5 — garder sa carte ou l'échanger avec le voisin
+- **Rapidité :** 4/5 — des tours très courts, élimination par vies
+- **Rythme :** 4/5 — une décision par tour, prise en un instant
+- **Interaction :** 4/5 — chaque échange impose sa carte au voisin
 
 *Aller à l'[aide-mémoire](#memo-coucou).*
 
@@ -12689,6 +13305,10 @@ Un jeu merveilleux pour les grandes tablées, les fins de repas et les veillées
 - **Hasard / réflexion :** 20 % hasard, 80 % observation et sang-froid
 - **Fun :** 4/5 — les morts théâtrales et les accusations font rire tout le monde
 - **Challenge :** 2/5 — observer, déduire et cacher ses regards
+- **Prise en main :** 4/5 — rôles secrets et règles du clin d'œil à poser
+- **Rapidité :** 5/5 — une manche se règle très vite, on rejoue aussitôt
+- **Rythme :** 4/5 — regards et accusations s'enchaînent sans temps mort
+- **Interaction :** 5/5 — tuer d'un clin d'œil, observer, accuser
 
 *Aller à l'[aide-mémoire](#memo-assassin).*
 
@@ -12752,8 +13372,12 @@ Un jeu formidable pour les grands groupes, les anniversaires et les veillées, q
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu en France (un classique des familles et des maisons de vacances)
 - **Hasard / réflexion :** 65 % hasard, 35 % réflexion
-- **Fun :** 4/5 — le plaisir de rafler une case pleine de jetons, d'une génération à l'autre
+- **Fun :** 3/5 — rafler une case pleine reste plaisant, mais le jeu manque de tension
 - **Challenge :** 2/5 — l'ordre dans lequel on joue ses séquences compte, sans plus
+- **Prise en main :** 4/5 — plateau, jetons et séquences à poser dans l'ordre
+- **Rapidité :** 3/5 — plusieurs manches et le remplissage du plateau
+- **Rythme :** 4/5 — on pose sa suite tant qu'on peut, puis on passe
+- **Interaction :** 3/5 — on bloque les autres en gardant une carte, indirectement
 
 *Aller à l'[aide-mémoire](#memo-nain-jaune).*
 
@@ -12853,6 +13477,10 @@ Un trésor du patrimoine ludique français, qui plaît à toutes les génératio
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — les crevaisons infligées au voisin et les coups fourrés ravissent toutes les tables
 - **Challenge :** 3/5 — gestion de la main, comptage des cartes et choix des cibles
+- **Prise en main :** 4/5 — les familles d'attaques, parades et bottes à connaître
+- **Rapidité :** 2/5 — une partie complète enchaîne plusieurs manches
+- **Rythme :** 4/5 — une pioche, une pose, au suivant
+- **Interaction :** 4/5 — attaques, parades et coups fourrés contre l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-mille-bornes).*
 
@@ -12980,8 +13608,12 @@ Beaucoup de ces jeux peuvent être dépannés avec un jeu classique, et chaque f
 - **Âge conseillé :** dès 6 ans (7 ans selon la boîte)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 4/5 — retournements, coups bas et cris de « Uno ! » garantis
+- **Fun :** 3/5 — retournements, coups bas et cris de « Uno ! », mais répétitif à la longue
 - **Challenge :** 2/5 — quelques choix de timing, mais la main décide beaucoup
+- **Prise en main :** 4/5 — quelques cartes spéciales à expliquer, puis tout coule
+- **Rapidité :** 3/5 — manches courtes, mais la partie en 500 points s'étire
+- **Rythme :** 4/5 — on pose une carte et on passe la main
+- **Interaction :** 4/5 — +2, +4 et inversions visent directement les voisins
 
 *Aller à l'[aide-mémoire](#memo-uno).*
 
@@ -13071,8 +13703,12 @@ Un jeu parfait pour les enfants, les vacances et les familles où plusieurs gén
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (surtout en France et en Allemagne)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — tension croissante à chaque carte retournée, fins de manche dramatiques
+- **Fun :** 3/5 — tension à chaque carte retournée, fins de manche dramatiques
 - **Challenge :** 2/5 — quelques calculs de risque, vite maîtrisés
+- **Prise en main :** 5/5 — piocher, échanger, retourner : compris dès la première manche
+- **Rapidité :** 3/5 — plusieurs manches jusqu'à cent points
+- **Rythme :** 4/5 — un seul geste par tour, on enchaîne vite
+- **Interaction :** 2/5 — chacun optimise sa grille, seule la défausse se partage
 
 *Aller à l'[aide-mémoire](#memo-skyjo).*
 
@@ -13139,6 +13775,10 @@ Le jeu familial idéal pour démarrer : dix secondes d'explication, un vrai sus
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rires et grognements simultanés à chaque révélation
 - **Challenge :** 3/5 — on lit la table et on anticipe, mais le chaos domine à beaucoup
+- **Prise en main :** 5/5 — une carte cachée, ordre croissant, sixième carte ramassée
+- **Rapidité :** 3/5 — plusieurs manches jusqu'à soixante-six têtes
+- **Rythme :** 5/5 — tout le monde choisit en même temps
+- **Interaction :** 4/5 — les cartes des autres bouleversent sans cesse vos plans
 
 *Aller à l'[aide-mémoire](#memo-6-qui-prend).*
 
@@ -13211,6 +13851,10 @@ Le meilleur jeu « grand groupe » du chapitre avec [Time's Up!](#jeu-time-s-u
 - **Hasard / réflexion :** très peu de réflexion, tout est réflexe
 - **Fun :** 4/5 — frénétique, bruyant, mains qui se croisent
 - **Challenge :** 2/5 — c'est l'œil et la main qui progressent, pas la stratégie
+- **Prise en main :** 5/5 — poser les cartes dans l'ordre sur des piles communes
+- **Rapidité :** 4/5 — manches éclair enchaînées jusqu'au score visé
+- **Rythme :** 5/5 — tout le monde joue en même temps, sans tour
+- **Interaction :** 3/5 — course commune sur les mêmes piles, sans attaque directe
 
 *Aller à l'[aide-mémoire](#memo-ligretto).*
 
@@ -13274,8 +13918,12 @@ Un défouloir excellent pour des joueurs de même niveau. Entre un adulte rapide
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu (France, Belgique, Europe)
 - **Hasard / réflexion :** pas de réflexion, observation et réflexes
-- **Fun :** 5/5 — hurlements, bousculades, fous rires
+- **Fun :** 4/5 — hurlements, bousculades et fous rires, mais vite épuisant
 - **Challenge :** 1/5 — on s'améliore un peu en vitesse, rien de plus
+- **Prise en main :** 5/5 — même forme, on attrape le totem : c'est tout
+- **Rapidité :** 4/5 — parties courtes qu'on relance aussitôt
+- **Rythme :** 5/5 — duels de réflexes à tout instant
+- **Interaction :** 5/5 — chaque duel pour le totem oppose deux joueurs en direct
 
 *Aller à l'[aide-mémoire](#memo-jungle-speed).*
 
@@ -13336,8 +13984,12 @@ Parfait pour lancer une soirée nombreuse ou occuper des enfants énergiques. At
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** observation pure
-- **Fun :** 4/5 — tout le monde joue en même temps, enfants et adultes à égalité
+- **Fun :** 3/5 — tout le monde joue en même temps, enfants et adultes à égalité
 - **Challenge :** 1/5 — on progresse en vitesse, pas en stratégie
+- **Prise en main :** 5/5 — trouver le symbole commun et le nommer
+- **Rapidité :** 5/5 — mini-jeux de quelques minutes, arrêt à tout moment
+- **Rythme :** 5/5 — recherche simultanée, sans le moindre temps mort
+- **Interaction :** 2/5 — course parallèle, chacun scrute ses cartes
 
 *Aller à l'[aide-mémoire](#memo-dobble).*
 
@@ -13397,6 +14049,10 @@ Le jeu idéal pour mélanger enfants et adultes : les enfants gagnent souvent, 
 - **Hasard / réflexion :** environ 20 % hasard, 80 % réflexion
 - **Fun :** 3/5 — silences concentrés, puis grande joie collective ; parfois frustrant
 - **Challenge :** 5/5 — mémoire, déduction et lecture des intentions, avec une marge de progression immense
+- **Prise en main :** 3/5 — règles brèves, mais les conventions d'indices s'apprennent
+- **Rapidité :** 3/5 — une partie, souvent rejouée pour battre le score
+- **Rythme :** 2/5 — chaque indice se pèse longuement en silence
+- **Interaction :** 5/5 — coopération totale, on ne voit que les cartes des autres
 
 *Aller à l'[aide-mémoire](#memo-hanabi).*
 
@@ -13461,6 +14117,10 @@ Un jeu de groupe exigeant, magnifique quand l'équipe se comprend sans parler. I
 - **Hasard / réflexion :** ni hasard ni calcul : du ressenti
 - **Fun :** 4/5 — silences électriques et explosions de joie
 - **Challenge :** 3/5 — difficile de progresser autrement qu'en s'accordant mieux
+- **Prise en main :** 5/5 — poser ses cartes dans l'ordre sans parler
+- **Rapidité :** 4/5 — niveaux courts, la partie s'arrête à la dernière vie
+- **Rythme :** 3/5 — silences tendus, puis des poses en cascade
+- **Interaction :** 5/5 — tout repose sur la synchronisation muette du groupe
 
 *Aller à l'[aide-mémoire](#memo-the-mind).*
 
@@ -13520,6 +14180,10 @@ Une expérience plus qu'un jeu, idéale pour surprendre des non-joueurs ou soude
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — calme mais tendu, très satisfaisant quand une astuce sauve la partie
 - **Challenge :** 3/5 — de vraies décisions à chaque tour, et un défi qui se joue aussi en solitaire
+- **Prise en main :** 5/5 — quatre piles, montantes ou descendantes, et l'astuce du dix
+- **Rapidité :** 4/5 — une seule partie, qu'on relance volontiers
+- **Rythme :** 3/5 — tours rapides, ponctués de calculs pour garder les piles
+- **Interaction :** 4/5 — on se coordonne sans annoncer ses chiffres
 
 *Aller à l'[aide-mémoire](#memo-the-game).*
 
@@ -13573,8 +14237,12 @@ Un excellent coopératif pour deux, et l'un des rares bons jeux de cartes en sol
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — éliminations soudaines et déductions triomphantes
+- **Fun :** 3/5 — éliminations soudaines et déductions triomphantes, partie un peu mécanique
 - **Challenge :** 3/5 — beaucoup de lecture de l'adversaire dans un tout petit paquet
+- **Prise en main :** 5/5 — huit personnages à effet simple, une carte par tour
+- **Rapidité :** 4/5 — manches d'une minute jusqu'au nombre de jetons
+- **Rythme :** 4/5 — piocher une carte, en jouer une : on attend peu
+- **Interaction :** 4/5 — chaque carte cible ou espionne un adversaire
 
 *Aller à l'[aide-mémoire](#memo-love-letter).*
 
@@ -13664,6 +14332,10 @@ Le jeu de poche par excellence : au café, en train, en attendant le dîner. Le
 - **Hasard / réflexion :** environ 20 % hasard, 80 % bluff et lecture des joueurs
 - **Fun :** 4/5 — accusations, mensonges éhontés, tension permanente
 - **Challenge :** 4/5 — tout repose sur la psychologie et la mémoire des annonces
+- **Prise en main :** 4/5 — cinq rôles et leurs contres, aide de jeu indispensable
+- **Rapidité :** 4/5 — élimination rapide, on relance aussitôt
+- **Rythme :** 4/5 — une action par tour, contestations immédiates
+- **Interaction :** 5/5 — bluff, défis et assassinats entre tous les joueurs
 
 *Aller à l'[aide-mémoire](#memo-coup).*
 
@@ -13733,8 +14405,12 @@ Un jeu de bluff vif et intense, parfait entre amis qui aiment se mentir effront�
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** presque aucun hasard, tout est bluff et psychologie
-- **Fun :** 5/5 — des regards en coin, des enchères folles, des retournements épiques
+- **Fun :** 4/5 — regards en coin, enchères folles et retournements épiques
 - **Challenge :** 4/5 — règles d'une simplicité absolue, profondeur psychologique réelle
+- **Prise en main :** 5/5 — roses, crâne et enchère : rien de plus
+- **Rapidité :** 3/5 — deux paris réussis, souvent après bien des manches
+- **Rythme :** 4/5 — poser ou monter l'enchère, sans calcul à faire
+- **Interaction :** 5/5 — bluff pur, chaque pari se joue contre la table
 
 *Aller à l'[aide-mémoire](#memo-skull).*
 
@@ -13794,6 +14470,10 @@ Le meilleur jeu de bluff pour un groupe qui aime se regarder dans les yeux. Il s
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion et déduction sociale
 - **Fun :** 4/5 — soupçons, accusations, galeries sabotées au dernier moment
 - **Challenge :** 2/5 — on déduit qui ment, mais la main de cartes limite beaucoup
+- **Prise en main :** 4/5 — chemins, outils cassés et rôles cachés à présenter
+- **Rapidité :** 3/5 — trois manches, avec le partage de l'or
+- **Rythme :** 4/5 — une carte posée ou défaussée, puis on passe
+- **Interaction :** 4/5 — rôles cachés et outils cassés entre mineurs suspects
 
 *Aller à l'[aide-mémoire](#memo-saboteur).*
 
@@ -13863,8 +14543,12 @@ Très bon jeu de groupe familial, accessible aux enfants dès 8 ans. Le rôle de
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion et déduction
-- **Fun :** 4/5 — fusillades, alliances supposées, révélations dramatiques
+- **Fun :** 3/5 — fusillades et rôles cachés, mais les éliminés attendent la fin
 - **Challenge :** 3/5 — démasquer les rôles demande de l'attention, mais la pioche pèse lourd
+- **Prise en main :** 3/5 — rôles, portée, personnages et pouvoirs à assimiler
+- **Rapidité :** 2/5 — partie longue, surtout à sept joueurs
+- **Rythme :** 3/5 — tours rapides, mais les éliminés patientent longtemps
+- **Interaction :** 5/5 — on tire sur les autres et on devine leurs rôles
 
 *Aller à l'[aide-mémoire](#memo-bang).*
 
@@ -13945,6 +14629,10 @@ Un excellent jeu pour un groupe de six ou sept qui aime le théâtre et les accu
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 4/5 — le moment où l'Assassin nomme sa victime est délicieux
 - **Challenge :** 4/5 — lecture des intentions et choix des personnages très riches
+- **Prise en main :** 3/5 — huit personnages aux pouvoirs à retenir, ordre d'appel
+- **Rapidité :** 2/5 — partie longue jusqu'au huitième quartier
+- **Rythme :** 3/5 — choix des rôles réfléchi, puis tours vite joués
+- **Interaction :** 5/5 — assassiner, voler et deviner les rôles des autres
 
 *Aller à l'[aide-mémoire](#memo-citadelles).*
 
@@ -14024,8 +14712,12 @@ Un classique incontournable pour un groupe de quatre à six joueurs qui aime le 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 4/5 — tension à chaque pioche, humour absurde
+- **Fun :** 3/5 — tension à chaque pioche et humour absurde, vite répétitif
 - **Challenge :** 2/5 — quelques décisions, mais la pioche décide
+- **Prise en main :** 5/5 — piocher sans exploser, cartes d'action illustrées et lisibles
+- **Rapidité :** 4/5 — élimination rapide, on enchaîne les parties
+- **Rythme :** 4/5 — jouer ou piocher, les tours défilent
+- **Interaction :** 4/5 — attaques, faveurs et « Nope » visent les autres
 
 *Aller à l'[aide-mémoire](#memo-exploding-kittens).*
 
@@ -14084,8 +14776,12 @@ Un jeu léger, rapide et drôle pour les enfants, les adolescents et les soirée
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — joli, rapide, tout le monde joue en même temps
+- **Fun :** 3/5 — joli et rapide, mais plaisir assez sage
 - **Challenge :** 3/5 — une vraie initiation au draft, avec de la lecture des voisins
+- **Prise en main :** 4/5 — une dizaine de plats à compter, compris en un tour
+- **Rapidité :** 4/5 — trois manches de draft vite expédiées
+- **Rythme :** 5/5 — tout le monde choisit et révèle en même temps
+- **Interaction :** 3/5 — on surveille le voisin, sans action directe contre lui
 
 *Aller à l'[aide-mémoire](#memo-sushi-go).*
 
@@ -14156,6 +14852,10 @@ Le meilleur jeu pour initier une famille au draft : explication en cinq minutes
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — duel feutré, parfait pour un couple
 - **Challenge :** 4/5 — gestion du risque et du rythme très fine
+- **Prise en main :** 4/5 — cartes croissantes par couleur, paris et coût d'expédition
+- **Rapidité :** 3/5 — trois manches de pose et de calcul
+- **Rythme :** 3/5 — une pose, une pioche, avec quelques hésitations
+- **Interaction :** 3/5 — la défausse commune nourrit ou prive l'adversaire
 
 *Aller à l'[aide-mémoire](#memo-les-cites-perdues).*
 
@@ -14225,6 +14925,10 @@ Un duel élégant, idéal pour un couple ou deux amis, qui se joue en une demi-h
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 3/5 — tendu de bout en bout, sans temps mort
 - **Challenge :** 4/5 — choix douloureux à chaque carte, calcul des probabilités
+- **Prise en main :** 4/5 — combinaisons type poker à trois cartes sur neuf bornes
+- **Rapidité :** 4/5 — bornes vite décidées, partie bouclée rapidement
+- **Rythme :** 3/5 — une carte par tour, mais chaque choix pèse
+- **Interaction :** 4/5 — duel frontal borne contre borne
 
 *Aller à l'[aide-mémoire](#memo-schotten-totten).*
 
@@ -14288,6 +14992,10 @@ L'un des meilleurs duels courts jamais conçus, idéal pour qui aime le poker et
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — rythme vif, coups de chance savoureux, belle tension
 - **Challenge :** 3/5 — beaucoup de petites décisions malines, sans complexité
+- **Prise en main :** 4/5 — prendre ou vendre, chameaux et jetons bonus à expliquer
+- **Rapidité :** 3/5 — deux ou trois manches pour gagner deux sceaux
+- **Rythme :** 4/5 — une action par tour, décisions rapides
+- **Interaction :** 4/5 — le marché commun se dispute coup après coup
 
 *Aller à l'[aide-mémoire](#memo-jaipur).*
 
@@ -14351,8 +15059,12 @@ Un duel vif, joli et accessible, parfait pour deux joueurs de niveaux différent
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (connu des amateurs)
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 3/5 — calme et élégant, avec un final cruel
+- **Fun :** 2/5 — élégant mais austère, son décompte cruel séduit surtout les amateurs
 - **Challenge :** 5/5 — un dilemme permanent entre ce que l'on pose et ce que l'on garde
+- **Prise en main :** 2/5 — règle de décompte contre-intuitive, il faut une partie pour la saisir
+- **Rapidité :** 3/5 — une manche unique, assez réfléchie
+- **Rythme :** 2/5 — chaque pose ou défausse demande longue réflexion
+- **Interaction :** 3/5 — garder ses cartes prive les autres de leurs arbres
 
 *Aller à l'[aide-mémoire](#memo-arboretum).*
 
@@ -14419,8 +15131,12 @@ Un jeu de connaisseur, beau et cruel, idéal pour les joueurs qui aiment les dil
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (surtout chez les amateurs)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le frisson du « encore une carte » à chaque tour
+- **Fun :** 3/5 — le frisson du « encore une carte » à chaque tour
 - **Challenge :** 3/5 — gestion du risque et construction d'un moteur de personnages
+- **Prise en main :** 4/5 — stop ou encore, couleurs de navires et personnages à recruter
+- **Rapidité :** 3/5 — course aux points de renommée
+- **Rythme :** 3/5 — le tour actif dure, les autres achètent au passage
+- **Interaction :** 3/5 — on profite des cartes révélées par le joueur actif
 
 *Aller à l'[aide-mémoire](#memo-port-royal).*
 
@@ -14484,8 +15200,12 @@ Un excellent jeu « apéritif » qui flatte les joueurs prudents comme les tê
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (surtout dans le monde anglophone)
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 3/5 — délirant pour certains, agaçant pour d'autres
+- **Fun :** 2/5 — délirant pour certains, agaçant pour la plupart
 - **Challenge :** 2/5 — il faut s'adapter, mais le chaos domine
+- **Prise en main :** 4/5 — piocher un, jouer un, puis suivre les cartes posées
+- **Rapidité :** 4/5 — fin soudaine dès qu'un objectif est rempli
+- **Rythme :** 3/5 — tours rapides, ralentis par la relecture des règles
+- **Interaction :** 3/5 — on change les règles et les objectifs des autres
 
 *Aller à l'[aide-mémoire](#memo-fluxx).*
 
@@ -14543,6 +15263,10 @@ Un jeu de détente pour les groupes qui aiment le chaos et les situations absurd
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 3/5 — on joue surtout chacun dans son coin, avec un plaisir de construction très net
 - **Challenge :** 5/5 — combinaisons innombrables, optimisation sans fin
+- **Prise en main :** 3/5 — action, achat, défausse simples, mais dix cartes Royaume à lire
+- **Rapidité :** 3/5 — partie close dès que les Provinces s'épuisent
+- **Rythme :** 3/5 — tours enchaînés, parfois longs quand les combos tournent
+- **Interaction :** 2/5 — chacun construit son paquet, quelques attaques mises à part
 
 *Aller à l'[aide-mémoire](#memo-dominion).*
 
@@ -14621,6 +15345,10 @@ Un jeu majeur pour les amateurs de combinaisons et de construction, qui se renou
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 4/5 — tout le monde joue en même temps, sans temps mort
 - **Challenge :** 4/5 — beaucoup de voies vers la victoire, lecture des voisins
+- **Prise en main :** 3/5 — iconographie, commerce et sept types de cartes à apprendre
+- **Rapidité :** 3/5 — trois âges joués simultanément
+- **Rythme :** 5/5 — choix et révélations simultanés, aucune attente
+- **Interaction :** 3/5 — commerce et guerre avec les voisins immédiats
 
 *Aller à l'[aide-mémoire](#memo-7-wonders).*
 
@@ -14690,6 +15418,10 @@ Le jeu « expert accessible » par excellence : il tient en trente minutes m�
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 3/5 — immense satisfaction du moteur qui tourne, mais peu d'échanges autour de la table
 - **Challenge :** 5/5 — iconographie dense, marge de progression énorme
+- **Prise en main :** 1/5 — iconographie dense, plusieurs parties avant de comprendre
+- **Rapidité :** 3/5 — partie dense jusqu'à épuisement des points
+- **Rythme :** 4/5 — phases choisies et jouées simultanément
+- **Interaction :** 2/5 — on devine les phases des autres, sans les attaquer
 
 *Aller à l'[aide-mémoire](#memo-race-for-the-galaxy).*
 
@@ -14758,6 +15490,10 @@ Un jeu d'experts adoré par ceux qui en franchissent la marche d'entrée : les 
 - **Hasard / réflexion :** peu de hasard, beaucoup de culture générale et de mémoire
 - **Fun :** 5/5 — fous rires assurés, surtout au troisième tour
 - **Challenge :** 2/5 — c'est la complicité et la mémoire qui font la différence
+- **Prise en main :** 5/5 — faire deviner, un mot, puis mimer
+- **Rapidité :** 2/5 — trois tours complets sur la même pioche
+- **Rythme :** 5/5 — sablier qui court, cris et réponses en rafale
+- **Interaction :** 5/5 — équipes soudées, complicité et souvenirs partagés
 
 *Aller à l'[aide-mémoire](#memo-time-s-up).*
 
@@ -14817,6 +15553,10 @@ L'un des meilleurs jeux de soirée qui existent, à condition que le groupe part
 - **Hasard / réflexion :** un peu de hasard, beaucoup de sensibilité et de connaissance des autres
 - **Fun :** 4/5 — beaucoup d'éclats de rire et de « mais comment as-tu pensé à ça ? »
 - **Challenge :** 2/5 — l'enjeu est la finesse, pas le calcul
+- **Prise en main :** 5/5 — un indice, chacun pose une carte, on vote
+- **Rapidité :** 3/5 — tour de table jusqu'à trente points
+- **Rythme :** 3/5 — chacun réfléchit à sa carte, puis vote collectif
+- **Interaction :** 4/5 — il faut deviner ce que pensent les autres
 
 *Aller à l'[aide-mémoire](#memo-dixit).*
 
@@ -14878,8 +15618,12 @@ Un jeu magnifique pour une soirée en famille ou entre amis qui aiment l'imagina
 - **Âge conseillé :** dès 10 ans (14 ans selon les éditions)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** peu de hasard, beaucoup de réflexion et de vocabulaire
-- **Fun :** 4/5 — les débats des équipes sont un spectacle en soi
+- **Fun :** 5/5 — les débats des équipes sont un spectacle en soi
 - **Challenge :** 4/5 — trouver un indice qui relie trois mots sans toucher l'assassin est un vrai casse-tête
+- **Prise en main :** 4/5 — rôle d'espion simple, rôle de maître-espion plus délicat
+- **Rapidité :** 4/5 — manches vives, on change aussitôt les rôles
+- **Rythme :** 3/5 — débats animés, mais attente pendant que le maître-espion cherche
+- **Interaction :** 5/5 — équipes rivales, débats et interprétations constantes
 
 *Aller à l'[aide-mémoire](#memo-codenames).*
 
@@ -15041,417 +15785,417 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 **Seul** (24 jeux)
 
 - **[Accordéon](#jeu-accordeon)** : 1 ; fun 2/5, challenge 2/5
-- **[Araignée](#jeu-araignee)** : 1 ; fun 4/5, challenge 4/5
-- **[Baker's Dozen](#jeu-baker-s-dozen)** : 1 ; fun 3/5, challenge 3/5
+- **[Araignée](#jeu-araignee)** : 1 ; fun 3/5, challenge 4/5
+- **[Baker's Dozen](#jeu-baker-s-dozen)** : 1 ; fun 2/5, challenge 3/5
 - **[Bisley](#jeu-bisley)** : 1 ; fun 3/5, challenge 3/5
-- **[Calculation](#jeu-calculation)** : 1 ; fun 3/5, challenge 4/5
-- **[Canfield](#jeu-canfield)** : 1 ; fun 3/5, challenge 3/5
+- **[Calculation](#jeu-calculation)** : 1 ; fun 2/5, challenge 4/5
+- **[Canfield](#jeu-canfield)** : 1 ; fun 2/5, challenge 3/5
 - **[Carré de Napoléon](#jeu-carre-de-napoleon)** : 1 ; fun 3/5, challenge 3/5
-- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 3/5, challenge 4/5
+- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 2/5, challenge 4/5
 - **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
-- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 3/5, challenge 2/5
-- **[Klondike](#jeu-klondike)** : 1 ; fun 4/5, challenge 3/5
-- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 2/5, challenge 0/5
+- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
+- **[Klondike](#jeu-klondike)** : 1 ; fun 3/5, challenge 3/5
+- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
 - **[La Belle Lucie](#jeu-la-belle-lucie)** : 1 ; fun 3/5, challenge 3/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Montana](#jeu-montana)** : 1 ; fun 3/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
-- **[Pyramide](#jeu-pyramide)** : 1 ; fun 3/5, challenge 2/5
-- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 3/5, challenge 4/5
-- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 3/5, challenge 4/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
+- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 2/5, challenge 4/5
+- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 2/5, challenge 4/5
 - **[Scorpion](#jeu-scorpion)** : 1 ; fun 3/5, challenge 3/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
-- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 4/5, challenge 2/5
+- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
 - **[Yukon](#jeu-yukon)** : 1 ; fun 3/5, challenge 3/5
 
 **À deux** (117 jeux)
 
-- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
+- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
-- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 5/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 3/5, challenge 5/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 3/5, challenge 1/5
-- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 2/5, challenge 0/5
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
-- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
-- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 4/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
-- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 4/5, challenge 3/5
+- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 3/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Conquian](#jeu-conquian)** : 2 ; fun 3/5, challenge 4/5
+- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
 - **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
+- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
 - **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
-- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 4/5, challenge 3/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
 - **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
-- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
 - **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
-- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 5/5, challenge 3/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
-- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 4/5, challenge 2/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
-- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 5/5
-- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
-- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
+- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 2/5, challenge 5/5
+- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
-- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
 - **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
 - **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
+- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
-- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Speed](#jeu-speed)** : 2 ; fun 5/5, challenge 2/5
-- **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 3/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
-- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[Spite and Malice](#jeu-spite-and-malice)** : 2 (variantes à 3 ou 4) ; fun 2/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
-- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
-- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
-- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
-- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
+- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
-- **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 3/5, challenge 3/5
+- **[Écarté](#jeu-ecarte)** : 2 (avec possibilité de parieurs autour de la table) ; fun 2/5, challenge 3/5
 
 **À trois** (129 jeux)
 
-- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
+- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
-- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 5/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 3/5, challenge 5/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 3/5, challenge 1/5
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
-- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
-- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 4/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
-- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 4/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
 - **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
-- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
-- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 4/5, challenge 3/5
-- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 3/5, challenge 4/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
+- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 4/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 3/5, challenge 0/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
+- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
-- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
-- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
-- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 5/5, challenge 3/5
-- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 3/5, challenge 5/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 2/5, challenge 5/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
-- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
-- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 3/5, challenge 1/5
-- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 3/5, challenge 5/5
-- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
+- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
+- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 5/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
-- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
-- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
-- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
+- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
-- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
+- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
-- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
-- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
-- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
-- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
-- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
-- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
-- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 4/5, challenge 3/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 3/5, challenge 3/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
-- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
-- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
+- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 3/5, challenge 4/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
 **À quatre** (136 jeux)
 
-- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
+- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
-- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 5/5, challenge 3/5
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 3/5, challenge 5/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 3/5, challenge 1/5
-- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
-- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
+- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 3/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
-- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 4/5, challenge 3/5
+- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 3/5, challenge 3/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
-- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
-- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 3/5, challenge 4/5
-- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 3/5, challenge 4/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 2/5, challenge 4/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 4/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 4/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
-- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 4/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 5/5, challenge 2/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
 - **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
-- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
-- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 4/5, challenge 3/5
-- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 3/5, challenge 0/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
+- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
-- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
-- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
-- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 5/5, challenge 3/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
 - **[Pinacle](#jeu-pinacle)** : 4, en deux équipes de 2 (se joue aussi à 6, en deux équipes de 3 ou trois équipes de 2) ; fun 3/5, challenge 3/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
-- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
-- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 3/5, challenge 1/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
+- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
-- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
-- **[Reversis](#jeu-reversis)** : 4, chacun pour soi ; fun 3/5, challenge 3/5
-- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
-- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Reversis](#jeu-reversis)** : 4, chacun pour soi ; fun 2/5, challenge 3/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
-- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
+- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 3/5, challenge 3/5
 - **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
-- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
+- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
-- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
-- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
-- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 3/5, challenge 3/5
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
-- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
-- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
-- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
-- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
-- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
+- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 3/5, challenge 3/5
+- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
@@ -15461,86 +16205,86 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 3/5, challenge 1/5
-- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 3/5, challenge 3/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
+- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 4/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
-- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 4/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 5/5, challenge 2/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
-- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 4/5, challenge 3/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Fluxx](#jeu-fluxx)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 3/5, challenge 3/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
-- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 3/5, challenge 0/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 2/5
-- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 3/5, challenge 2/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
-- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
-- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 5/5, challenge 3/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
-- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 3/5, challenge 1/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
-- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
-- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
-- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
-- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
-- **[Snap](#jeu-snap)** : 2 à 6 ; fun 3/5, challenge 1/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
-- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
-- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
-- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Triomphe](#jeu-triomphe)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 2/5, challenge 2/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
 
@@ -15549,247 +16293,358 @@ Ces listes sont générées à partir des fiches. Pour chaque jeu : le nombre de
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
 - **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
-- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 3/5, challenge 1/5
-- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 4/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
-- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 5/5, challenge 2/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 3/5, challenge 0/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
-- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
-- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 3/5, challenge 1/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 3/5, challenge 2/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 3/5, challenge 3/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
-- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 3/5, challenge 1/5
-- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 3/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
-- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
-- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 3/5, challenge 1/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
+- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 3/5, challenge 2/5
 
 ## Les jeux les plus stimulants (challenge 4/5 et plus)
 
-- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 3/5, challenge 5/5
+- **[Arboretum](#jeu-arboretum)** : 2 à 4 (idéal : 2 ou 3) ; fun 2/5, challenge 5/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
 - **[Dominion](#jeu-dominion)** : 2 à 4 (jusqu'à 6 avec l'extension Intrigue ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
-- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
-- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 3/5, challenge 5/5
-- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 3/5, challenge 5/5
-- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 3/5, challenge 5/5
+- **[Ninety-Nine](#jeu-ninety-nine)** : 3 (variantes à 4) ; fun 2/5, challenge 5/5
+- **[Piquet](#jeu-piquet)** : 2 (variantes à 3 et 4) ; fun 2/5, challenge 5/5
+- **[Preferans](#jeu-preferans)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 5/5
 - **[Race for the Galaxy](#jeu-race-for-the-galaxy)** : 2 à 4 (jusqu'à 6 avec extensions ; idéal : 2 ou 3) ; fun 3/5, challenge 5/5
 - **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
-- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
+- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
 - **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
-- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
-- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
+- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 3/5, challenge 4/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
-- **[Araignée](#jeu-araignee)** : 1 ; fun 4/5, challenge 4/5
-- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
-- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
-- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
-- **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 3/5, challenge 4/5
+- **[Araignée](#jeu-araignee)** : 1 ; fun 3/5, challenge 4/5
+- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 3/5, challenge 4/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 3/5, challenge 4/5
+- **[Boston](#jeu-boston)** : 4, chacun pour soi avec alliances d'une donne ; fun 2/5, challenge 4/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
-- **[Calculation](#jeu-calculation)** : 1 ; fun 3/5, challenge 4/5
+- **[Calculation](#jeu-calculation)** : 1 ; fun 2/5, challenge 4/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
 - **[Cassino](#jeu-cassino)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 3/5, challenge 4/5
-- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 3/5, challenge 4/5
+- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 2/5, challenge 4/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 4/5, challenge 4/5
-- **[Conquian](#jeu-conquian)** : 2 ; fun 3/5, challenge 4/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Conquian](#jeu-conquian)** : 2 ; fun 2/5, challenge 4/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
 - **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 4/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
 - **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
 - **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
 - **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
 - **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
-- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 3/5, challenge 4/5
+- **[Hombre](#jeu-hombre)** : 3 (à 4, le donneur ne joue pas la donne) ; fun 2/5, challenge 4/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 3/5, challenge 4/5
+- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
 - **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
-- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 3/5, challenge 4/5
-- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 3/5, challenge 4/5
-- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 3/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Pinochle](#jeu-pinochle)** : 4, en deux équipes de 2 (variantes de 2 à 8) ; fun 2/5, challenge 4/5
+- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 2/5, challenge 4/5
+- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 2/5, challenge 4/5
 - **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
 - **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
-- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
-- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
-- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 3/5, challenge 4/5
-- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
+- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 3/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
-- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
+- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 3/5, challenge 4/5
 - **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
 
 ## Les jeux les plus amusants (fun 4/5 et plus)
 
 - **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
-- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 5/5, challenge 3/5
 - **[Belote](#jeu-belote)** : 4, en deux équipes de 2 (variantes à 2, 3 et 5) ; fun 5/5, challenge 3/5
-- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 5/5, challenge 4/5
-- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 5/5, challenge 3/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
 - **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
-- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 5/5, challenge 2/5
 - **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
-- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 5/5, challenge 1/5
 - **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
-- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
 - **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
-- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 5/5, challenge 4/5
-- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 5/5, challenge 3/5
-- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 4/5
 - **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
-- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 5/5, challenge 3/5
-- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
 - **[Scopa](#jeu-scopa)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 5/5, challenge 3/5
-- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 5/5, challenge 4/5
-- **[Speed](#jeu-speed)** : 2 ; fun 5/5, challenge 2/5
+- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 5/5, challenge 5/5
 - **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
 - **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
 - **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
 - **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
-- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 5/5, challenge 4/5
 - **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
 - **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
-- **[500 (Five Hundred)](#jeu-500-five-hundred)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 4/5
 - **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
-- **[Araignée](#jeu-araignee)** : 1 ; fun 4/5, challenge 4/5
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
-- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 4/5, challenge 3/5
-- **[Barbu](#jeu-barbu)** : 4, chacun pour soi ; fun 4/5, challenge 4/5
 - **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
-- **[Batak](#jeu-batak)** : 4, chacun pour soi (variantes à 3 et par équipes) ; fun 4/5, challenge 3/5
-- **[Big Two](#jeu-big-two)** : 4 (jouable à 2 ou 3) ; fun 4/5, challenge 4/5
-- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 4/5, challenge 2/5
-- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 4/5, challenge 2/5
-- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 4/5, challenge 3/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
 - **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
-- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 4/5, challenge 2/5
 - **[Burraco](#jeu-burraco)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 4/5
-- **[Bézigue](#jeu-bezigue)** : 2 (variantes à 3 et 4) ; fun 4/5, challenge 3/5
 - **[Canasta](#jeu-canasta)** : 4, en deux équipes de 2 (se joue aussi à 2, 3 ou 6) ; fun 4/5, challenge 4/5
-- **[Carioca](#jeu-carioca)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
 - **[Chinchón](#jeu-chinchon)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Chkobba](#jeu-chkobba)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 4/5, challenge 4/5
-- **[Contract Rummy](#jeu-contract-rummy)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
 - **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
-- **[Court Piece (Rang)](#jeu-court-piece-rang)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
 - **[Crapette](#jeu-crapette)** : 2 ; fun 4/5, challenge 4/5
 - **[Cribbage](#jeu-cribbage)** : 2 (idéal) ; aussi à 3, ou à 4 en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Cuarenta](#jeu-cuarenta)** : 2 ou 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 4/5, challenge 4/5
 - **[Dame de pique](#jeu-dame-de-pique)** : 3 à 6 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
 - **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
-- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 1/5
 - **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
 - **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
-- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 4/5, challenge 2/5
-- **[Escoba](#jeu-escoba)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Euchre](#jeu-euchre)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 4/5, challenge 2/5
 - **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
 - **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
-- **[Golf à 6 cartes](#jeu-golf-a-6-cartes)** : 2 à 6 (idéal : 3 ou 4) ; 2 jeux mélangés à partir de 5 joueurs ; fun 4/5, challenge 3/5
-- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
-- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
 - **[Jaipur](#jeu-jaipur)** : 2 ; fun 4/5, challenge 3/5
 - **[Jass (Schieber suisse)](#jeu-jass-schieber-suisse)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Kadi](#jeu-kadi)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
-- **[Kalooki](#jeu-kalooki)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Klaverjas](#jeu-klaverjas)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Klondike](#jeu-klondike)** : 1 ; fun 4/5, challenge 3/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
 - **[Koi-Koi](#jeu-koi-koi)** : 2 ; fun 4/5, challenge 3/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
-- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 4/5
-- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 4/5, challenge 3/5
-- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 4/5, challenge 2/5
 - **[Mille Bornes](#jeu-mille-bornes)** : 2 à 6 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Nain jaune](#jeu-nain-jaune)** : 3 à 8 (idéal : 4 ou 5) ; fun 4/5, challenge 2/5
-- **[Palace](#jeu-palace)** : 2 à 6 (idéal : 3 à 5) ; fun 4/5, challenge 2/5
-- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 4/5, challenge 2/5
-- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 4/5, challenge 3/5
-- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 4/5, challenge 2/5
-- **[Pitch](#jeu-pitch)** : 2 à 7, chacun pour soi ; idéal à 4 (ou à 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
-- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
-- **[Port Royal](#jeu-port-royal)** : 2 à 5 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
 - **[Rami](#jeu-rami)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
-- **[Rummy 500](#jeu-rummy-500)** : 2 à 8 (idéal : 3 ou 4) ; fun 4/5, challenge 3/5
+- **[Rikiki](#jeu-rikiki)** : 3 à 7 (idéal : 4 à 6, chacun pour soi) ; fun 4/5, challenge 3/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
 - **[Saboteur](#jeu-saboteur)** : 3 à 10 (idéal : 5 à 8) ; fun 4/5, challenge 2/5
-- **[Samba](#jeu-samba)** : 4, en deux équipes de 2 (aussi à 2, 3 ou 6) ; fun 4/5, challenge 3/5
 - **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
 - **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
-- **[Scopone scientifico](#jeu-scopone-scientifico)** : 4, en deux équipes de 2 ; fun 4/5, challenge 5/5
-- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 4/5, challenge 2/5
 - **[Sheng Ji (Tracteur)](#jeu-sheng-ji-tracteur)** : 4, en deux équipes de 2 (variantes de 5 à 7 joueurs) ; fun 4/5, challenge 5/5
-- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
 - **[Skat](#jeu-skat)** : 3 actifs (à 4, le donneur ne joue pas la donne) ; fun 4/5, challenge 5/5
-- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 4/5, challenge 2/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
 - **[Spades](#jeu-spades)** : 4, en deux équipes de 2 (variantes de 2 à 6) ; fun 4/5, challenge 3/5
-- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 4/5, challenge 3/5
-- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 4/5, challenge 5/5
-- **[Sueca](#jeu-sueca)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 4/5, challenge 3/5
-- **[Tarneeb](#jeu-tarneeb)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
-- **[Tarot](#jeu-tarot)** : 3 à 5 (idéal : 4 ; à 5 avec appel du Roi) ; fun 4/5, challenge 5/5
-- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 4/5, challenge 3/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
 - **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
-- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 4/5, challenge 5/5
-- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 4/5, challenge 3/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
 - **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
-- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 4/5, challenge 2/5
-- **[Trix](#jeu-trix)** : 4, chacun pour soi (ou en deux équipes de 2) ; fun 4/5, challenge 4/5
-- **[Tute](#jeu-tute)** : 2 à 4 (à quatre, en équipes) ; fun 4/5, challenge 3/5
-- **[Twenty-Nine](#jeu-twenty-nine)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
-- **[Tysiąc (Mille)](#jeu-tysiac-mille)** : 3 (variante à 4 avec un joueur qui se repose à chaque donne ; formes à 2) ; fun 4/5, challenge 4/5
-- **[Uno](#jeu-uno)** : 2 à 10 (idéal : 4 à 6) ; fun 4/5, challenge 2/5
 - **[Wizard](#jeu-wizard)** : 3 à 6 ; fun 4/5, challenge 3/5
+
+## Faciles à apprendre, riches à creuser (prise en main et challenge 4/5 et plus)
+
+- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
+- **[Schnapsen / Sechsundsechzig](#jeu-schnapsen-sechsundsechzig)** : 2 ; fun 4/5, challenge 5/5
+- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[Araignée](#jeu-araignee)** : 1 ; fun 3/5, challenge 4/5
+- **[Château assiégé](#jeu-chateau-assiege)** : 1 ; fun 2/5, challenge 4/5
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
+- **[Gin Rummy](#jeu-gin-rummy)** : 2 ; fun 4/5, challenge 4/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Les Cités perdues](#jeu-les-cites-perdues)** : 2 ; fun 3/5, challenge 4/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Machiavelli](#jeu-machiavelli)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 4/5
+- **[Quarante Voleurs](#jeu-quarante-voleurs)** : 1 ; fun 2/5, challenge 4/5
+- **[Russian Solitaire](#jeu-russian-solitaire)** : 1 ; fun 2/5, challenge 4/5
+- **[Schotten Totten](#jeu-schotten-totten)** : 2 ; fun 3/5, challenge 4/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
+- **[Whist](#jeu-whist)** : 4, en deux équipes de 2 ; fun 3/5, challenge 4/5
+
+## Les plus faciles à apprendre (prise en main 5/5)
+
+- **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
+- **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
+- **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Yaniv](#jeu-yaniv)** : 2 à 6 (idéal : 4 ou 5) ; fun 5/5, challenge 3/5
+- **[Coucou](#jeu-coucou)** : 3 à 20 (idéal : 6 à 10) ; fun 4/5, challenge 2/5
+- **[Dixit](#jeu-dixit)** : 3 à 6 dans la boîte de base, jusqu'à 12 avec Dixit Odyssey (idéal : 5 ou 6) ; fun 4/5, challenge 2/5
+- **[FreeCell](#jeu-freecell)** : 1 ; fun 4/5, challenge 4/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
+- **[Briscola (et Briscola chiamata)](#jeu-briscola-et-briscola-chiamata)** : 2 ou 4 (Briscola) ; 5 (Briscola chiamata) ; fun 3/5, challenge 2/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Entre-deux](#jeu-entre-deux)** : 3 à 10 (idéal : 4 à 8) ; fun 3/5, challenge 2/5
+- **[Exploding Kittens](#jeu-exploding-kittens)** : 2 à 5 (jusqu'à 10 avec l'édition « Party Pack ») ; fun 3/5, challenge 2/5
+- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
+- **[Huit américain](#jeu-huit-americain)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 2/5
+- **[Klondike](#jeu-klondike)** : 1 ; fun 3/5, challenge 3/5
+- **[Love Letter](#jeu-love-letter)** : 2 à 4 dans l'édition d'origine, 2 à 6 dans l'édition de 2019 (idéal : 4) ; fun 3/5, challenge 3/5
+- **[Patiences à deux](#jeu-patiences-a-deux)** : 2 (jusqu'à 4 avec un jeu par joueur) ; fun 3/5, challenge 2/5
+- **[Pishti](#jeu-pishti)** : 2 à 4 (idéal : 4, en deux équipes de 2) ; fun 3/5, challenge 2/5
+- **[Sept et demi](#jeu-sept-et-demi)** : 2 à 10 (idéal : 4 à 7) ; fun 3/5, challenge 2/5
+- **[Skyjo](#jeu-skyjo)** : 2 à 8 (idéal : 3 à 6) ; fun 3/5, challenge 2/5
+- **[Spar](#jeu-spar)** : 2 à 7 (idéal : 3 ou 4, chacun pour soi) ; fun 3/5, challenge 3/5
+- **[The Game](#jeu-the-game)** : 1 à 5 (idéal : 2 ou 3) ; fun 3/5, challenge 3/5
+- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
+- **[Accordéon](#jeu-accordeon)** : 1 ; fun 2/5, challenge 2/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Baker's Dozen](#jeu-baker-s-dozen)** : 1 ; fun 2/5, challenge 3/5
+- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
+- **[Jeu des sept familles](#jeu-jeu-des-sept-familles)** : 2 à 6 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Memory avec un jeu de cartes](#jeu-memory-avec-un-jeu-de-cartes)** : 1 à 6 (idéal : 2 ou 3) ; fun 2/5, challenge 2/5
+- **[Mendikot](#jeu-mendikot)** : 4, en deux équipes de 2 (aussi 6 ou 8) ; fun 2/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Plus ou moins](#jeu-plus-ou-moins)** : 1 à 8 ; fun 2/5, challenge 1/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
+- **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
+- **[Pêche](#jeu-peche)** : 2 à 6 (idéal : 3 à 5) ; fun 2/5, challenge 2/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[Sept](#jeu-sept)** : 3 à 8 (idéal : 4 à 6) ; fun 2/5, challenge 3/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[Bataille](#jeu-bataille)** : 2 (jouable à 3 ou 4) ; fun 1/5, challenge 0/5
+- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
+
+## Les parties express (rapidité 5/5)
+
+- **[Président](#jeu-president)** : 4 à 7 (idéal : 5 ou 6) ; jouable à 3 ; fun 5/5, challenge 3/5
+- **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
+- **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
+- **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
+- **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[Tiến lên](#jeu-tien-len)** : 2 à 4 (idéal : 4, chacun pour soi) ; fun 4/5, challenge 4/5
+- **[Tonk](#jeu-tonk)** : 2 à 4 (idéal : 3 ou 4) ; fun 4/5, challenge 2/5
+- **[Blackjack](#jeu-blackjack)** : 1 croupier et 1 à 7 joueurs (idéal : 1 croupier et 3 à 5 joueurs) ; fun 3/5, challenge 2/5
+- **[Bourre](#jeu-bourre)** : 2 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 3/5, challenge 2/5
+- **[Daifugō](#jeu-daifugo)** : 3 à 6 (idéal : 4 ou 5) ; fun 3/5, challenge 4/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Tongits](#jeu-tongits)** : 3 exactement ; fun 3/5, challenge 3/5
+- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
+- **[Baccara](#jeu-baccara)** : 1 à 14 joueurs (idéal : 3 à 8) et un banquier ou croupier ; fun 2/5, challenge 1/5
+- **[Canfield](#jeu-canfield)** : 1 ; fun 2/5, challenge 3/5
+- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
+- **[Lansquenet](#jeu-lansquenet)** : 3 à 10 ; fun 2/5, challenge 0/5
+- **[Mau-Mau](#jeu-mau-mau)** : 2 à 5 (idéal : 3 ou 4) ; fun 2/5, challenge 2/5
+- **[Mouche](#jeu-mouche)** : 3 à 7 (idéal : 5 ou 6, chacun pour soi) ; fun 2/5, challenge 2/5
+- **[Napoléon (Nap)](#jeu-napoleon-nap)** : 2 à 6 (idéal : 4 ou 5) ; fun 2/5, challenge 2/5
+- **[Pouilleux](#jeu-pouilleux)** : 3 à 6 (idéal : 4) ; fun 2/5, challenge 1/5
+- **[Pyramide](#jeu-pyramide)** : 1 ; fun 2/5, challenge 2/5
+- **[Red Dog](#jeu-red-dog)** : 1 banquier et 1 à 7 joueurs (idéal : 1 banquier et 3 à 5 joueurs) ; fun 2/5, challenge 1/5
+- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
+- **[Trente-et-quarante](#jeu-trente-et-quarante)** : 1 banquier et autant de pontes qu'on le souhaite (idéal : 1 banquier et 3 à 8 pontes) ; fun 1/5, challenge 0/5
+
+## Les plus animés (rythme 5/5)
+
+- **[6 qui prend !](#jeu-6-qui-prend)** : 2 à 10 (idéal : 5 à 8) ; fun 5/5, challenge 3/5
+- **[Cuillères](#jeu-cuilleres)** : 3 à 13 (idéal : 5 à 8) ; fun 5/5, challenge 1/5
+- **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[7 Wonders](#jeu-7-wonders)** : 3 à 7 (2 avec une variante ; idéal : 4 à 5) ; fun 4/5, challenge 4/5
+- **[Bataille corse](#jeu-bataille-corse)** : 2 à 6 (idéal : 3 ou 4) ; fun 4/5, challenge 1/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Ligretto](#jeu-ligretto)** : 2 à 4 par boîte, jusqu'à 12 en combinant les boîtes ; fun 4/5, challenge 2/5
+- **[Nerts](#jeu-nerts)** : 2 à 6 (idéal : 4) ; fun 4/5, challenge 3/5
+- **[Speed](#jeu-speed)** : 2 ; fun 4/5, challenge 2/5
+- **[Dobble](#jeu-dobble)** : 2 à 8 (idéal : 3 à 5) ; fun 3/5, challenge 1/5
+- **[Sushi Go!](#jeu-sushi-go)** : 2 à 5 (idéal : 4 ou 5) ; fun 3/5, challenge 3/5
+- **[TriPeaks](#jeu-tripeaks)** : 1 ; fun 3/5, challenge 2/5
+- **[Golf (patience)](#jeu-golf-patience)** : 1 (ou plusieurs joueurs chacun avec son jeu, en comparant les scores) ; fun 2/5, challenge 2/5
+- **[Le jeu du 24](#jeu-le-jeu-du-24)** : 1 à 6 (idéal : 2 à 4) ; fun 2/5, challenge 4/5
+- **[Slapjack](#jeu-slapjack)** : 2 à 8 ; fun 2/5, challenge 1/5
+- **[Snap](#jeu-snap)** : 2 à 6 ; fun 2/5, challenge 1/5
+- **[L'Horloge](#jeu-l-horloge)** : 1 ; fun 1/5, challenge 0/5
+
+## Les plus interactifs (interaction 5/5)
+
+- **[Codenames](#jeu-codenames)** : 4 à 8 et plus, en deux équipes (2 à 3 joueurs avec une variante ; idéal : 6 à 8) ; fun 5/5, challenge 4/5
+- **[Doppelkopf](#jeu-doppelkopf)** : 4 (à 5, le donneur ne joue pas) ; fun 5/5, challenge 4/5
+- **[Kems](#jeu-kems)** : 4, 6 ou 8, en équipes de 2 (idéal : 4 ou 6) ; fun 5/5, challenge 3/5
+- **[Menteur](#jeu-menteur)** : 3 à 10 (idéal : 4 à 6) ; deux jeux mélangés au-delà de 6 ; fun 5/5, challenge 3/5
+- **[Texas Hold'em](#jeu-texas-hold-em)** : 2 à 10 (idéal : 6 à 9) ; fun 5/5, challenge 5/5
+- **[The Crew](#jeu-the-crew)** : 2 à 5 (idéal : 4) ; fun 5/5, challenge 4/5
+- **[Tichu](#jeu-tichu)** : 4, en deux équipes de 2 (partenaires face à face) ; fun 5/5, challenge 5/5
+- **[Time's Up!](#jeu-time-s-up)** : 4 à 12 (idéal : 6 à 8, en équipes de deux) ; fun 5/5, challenge 2/5
+- **[Truco](#jeu-truco)** : 2, 4 ou 6 (en deux équipes) ; fun 5/5, challenge 4/5
+- **[Aluette](#jeu-aluette)** : 4, en deux équipes de 2 ; fun 4/5, challenge 3/5
+- **[Assassin](#jeu-assassin)** : 6 à 20 (idéal : 8 à 12) ; fun 4/5, challenge 2/5
+- **[Belote coinchée](#jeu-belote-coinchee)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 4/5, challenge 4/5
+- **[Bid Whist](#jeu-bid-whist)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Bridge](#jeu-bridge)** : 4, en deux équipes de 2 (Nord-Sud contre Est-Ouest) ; variantes à 2 et 3 ; fun 4/5, challenge 5/5
+- **[Citadelles](#jeu-citadelles)** : 2 à 7 dans l'édition d'origine, 2 à 8 dans les éditions récentes (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Coup](#jeu-coup)** : 2 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Dealer's Choice](#jeu-dealer-s-choice)** : 4 à 8 (idéal : 6) ; fun 4/5, challenge 2/5
+- **[Dou Dizhu](#jeu-dou-dizhu)** : 3 (des variantes existent à 4) ; fun 4/5, challenge 4/5
+- **[Durak](#jeu-durak)** : 2 à 6 (idéal : 3 ou 4, ou 4 en deux équipes) ; fun 4/5, challenge 4/5
+- **[Jungle Speed](#jeu-jungle-speed)** : 2 à 8, davantage avec deux boîtes (idéal : 4 à 6) ; fun 4/5, challenge 1/5
+- **[Liar's Poker](#jeu-liar-s-poker)** : 3 à 8 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[Mus](#jeu-mus)** : 4, en deux équipes de 2 ; fun 4/5, challenge 4/5
+- **[Omaha](#jeu-omaha)** : 2 à 10 (idéal : 6 à 9) ; fun 4/5, challenge 4/5
+- **[Ronda](#jeu-ronda)** : 2 à 4 (idéal : 2, ou 4 en deux équipes de 2) ; fun 4/5, challenge 3/5
+- **[Schafkopf / Sheepshead](#jeu-schafkopf-sheepshead)** : 4 (Schafkopf) ; 5 (Sheepshead, de 3 à 8 possibles) ; fun 4/5, challenge 4/5
+- **[Skull](#jeu-skull)** : 3 à 6 (idéal : 4 à 6) ; fun 4/5, challenge 4/5
+- **[The Mind](#jeu-the-mind)** : 2 à 4 (idéal : 3) ; fun 4/5, challenge 3/5
+- **[Bang!](#jeu-bang)** : 4 à 7 (jusqu'à 8 avec extension ; idéal : 6 ou 7) ; fun 3/5, challenge 3/5
+- **[Brag](#jeu-brag)** : 3 à 10 (idéal : 5 à 7) ; fun 3/5, challenge 3/5
+- **[Gops](#jeu-gops)** : 2 (variantes de 3 à 7) ; fun 3/5, challenge 5/5
+- **[Guandan](#jeu-guandan)** : 4, en deux équipes de 2 ; fun 3/5, challenge 5/5
+- **[Hanabi](#jeu-hanabi)** : 2 à 5 (idéal : 3 ou 4) ; fun 3/5, challenge 5/5
+- **[Manille](#jeu-manille)** : 4, en deux équipes de 2 (variantes à 2, 3 et 6) ; fun 3/5, challenge 3/5
+- **[Pineapple](#jeu-pineapple)** : 2 à 9 (idéal : 5 à 8) ; fun 3/5, challenge 3/5
+- **[Poker fermé à 5 cartes](#jeu-poker-ferme-a-5-cartes)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Short Deck](#jeu-short-deck)** : 2 à 6 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Stud à 7 cartes](#jeu-stud-a-7-cartes)** : 2 à 8 (idéal : 5 à 7) ; fun 3/5, challenge 5/5
+- **[Teen Patti](#jeu-teen-patti)** : 3 à 7 (idéal : 4 à 6) ; fun 3/5, challenge 3/5
+- **[Thunee](#jeu-thunee)** : 4, en deux équipes de 2 (variantes à 2 et à 6) ; fun 3/5, challenge 5/5
+- **[Bouillotte](#jeu-bouillotte)** : 4 ou 5 (idéal : 4) ; fun 2/5, challenge 3/5
+- **[Tressette](#jeu-tressette)** : 4, en deux équipes de 2 (variantes à 2 et 3) ; fun 2/5, challenge 4/5
 
 ## Pour jouer avec des enfants (dès 8 ans ou moins)
 

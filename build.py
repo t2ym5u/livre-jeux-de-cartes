@@ -16,7 +16,8 @@ DIST = os.path.join(ROOT, "dist")
 OUT = os.path.join(DIST, "Le-grand-livre-des-jeux-de-cartes.epub")
 OUT_MD = os.path.join(DIST, "Le-grand-livre-des-jeux-de-cartes.md")
 ASSETS = os.path.join(ROOT, "assets")
-FIELD = re.compile(r"^- \*\*(Joueurs|Fun|Challenge|Âge conseillé|Diffusion) ?:\*\* *(.*)")
+FIELD = re.compile(r"^- \*\*(Joueurs|Fun|Challenge|Prise en main|Rapidité|Rythme|Interaction|Âge conseillé|Diffusion)"
+                   r" ?:\*\* *(.*)")
 
 
 def slug(name):
@@ -100,6 +101,22 @@ def index_md(games):
     out += ["## Les jeux les plus amusants (fun 4/5 et plus)", ""]
     sel = [g for g in games if (score(g.get("Fun")) or 0) >= 4]
     out += [line(g) for g in sorted(sel, key=lambda g: (-score(g["Fun"]), by_name(g)))] + [""]
+
+    def top(title, key, cond):
+        sel = sorted((g for g in games if cond(g)), key=lambda g: (-(score(g.get(key)) or 0), by_name(g)))
+        return [f"## {title}", ""] + [line(g) for g in sel] + [""]
+
+    out += top("Faciles à apprendre, riches à creuser (prise en main et challenge 4/5 et plus)",
+               "Challenge", lambda g: (score(g.get("Prise en main")) or 0) >= 4
+               and (score(g["Challenge"]) or 0) >= 4)
+    out += top("Les plus faciles à apprendre (prise en main 5/5)", "Fun",
+               lambda g: (score(g.get("Prise en main")) or 0) >= 5)
+    out += top("Les parties express (rapidité 5/5)", "Fun",
+               lambda g: (score(g.get("Rapidité")) or 0) >= 5)
+    out += top("Les plus animés (rythme 5/5)", "Fun",
+               lambda g: (score(g.get("Rythme")) or 0) >= 5)
+    out += top("Les plus interactifs (interaction 5/5)", "Fun",
+               lambda g: (score(g.get("Interaction")) or 0) >= 5)
     out += ["## Pour jouer avec des enfants (dès 8 ans ou moins)", ""]
     sel = [g for g in games if (age(g.get("Âge conseillé")) or 99) <= 8]
     out += [f"- **{link(g)}** : {g['Âge conseillé']} ; {g['Joueurs']}"

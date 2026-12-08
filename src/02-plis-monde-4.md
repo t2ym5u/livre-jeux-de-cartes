@@ -11,6 +11,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — le jeu des bistrots suisses, les annonces animent la table
 - **Challenge :** 4/5 — choix de l'atout, comptage, coordination avec le partenaire
+- **Prise en main :** 3/5 — ordre des cartes particulier et choix entre trois modes
+- **Rapidité :** 2/5 — la course aux 1 000 points prend une bonne heure
+- **Rythme :** 3/5 — plis rapides, réflexion au moment de choisir le mode
+- **Interaction :** 4/5 — jeu d'équipe, le partenaire peut se voir confier l'atout
 
 ### En bref
 
@@ -91,8 +95,12 @@ Un jeu d'équipe vif, convivial, au vocabulaire savoureux. La liberté de couper
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu aux Pays-Bas ; régional en Flandre
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — jeu de café par excellence, « roem » qui fait rire ou râler
+- **Fun :** 3/5 — jeu de café typique, le « roem » fait rire ou râler
 - **Challenge :** 4/5 — obligations strictes, gestion du risque du « nat »
+- **Prise en main :** 3/5 — obligations de couper et de surcouper à retenir
+- **Rapidité :** 2/5 — seize donnes avec décompte du roem à chaque pli
+- **Rythme :** 3/5 — plis vifs, réflexion au choix de l'atout
+- **Interaction :** 4/5 — jeu d'équipe sous la menace permanente du nat
 
 ### En bref
 
@@ -172,8 +180,12 @@ Un excellent jeu de quatre, familier aux amateurs de Belote mais avec ses propre
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu au Portugal ; répandu au Brésil, au Cap-Vert, en Angola
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — simple, rapide, propice aux échanges vifs entre partenaires
+- **Fun :** 3/5 — simple et rapide, propice aux échanges entre partenaires
 - **Challenge :** 3/5 — mémoire des cartes, sans enchères
+- **Prise en main :** 4/5 — sans enchères, seul l'ordre des cartes surprend
+- **Rapidité :** 3/5 — quelques donnes de dix plis suffisent
+- **Rythme :** 4/5 — aucune enchère, on enchaîne directement les plis
+- **Interaction :** 4/5 — coopération avec le partenaire pour capturer les points
 
 ### En bref
 
@@ -255,8 +267,12 @@ Un jeu simple, rapide, qui laisse assez de place à la mémoire et à l'entente 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu en Italie ; répandu en Espagne et dans les diasporas italiennes
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion (Briscola à deux)
-- **Fun :** 4/5 — rapide, bavard, avec des signes entre partenaires à quatre
+- **Fun :** 3/5 — léger et bavard, bien plus relevé dans la chiamata à cinq
 - **Challenge :** 2/5 à deux ; 4/5 pour la chiamata, avec son partenaire caché
+- **Prise en main :** 5/5 — trois cartes en main, aucune obligation de fournir
+- **Rapidité :** 4/5 — une donne se boucle vite, revanche immédiate
+- **Rythme :** 4/5 — trois cartes en main, décisions quasi instantanées
+- **Interaction :** 4/5 — signes entre partenaires, partenaire caché dans la chiamata
 
 ### En bref
 
@@ -341,8 +357,12 @@ On compte les points des plis : 61 pour gagner, 60 à 60 donne nulle. La partie 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu en Italie (surtout le Sud et le Nord-Est), en Dalmatie et en Istrie
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — moins exubérant que la Briscola, plus concentré
+- **Fun :** 2/5 — concentré et peu exubérant, réservé aux amateurs de comptage
 - **Challenge :** 4/5 — sans atout, tout repose sur le comptage et les signaux autorisés
+- **Prise en main :** 3/5 — valeurs des cartes et signaux autorisés à apprendre
+- **Rapidité :** 3/5 — plusieurs donnes pour atteindre le score convenu
+- **Rythme :** 3/5 — plis réguliers, pauses pour compter les cartes tombées
+- **Interaction :** 5/5 — signaux codifiés échangés avec le partenaire à chaque pli
 
 ### En bref
 
@@ -417,8 +437,12 @@ Un jeu élégant et exigeant, qui récompense la mémoire et la coopération. Le
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Très répandu en Espagne ; répandu en Amérique latine
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les annonces de Roi et Cavalier font sensation
+- **Fun :** 3/5 — les annonces de Roi et Cavalier font sensation
 - **Challenge :** 3/5 — deux phases de jeu aux règles très différentes
+- **Prise en main :** 3/5 — deux phases de jeu aux règles bien différentes
+- **Rapidité :** 3/5 — quelques donnes avec annonces suffisent à conclure
+- **Rythme :** 3/5 — pioche rapide, puis phase finale plus réfléchie
+- **Interaction :** 4/5 — lutte pour les plis et cantes qui menacent l'adversaire
 
 ### En bref
 
@@ -496,8 +520,12 @@ Un jeu populaire, bavard, où les cantes et la menace d'un Tute donnent du relie
 - **Âge conseillé :** dès 14 ans
 - **Diffusion :** Niche (encore organisé en club au Danemark ; formes cousines en Espagne et en Amérique du Sud)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 3/5 — beaucoup de saveur et de mots étranges, mais il faut entrer dans sa logique
+- **Fun :** 2/5 — beaucoup de saveur, mais une logique ancienne à apprivoiser
 - **Challenge :** 4/5 — enchères, échange et jeu à un contre deux demandent un vrai jugement
+- **Prise en main :** 2/5 — ordre des cartes contre-intuitif et vocabulaire espagnol
+- **Rapidité :** 2/5 — on joue un nombre de tours convenu à l'avance
+- **Rythme :** 3/5 — donnes courtes, mais enchère et écart demandent réflexion
+- **Interaction :** 4/5 — l'hombre seul contre deux défenseurs alliés
 
 ### En bref
 Trois joueurs, quarante cartes, et un ordre des atouts qui défie la logique ordinaire : l'as de pique est toujours le plus fort atout, l'as de trèfle toujours le troisième, et entre eux se glisse la carte la plus faible de la couleur d'atout. Celui qui remporte les enchères, « l'Hombre » (l'homme), joue seul contre les deux autres et doit faire plus de plis que chacun d'eux. C'est le grand-père de presque tous les jeux à enchères européens.

@@ -20,8 +20,12 @@ Pour choisir, retenez ceci : si vous voulez un jeu détendu, prenez Klondike ou 
 - **Diffusion :** Très répandu, sans doute la patience la plus jouée au monde
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion en pioche 1 ; davantage de réflexion en pioche 3
 - **Taux de réussite :** selon les études par ordinateur, environ 80 % des donnes (82 % selon le calcul le plus cité) sont gagnables avec une connaissance parfaite des cartes ; un joueur attentif en gagne environ 30 à 40 % en pioche 1 et 10 à 20 % en pioche 3
-- **Fun :** 4/5 — le plaisir simple de voir les colonnes se dégager, et des parties courtes qu'on enchaîne
+- **Fun :** 3/5 — le plaisir simple de dégager les colonnes, en parties qu'on enchaîne
 - **Challenge :** 3/5 — plus de décisions qu'il n'y paraît, surtout en pioche 3, mais beaucoup de donnes sont perdues d'avance
+- **Prise en main :** 5/5 — la patience que presque tout le monde connaît déjà
+- **Rapidité :** 4/5 — une donne se boucle vite, gagnée ou bloquée
+- **Rythme :** 4/5 — on enchaîne les coups, les blocages arrivent vite
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -117,6 +121,10 @@ Klondike est la patience des pauses et des soirées calmes, idéale pour commenc
 - **Taux de réussite :** presque 100 % des donnes sont gagnables (sur les 32 000 donnes numérotées de Windows, une seule est réputée impossible, la n° 11982) ; un joueur régulier gagne 80 à 95 % de ses parties, un expert presque toutes
 - **Fun :** 4/5 — la satisfaction de résoudre un vrai problème, sans jamais accuser la malchance
 - **Challenge :** 4/5 — certaines donnes demandent de planifier quinze coups à l'avance
+- **Prise en main :** 5/5 — quatre cases libres et descente alternée, rien de plus
+- **Rapidité :** 4/5 — une donne se résout le temps d'une pause
+- **Rythme :** 3/5 — on planifie plusieurs coups avant de bouger une carte
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 

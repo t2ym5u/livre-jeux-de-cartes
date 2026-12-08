@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu aux États-Unis, surtout dans le Midwest et en Nouvelle-Angleterre ; rare en France
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — donnes très courtes, enchères vives, retournements de score
+- **Fun :** 3/5 — donnes très courtes, enchères vives, retournements de score
 - **Challenge :** 3/5 — peu de cartes, mais savoir chasser le valet et le point de « jeu » demande du flair
+- **Prise en main :** 4/5 — quatre points à viser et une enchère simple
+- **Rapidité :** 4/5 — donnes éclair jusqu'à sept ou onze points
+- **Rythme :** 4/5 — six cartes, enchère en un tour, aucune attente
+- **Interaction :** 4/5 — chacun tente de saboter le contrat du preneur
 
 ### En bref
 Six cartes chacun et quatre points à se disputer à chaque donne : le plus haut atout, le plus bas, le valet d'atout et le « jeu ». Le meilleur enchérisseur annonce combien de ces points il prendra, puis joue la première carte, dont la couleur devient l'atout. S'il échoue, il recule de la valeur de son enchère. Un jeu de café rapide, nerveux et très américain.
@@ -87,8 +91,12 @@ Le Pitch est un jeu de comptoir dans le meilleur sens du terme : on l'apprend en
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu aux États-Unis, surtout dans la communauté afro-américaine et dans l'armée ; rare ailleurs
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — un jeu de tablée, bavard et passionné, où chaque enchère se défend avec panache
+- **Fun :** 4/5 — jeu de tablée bavard, chaque enchère se défend avec panache
 - **Challenge :** 4/5 — choisir entre atout, sans-atout, « uptown » et « downtown » demande une vraie lecture de sa main
+- **Prise en main :** 3/5 — enchères uptown, downtown et sans-atout à assimiler
+- **Rapidité :** 3/5 — quelques donnes suffisent pour atteindre sept points
+- **Rythme :** 3/5 — enchère réfléchie, puis plis menés bon train
+- **Interaction :** 5/5 — partenaires solidaires et chambrage permanent entre équipes
 
 ### En bref
 Le [[Whist]] avec des enchères, un talon de six cartes, deux jokers et une invention géniale : on peut jouer **uptown**, où les cartes hautes gagnent, ou **downtown**, où ce sont les basses. Une même main peut donc être excellente ou catastrophique selon le sens choisi. On joue en équipes, en 7 points, et une équipe qui chute recule.
@@ -171,8 +179,12 @@ Le Bid Whist est un grand jeu de partenaires, plus riche que le [[Spades]] et be
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Pologne, en Russie, en Ukraine, en Biélorussie et dans les pays voisins ; quasi inconnu en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — enchères qui montent vite, atout qui change en cours de donne, suspense de la fin de partie
+- **Fun :** 3/5 — atout qui change en pleine donne, mais fin de partie qui traîne
 - **Challenge :** 4/5 — évaluer sa main avant de voir le talon et compter les points demande de l'expérience
+- **Prise en main :** 3/5 — mariages, talon et seuils de fin de partie à retenir
+- **Rapidité :** 2/5 — la course aux 1 000 points piétine souvent près du but
+- **Rythme :** 3/5 — enchères vives, puis comptage des points à chaque donne
+- **Interaction :** 4/5 — enchères disputées et défense à deux contre le preneur
 
 ### En bref
 Trois joueurs, vingt-quatre cartes, et une course à 1 000 points. Celui qui remporte l'enchère prend un petit talon, puis doit ramasser au moins les points annoncés. Sa particularité : il n'y a pas d'atout au départ. C'est l'annonce d'un mariage (roi et dame de même couleur) qui fait de sa couleur l'atout, et un mariage suivant peut le changer de nouveau.
@@ -259,8 +271,12 @@ Le Tysiąc est le jeu idéal pour trois joueurs qui aiment les jeux à mariages 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Turquie ; régional dans les diasporas turques
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — tout le monde se ligue contre le preneur, chaque donne est un petit duel
+- **Fun :** 3/5 — tous ligués contre le preneur, chaque donne est un petit duel
 - **Challenge :** 3/5 — les obligations de jeu réduisent les choix, mais l'enchère et le compte des cartes font la différence
+- **Prise en main :** 4/5 — obligations de monter et de couper vite assimilées
+- **Rapidité :** 2/5 — de nombreuses donnes de treize plis
+- **Rythme :** 4/5 — obligations qui réduisent les choix, plis vite joués
+- **Interaction :** 4/5 — trois joueurs s'unissent pour faire couler le preneur
 
 ### En bref
 
@@ -339,8 +355,12 @@ Le Batak est un excellent jeu à quatre pour qui aime les enchères franches : u
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Levant (Liban, Syrie, Palestine, Jordanie) et dans les diasporas arabes ; régional ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — enchères nerveuses, parties courtes, chambrage garanti entre équipes
+- **Fun :** 3/5 — enchères nerveuses, chambrage garanti entre équipes
 - **Challenge :** 3/5 — plus simple que le bridge, mais l'enchère juste et le jeu en équipe demandent du métier
+- **Prise en main :** 4/5 — un vrai jeu d'équipe sans aucune convention
+- **Rapidité :** 3/5 — quelques donnes jusqu'au score cible
+- **Rythme :** 4/5 — enchère en un seul tour, plis enchaînés
+- **Interaction :** 4/5 — jeu d'équipe autour du contrat du preneur
 
 ### En bref
 
@@ -423,8 +443,12 @@ Le Tarneeb est le compagnon idéal de quatre joueurs qui veulent un vrai jeu d'�
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Levant (Liban, Syrie, Jordanie, Palestine), en Irak et dans le Golfe
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — cinq jeux en un, et la réussite finale renverse souvent les scores
+- **Fun :** 3/5 — cinq jeux en un, et la réussite finale renverse souvent les scores
 - **Challenge :** 4/5 — chaque contrat a sa technique, et l'ordre dans lequel on les choisit compte
+- **Prise en main :** 3/5 — cinq contrats aux règles et techniques distinctes
+- **Rapidité :** 1/5 — vingt donnes pour boucler le cycle complet des contrats
+- **Rythme :** 3/5 — contrats variés, réussite finale qui relance le jeu
+- **Interaction :** 4/5 — chacun refile pénalités et cartes dangereuses aux voisins
 
 ### En bref
 
@@ -504,8 +528,12 @@ Le Trix plaira à ceux qui aiment le Barbu mais le trouvent long : plus court, s
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (ouest de l'Inde : Maharashtra, Gujarat)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — tout tourne autour de quatre cartes, et l'atout caché ménage des surprises
+- **Fun :** 2/5 — simple et chaleureux, mais vite limité pour les joueurs aguerris
 - **Challenge :** 2/5 — règles simples, peu de choix à chaque pli
+- **Prise en main :** 5/5 — capture des dix, règles expliquées en deux minutes
+- **Rapidité :** 3/5 — quelques donnes jusqu'au mendikot ou au score
+- **Rythme :** 4/5 — peu de choix à chaque pli, on joue vite
+- **Interaction :** 4/5 — jeu d'équipe pour ravir les dix aux adversaires
 
 ### En bref
 
@@ -572,8 +600,12 @@ Un jeu d'équipe simple et chaleureux, idéal pour initier des enfants aux plis 
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (communauté indienne d'Afrique du Sud, surtout au KwaZulu-Natal et à Durban ; diaspora au Canada, aux États-Unis, en Australie)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — annonces lancées en pleine partie, accusations, défis : la table ne reste jamais silencieuse
+- **Fun :** 3/5 — table bruyante et vivante, mais règles et pénalités pointilleuses
 - **Challenge :** 5/5 — enchères, comptage serré des points, annonces au bon moment et arbitrage pointilleux
+- **Prise en main :** 2/5 — vocabulaire, annonces et pénalités à apprendre avec des initiés
+- **Rapidité :** 2/5 — douze balls à remporter, avec litiges éventuels
+- **Rythme :** 3/5 — plis courts, mais réclamations et arbitrages interrompent le jeu
+- **Interaction :** 5/5 — annonces, accusations et défis lancés entre équipes
 
 ### En bref
 
@@ -698,8 +730,12 @@ Le Thunee est un jeu d'équipe riche et bruyant, pour des joueurs qui connaissen
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (très répandu au Ghana ; jeux voisins dans toute l'Afrique de l'Ouest)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 4/5 — des donnes éclair et un dernier pli qui se joue comme un duel
+- **Fun :** 3/5 — donnes éclair et dernier pli joué comme un duel
 - **Challenge :** 3/5 — tout se joue sur la préparation des deux derniers plis, plus subtile qu'il n'y paraît
+- **Prise en main :** 5/5 — une règle en trois phrases, il suffit de fournir
+- **Rapidité :** 4/5 — donnes de deux minutes, partie aux points vite bouclée
+- **Rythme :** 4/5 — cinq cartes en main, décisions quasi instantanées
+- **Interaction :** 3/5 — seul le dernier pli compte, peu d'influence avant
 
 ### En bref
 

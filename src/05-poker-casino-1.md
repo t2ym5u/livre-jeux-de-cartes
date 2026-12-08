@@ -66,6 +66,10 @@ Si les cinq cartes sont de même rang des deux côtés, il y a **égalité** et 
 - **Hasard / réflexion :** sur une main, 70 % hasard ; sur une soirée, 30 % hasard, 70 % réflexion
 - **Fun :** 5/5 — tension, bluff, retournements de dernière carte
 - **Challenge :** 5/5 — simple à apprendre, une vie entière pour le maîtriser
+- **Prise en main :** 4/5 — la hiérarchie des mains et les enchères à assimiler d'abord
+- **Rapidité :** 1/5 — un tournoi entre amis occupe toute la soirée
+- **Rythme :** 3/5 — beaucoup de mains couchées, mais chaque coup se suit
+- **Interaction :** 5/5 — bluff, lecture des adversaires et duels de mises
 
 ### En bref
 

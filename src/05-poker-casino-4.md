@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (jeu historique, disparu des casinos)
 - **Hasard / réflexion :** 95 % hasard, 5 % réflexion
-- **Fun :** 3/5 — tension à chaque paire de cartes, ambiance de saloon
+- **Fun :** 2/5 — une curiosité de saloon, vite répétitive faute de choix
 - **Challenge :** 1/5 — à part le dernier tour, aucune décision qui compte
+- **Prise en main :** 4/5 — le tableau des mises et le coppering à comprendre
+- **Rapidité :** 4/5 — un paquet complet se joue d'une traite
+- **Rythme :** 4/5 — les paires se retournent sans attendre
+- **Interaction :** 1/5 — chaque ponte joue contre la banque, pas contre les autres
 
 ### En bref
 
@@ -73,8 +77,12 @@ Une curiosité historique savoureuse, idéale pour une soirée à thème « west
 - **Âge conseillé :** dès 10 ans (avec des jetons sans valeur)
 - **Diffusion :** Niche (historique)
 - **Hasard / réflexion :** 95 % hasard, 5 % décision (mises, garder ou passer la banque)
-- **Fun :** 3/5 — suspense pur à chaque carte retournée, pour quelques tours
+- **Fun :** 2/5 — suspense pur, plaisant le temps de quelques coups
 - **Challenge :** 0/5 — aucune décision ne change les chances
+- **Prise en main :** 5/5 — on mise, on retourne les cartes, c'est tout
+- **Rapidité :** 5/5 — coups très courts, on s'arrête quand on veut
+- **Rythme :** 4/5 — les cartes tombent une à une sans délibération
+- **Interaction :** 2/5 — la banque tourne, mais personne ne gêne personne
 
 ### En bref
 Le banquier retourne deux cartes : une pour lui, une pour les joueurs. Puis il retourne les cartes du paquet une à une : si le rang de la carte des joueurs sort le premier, la banque paie ; si c'est le rang de sa propre carte, elle encaisse. Rien à calculer, tout à espérer : c'est la pure mécanique du jeu de hasard, qui fit la fortune et la ruine de bien des courtisans.
@@ -137,8 +145,12 @@ Le Lansquenet ne vaut pas par sa profondeur, qui est nulle, mais par ce qu'il ra
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (encore proposé dans quelques casinos français et monégasques)
 - **Hasard / réflexion :** 100 % hasard
-- **Fun :** 3/5 — rituel élégant, suspense de la ligne qui s'allonge
+- **Fun :** 1/5 — cérémonieux et sans décision, ennuyeux hors d'un vrai casino
 - **Challenge :** 0/5 — aucune décision une fois la mise posée
+- **Prise en main :** 4/5 — le décompte des deux lignes demande un peu d'attention
+- **Rapidité :** 5/5 — un coup se règle aussitôt, arrêt libre
+- **Rythme :** 4/5 — les lignes se tirent sans aucune décision à attendre
+- **Interaction :** 1/5 — chacun mise contre la banque, aucun échange entre pontes
 
 ### En bref
 
@@ -197,8 +209,12 @@ Un jeu de pur hasard, mais d'une élégance désuète qui plaît dans une soiré
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Régional (Italie et Espagne, où il se joue en famille à Noël)
 - **Hasard / réflexion :** 75 % hasard, 25 % réflexion
-- **Fun :** 4/5 — rapide, festif, tout le monde participe
+- **Fun :** 3/5 — festif et rapide, mais la décision unique tourne vite en rond
 - **Challenge :** 2/5 — une seule décision, mais elle se discute
+- **Prise en main :** 5/5 — tirer ou s'arrêter avant de dépasser sept et demi
+- **Rapidité :** 3/5 — il faut laisser la banque faire le tour
+- **Rythme :** 4/5 — une seule décision par joueur à chaque coup
+- **Interaction :** 3/5 — le banquier affronte chaque joueur, la table commente
 
 ### En bref
 
@@ -270,8 +286,12 @@ Le jeu de mise familial par excellence : on l'explique en une minute aux enfants
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu (dans les familles et les soirées, surtout en Amérique du Nord)
 - **Hasard / réflexion :** 85 % hasard, 15 % réflexion
-- **Fun :** 4/5 — le moment où l'on mise le pot entier est électrique
+- **Fun :** 3/5 — le pot entier misé est électrique, le reste du temps on attend
 - **Challenge :** 2/5 — une seule décision : combien miser
+- **Prise en main :** 5/5 — deux cartes, une mise, la troisième tombe
+- **Rapidité :** 3/5 — on joue jusqu'à ce que le pot soit vidé
+- **Rythme :** 4/5 — un tour se règle d'une décision et d'une carte
+- **Interaction :** 2/5 — un pot commun, mais chacun joue seul contre les cartes
 
 ### En bref
 
@@ -337,8 +357,12 @@ Le jeu idéal pour initier des enfants aux mises et aux probabilités : on voit 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (quelques casinos américains et sites en ligne)
 - **Hasard / réflexion :** 90 % hasard, 10 % réflexion
-- **Fun :** 3/5 — tension simple, paiements variés
+- **Fun :** 2/5 — tension simple qui s'émousse vite sans vraie décision
 - **Challenge :** 1/5 — une seule décision, facile à calculer
+- **Prise en main :** 5/5 — on mise, on relance ou non, on retourne
+- **Rapidité :** 5/5 — des coups très courts, arrêt à tout moment
+- **Rythme :** 4/5 — une seule décision par coup, vite prise
+- **Interaction :** 1/5 — chaque joueur affronte la banque, isolé des autres
 
 ### En bref
 
@@ -396,8 +420,12 @@ Un petit jeu rapide, plus cadré que l'Entre-deux. Il apprend le lien entre risq
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (version billets dans le monde financier américain) ; version cartes : Niche
 - **Hasard / réflexion :** 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — annonces de plus en plus folles, et l'instant du « menteur ! »
+- **Fun :** 4/5 — annonces folles et « menteur ! » libérateur, pour amateurs de bluff
 - **Challenge :** 4/5 — estimer, déduire, bluffer : beaucoup de finesse
+- **Prise en main :** 4/5 — des annonces à surenchérir sur les numéros des billets
+- **Rapidité :** 3/5 — quelques manches de surenchères suffisent à une partie
+- **Rythme :** 4/5 — les annonces tournent vite, avec de courtes hésitations
+- **Interaction :** 5/5 — surenchères, bluffs et contestations directes
 
 ### En bref
 

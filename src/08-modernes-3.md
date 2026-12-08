@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** presque aucun hasard, tout est bluff et psychologie
-- **Fun :** 5/5 — des regards en coin, des enchères folles, des retournements épiques
+- **Fun :** 4/5 — regards en coin, enchères folles et retournements épiques
 - **Challenge :** 4/5 — règles d'une simplicité absolue, profondeur psychologique réelle
+- **Prise en main :** 5/5 — roses, crâne et enchère : rien de plus
+- **Rapidité :** 3/5 — deux paris réussis, souvent après bien des manches
+- **Rythme :** 4/5 — poser ou monter l'enchère, sans calcul à faire
+- **Interaction :** 5/5 — bluff pur, chaque pari se joue contre la table
 
 ### En bref
 Chaque joueur empile des disques face cachée : des roses, et peut-être son unique crâne. Puis on parie sur le nombre de roses que l'on peut retourner sans tomber sur un crâne. Une sorte de poker sans cartes ni hasard, ramené à son essence.
@@ -70,6 +74,10 @@ Le meilleur jeu de bluff pour un groupe qui aime se regarder dans les yeux. Il s
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion et déduction sociale
 - **Fun :** 4/5 — soupçons, accusations, galeries sabotées au dernier moment
 - **Challenge :** 2/5 — on déduit qui ment, mais la main de cartes limite beaucoup
+- **Prise en main :** 4/5 — chemins, outils cassés et rôles cachés à présenter
+- **Rapidité :** 3/5 — trois manches, avec le partage de l'or
+- **Rythme :** 4/5 — une carte posée ou défaussée, puis on passe
+- **Interaction :** 4/5 — rôles cachés et outils cassés entre mineurs suspects
 
 ### En bref
 Des nains creusent une galerie vers un trésor caché. Mais certains d'entre eux sont des saboteurs qui veulent faire échouer l'expédition sans se faire repérer. On pose des cartes de tunnel, on casse les outils des suspects, on ment.
@@ -139,8 +147,12 @@ Très bon jeu de groupe familial, accessible aux enfants dès 8 ans. Le rôle de
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion et déduction
-- **Fun :** 4/5 — fusillades, alliances supposées, révélations dramatiques
+- **Fun :** 3/5 — fusillades et rôles cachés, mais les éliminés attendent la fin
 - **Challenge :** 3/5 — démasquer les rôles demande de l'attention, mais la pioche pèse lourd
+- **Prise en main :** 3/5 — rôles, portée, personnages et pouvoirs à assimiler
+- **Rapidité :** 2/5 — partie longue, surtout à sept joueurs
+- **Rythme :** 3/5 — tours rapides, mais les éliminés patientent longtemps
+- **Interaction :** 5/5 — on tire sur les autres et on devine leurs rôles
 
 ### En bref
 Un western à cartes : le Shérif, connu de tous, affronte des Hors-la-loi cachés, aidé par des Adjoints tout aussi cachés, tandis qu'un Renégat solitaire joue pour lui seul. On tire, on esquive, on boit une bière et on soupçonne tout le monde.
@@ -221,6 +233,10 @@ Un excellent jeu pour un groupe de six ou sept qui aime le théâtre et les accu
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 4/5 — le moment où l'Assassin nomme sa victime est délicieux
 - **Challenge :** 4/5 — lecture des intentions et choix des personnages très riches
+- **Prise en main :** 3/5 — huit personnages aux pouvoirs à retenir, ordre d'appel
+- **Rapidité :** 2/5 — partie longue jusqu'au huitième quartier
+- **Rythme :** 3/5 — choix des rôles réfléchi, puis tours vite joués
+- **Interaction :** 5/5 — assassiner, voler et deviner les rôles des autres
 
 ### En bref
 Chaque tour, les joueurs choisissent en secret un personnage parmi huit, chacun avec un pouvoir : l'Assassin, le Voleur, le Roi, l'Architecte… Puis ils construisent les quartiers de leur cité. Tout l'art est de deviner qui a pris quoi.
@@ -300,8 +316,12 @@ Un classique incontournable pour un groupe de quatre à six joueurs qui aime le 
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 4/5 — tension à chaque pioche, humour absurde
+- **Fun :** 3/5 — tension à chaque pioche et humour absurde, vite répétitif
 - **Challenge :** 2/5 — quelques décisions, mais la pioche décide
+- **Prise en main :** 5/5 — piocher sans exploser, cartes d'action illustrées et lisibles
+- **Rapidité :** 4/5 — élimination rapide, on enchaîne les parties
+- **Rythme :** 4/5 — jouer ou piocher, les tours défilent
+- **Interaction :** 4/5 — attaques, faveurs et « Nope » visent les autres
 
 ### En bref
 La pioche contient des chatons explosifs ; celui qui en tire un sans pouvoir le désamorcer est éliminé. On joue des cartes pour voir l'avenir, éviter de piocher ou piéger le voisin. Une roulette russe à l'humour absurde.

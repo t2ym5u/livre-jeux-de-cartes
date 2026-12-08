@@ -19,8 +19,12 @@ Pour choisir : avec de jeunes enfants ou une grande tablée familiale, le Huit a
 - **Âge conseillé :** dès 6 ans (dès 5 ans sans cartes spéciales)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** environ 65 % hasard, 35 % réflexion
-- **Fun :** 4/5 — les attaques à coups de « 2 » et les retournements de dernière seconde font crier toute la table
+- **Fun :** 3/5 — les attaques à coups de « 2 » font crier, mais le hasard lasse
 - **Challenge :** 2/5 — quelques vraies décisions (garder ses 8, choisir la couleur), mais la main dicte souvent le jeu
+- **Prise en main :** 5/5 — expliqué en une minute, même aux jeunes enfants
+- **Rapidité :** 4/5 — manches éclair, partie aux points un peu plus longue
+- **Rythme :** 4/5 — on pose ou on pioche, presque sans réfléchir
+- **Interaction :** 4/5 — attaques de « 2 » et changements de couleur ciblés
 
 ### En bref
 
@@ -130,8 +134,12 @@ Le Huit américain est la porte d'entrée idéale vers les jeux de cartes : règ
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Très répandu en Allemagne et en Europe centrale ; Régional ailleurs
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 3/5 — vif et convivial, l'annonce « Mau-Mau ! » finale est un petit plaisir
+- **Fun :** 2/5 — vif et convivial, mais très simple et vite répétitif
 - **Challenge :** 2/5 — un peu plus tendu que le Huit à cause du petit paquet, mais toujours léger
+- **Prise en main :** 5/5 — règles d'enfance, quelques cartes spéciales seulement
+- **Rapidité :** 5/5 — manches éclair, on rejoue ou on s'arrête à volonté
+- **Rythme :** 4/5 — tours instantanés, on pose ou on pioche
+- **Interaction :** 3/5 — quelques cartes spéciales gênent ponctuellement le voisin
 
 ### En bref
 
@@ -206,8 +214,12 @@ Un jeu d'enfance que des millions d'Allemands connaissent par cœur. Plus court 
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Régional (très répandu au Kenya ; joué ailleurs en Afrique de l'Est)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — contre-attaques en chaîne, annonces criées et fins de manche à suspense
+- **Fun :** 3/5 — contre-attaques en chaîne et annonces criées, mais beaucoup de hasard
 - **Challenge :** 3/5 — la règle de sortie oblige à préparer sa dernière main, ce qui manque au Huit américain
+- **Prise en main :** 4/5 — cartes spéciales et règle de sortie à fixer d'abord
+- **Rapidité :** 4/5 — manches courtes enchaînées en série
+- **Rythme :** 4/5 — tours rapides, contre-attaques en chaîne
+- **Interaction :** 4/5 — attaques renvoyées et pénalités qui ricochent
 
 ### En bref
 
@@ -296,8 +308,12 @@ Le Kadi plaira à ceux qui aiment le Huit américain mais le trouvent trop simpl
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 3/5 — calme, avec une tension sourde quand on bloque délibérément les autres
+- **Fun :** 2/5 — calme, avec une tension sourde quand on bloque les autres
 - **Challenge :** 3/5 — l'art de retenir ses 7 et ses 6 est plus subtil qu'il n'y paraît
+- **Prise en main :** 5/5 — poser à côté de ce qui existe, rien de plus
+- **Rapidité :** 4/5 — quelques manches suffisent à désigner un vainqueur
+- **Rythme :** 4/5 — on pose ou on passe sans longue réflexion
+- **Interaction :** 3/5 — blocage délibéré des autres en retenant ses 7
 
 ### En bref
 

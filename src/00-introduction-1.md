@@ -33,10 +33,22 @@ Chaque jeu commence par un encadré de repères, toujours dans le même ordre :
   confidentiel, souvent passionnant).
 - **Hasard / réflexion :** la part de la chance dans le résultat. Ce n'est pas un défaut : un
   jeu où le meilleur gagne toujours n'est pas forcément le plus amusant en famille.
-- **Fun :** de 0 à 5, le plaisir autour de la table : rires, tension, interaction, rythme.
+- **Fun :** de 1 à 5, le plaisir autour de la table : rires, tension, ambiance. Le 5 est
+  réservé à une vingtaine de jeux, ceux qui font les meilleures soirées.
 - **Challenge :** de 0 à 5, la profondeur de réflexion et la marge de progression. La bataille,
   où l'on ne prend aucune décision, vaut 0. Le bridge ou le skat, que l'on peut étudier
   toute une vie, frôlent le 5.
+- **Prise en main :** de 1 à 5, la facilité d'apprentissage. 5 : on l'explique en deux
+  minutes et l'on joue bien dès la première partie. 1 : il faut plusieurs séances et des
+  conventions à étudier. Avec le challenge, elle dessine la montée en compétence : un jeu
+  facile à prendre en main et riche en challenge (Gin Rummy, Schnapsen, Texas Hold'em) récompense longtemps.
+- **Rapidité :** de 1 à 5, la durée d'une partie complète. 5 : moins de dix minutes, ou des
+  donnes très courtes que l'on peut arrêter à tout moment. 1 : plus d'une heure et demie.
+- **Rythme :** de 1 à 5, la vivacité pendant la partie. 5 : tout le monde joue en même temps
+  ou presque. 1 : de longs silences de réflexion.
+- **Interaction :** de 1 à 5, à quel point l'on joue avec ou contre les autres. 5 : partenaires,
+  bluff ou négociation à chaque instant. 1 : chacun dans son coin. Sans objet pour les
+  patiences.
 
 Ces notes sont subjectives et assumées comme telles : elles servent à choisir un jeu pour une
 soirée, pas à classer les jeux dans l'absolu. Un jeu à 2/5 de challenge peut être le meilleur

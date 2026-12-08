@@ -10,8 +10,12 @@
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (étudiants, colonies de vacances, soirées entre amis)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 5/5 — la hiérarchie sociale de la table, les échanges forcés et le chambrage en font un jeu d'ambiance redoutable
+- **Fun :** 5/5 — hiérarchie sociale, échanges forcés et chambrage font un jeu d'ambiance redoutable
 - **Challenge :** 3/5 — vraie gestion de main et lecture des adversaires, mais l'avantage du Président rend la remontée difficile
+- **Prise en main :** 4/5 — combinaisons et échanges compris en une manche d'essai
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours très courts, on passe ou on monte
+- **Interaction :** 4/5 — échanges forcés et chambrage entre rangs sociaux
 
 ### En bref
 
@@ -129,8 +133,12 @@ Le Président est un jeu social avant d'être un jeu de cartes : l'échange forc
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Japon ; Niche ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — les révolutions et les règles locales provoquent des renversements spectaculaires
+- **Fun :** 3/5 — révolutions et règles locales offrent de beaux renversements
 - **Challenge :** 4/5 — les règles additionnelles demandent vigilance et calcul
+- **Prise en main :** 3/5 — liste de règles additionnelles à mémoriser
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours courts, vigilance sur les règles spéciales
+- **Interaction :** 4/5 — révolutions et échanges qui renversent la hiérarchie
 
 ### En bref
 
@@ -203,8 +211,12 @@ Pour qui aime le Président et en a fait le tour, le Daifugō est une excellente
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Asie du Sud-Est, à Hong Kong et à Taïwan ; Niche en Europe
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — les combinaisons à cinq cartes, empruntées au poker, donnent du panache
+- **Fun :** 3/5 — les combinaisons de poker donnent du panache, plus cérébral que festif
 - **Challenge :** 4/5 — la planification de sa main entière est un vrai casse-tête
+- **Prise en main :** 3/5 — hiérarchie des combinaisons de poker à connaître
+- **Rapidité :** 4/5 — plusieurs manches cumulées pour un score final
+- **Rythme :** 3/5 — tours rapides, planification de toute la main
+- **Interaction :** 4/5 — il faut barrer la sortie de l'adversaire le plus avancé
 
 ### En bref
 
@@ -278,8 +290,12 @@ Le Big Two est l'un des jeux de grimpe les plus équilibrés : chacun a treize c
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Vietnam et dans la diaspora vietnamienne ; Niche ailleurs
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 5/5 — couper un 2 adverse avec une bombe déclenche toujours un cri autour de la table
+- **Fun :** 4/5 — couper un 2 adverse avec une bombe déclenche toujours un cri
 - **Challenge :** 4/5 — découper sa main et choisir le moment de passer demandent du métier
+- **Prise en main :** 4/5 — combinaisons simples, bombes et usages locaux à fixer
+- **Rapidité :** 5/5 — donnes courtes, on arrête quand on veut
+- **Rythme :** 4/5 — tours vifs, bombes qui surgissent sans prévenir
+- **Interaction :** 4/5 — bombes lancées sur les 2 adverses
 
 ### En bref
 
@@ -366,8 +382,12 @@ Le Tiến lên est peut-être le plus vif des jeux de grimpe : pas de main de po
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu en Chine (des centaines de millions de joueurs en ligne) ; Niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — l'alliance temporaire contre le propriétaire et les bombes qui doublent l'enjeu sont très excitantes
+- **Fun :** 4/5 — l'alliance contre le propriétaire et les bombes doublent l'excitation
 - **Challenge :** 4/5 — enchères, coopération muette et combinaisons variées
+- **Prise en main :** 3/5 — enchères et nombreuses combinaisons à mémoriser
+- **Rapidité :** 5/5 — manches courtes, on arrête quand on veut
+- **Rythme :** 4/5 — enchaînements rapides de combinaisons
+- **Interaction :** 5/5 — coopération muette des paysans contre le propriétaire
 
 ### En bref
 

@@ -9,6 +9,10 @@
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 4/5 — enchères tendues, retournement du skat, ambiance de café
 - **Challenge :** 5/5 — calcul de la valeur, mémoire de 32 cartes, jeu de défense à deux
+- **Prise en main :** 2/5 — enchères chiffrées et calcul de la valeur du jeu
+- **Rapidité :** 2/5 — une liste complète de donnes occupe la soirée
+- **Rythme :** 3/5 — donnes vives, mais l'enchère demande du calcul
+- **Interaction :** 4/5 — le déclarant affronte une alliance éphémère de deux défenseurs
 
 ### En bref
 
@@ -136,8 +140,12 @@ Le Skat est un chef-d'œuvre d'équilibre pour trois joueurs : chaque donne oppo
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Allemagne du Nord et de l'Ouest ; niche ailleurs
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — on ne sait pas qui est son partenaire, les annonces font monter la tension
+- **Fun :** 5/5 — partenaire inconnu, annonces qui font monter la tension
 - **Challenge :** 4/5 — déduction des équipes, comptage de 48 cartes en double
+- **Prise en main :** 2/5 — longue liste d'atouts et règles maison à fixer
+- **Rapidité :** 2/5 — une séance traditionnelle enchaîne deux douzaines de donnes
+- **Rythme :** 4/5 — donnes courtes et plis enchaînés, peu d'attente
+- **Interaction :** 5/5 — équipes cachées à démasquer, annonces lancées contre les adversaires
 
 ### En bref
 
@@ -240,8 +248,12 @@ Le Doppelkopf est l'un des jeux d'équipe les plus vivants qui soient : l'incert
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (Bavière, Franconie ; Wisconsin et Minnesota pour le Sheepshead)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — ambiance de brasserie, partenaire caché
+- **Fun :** 4/5 — ambiance de brasserie et partenaire caché par l'appel de l'As
 - **Challenge :** 4/5 — la logique des Ober et Unter et l'appel de l'As demandent du métier
+- **Prise en main :** 3/5 — hiérarchie des Ober et des Unter à mémoriser
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — donnes de quelques minutes, enchère réduite à un mot
+- **Interaction :** 5/5 — partenaire appelé à identifier, alliances qui changent à chaque donne
 
 ### En bref
 
@@ -317,6 +329,10 @@ Un jeu de brasserie authentique, rapide et sociable, plus intuitif que le Skat g
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — donnes éclair, retournements et décisions tranchantes
 - **Challenge :** 5/5 — comptage exact des points, timing de la fermeture : un jeu court mais d'une profondeur étonnante
+- **Prise en main :** 4/5 — vingt cartes et une poignée de règles
+- **Rapidité :** 3/5 — plusieurs donnes éclair pour boucler un Bummerl
+- **Rythme :** 4/5 — duel sans attente, coups joués du tac au tac
+- **Interaction :** 4/5 — duel direct où chaque carte répond à l'adversaire
 
 ### En bref
 Deux joueurs, vingt cartes, une course à 66 points. Tant que la pioche dure, on joue librement en devinant la main adverse ; dès qu'elle est épuisée, ou qu'un joueur la ferme d'autorité, tout devient strict et calculable. Le cœur du jeu est là : choisir le bon moment pour fermer et annoncer « je sors ».

@@ -12,6 +12,10 @@
 - **Hasard / réflexion :** 30 % hasard, 70 % bluff, mémoire et lecture des autres
 - **Fun :** 5/5 — mentir effrontément et se faire prendre, c'est irrésistible
 - **Challenge :** 3/5 — compter les cartes et doser ses mensonges demande du métier
+- **Prise en main :** 5/5 — poser face cachée en annonçant, ou crier « menteur ! »
+- **Rapidité :** 4/5 — la main se vide vite quand les mensonges passent
+- **Rythme :** 4/5 — on pose et on annonce, les accusations fusent
+- **Interaction :** 5/5 — bluff et accusations directes à chaque pose
 
 ### En bref
 On se débarrasse de ses cartes en les posant face cachée au centre et en annonçant ce qu'elles sont. On a le droit de mentir. N'importe qui peut crier « Menteur ! » : si le menteur est démasqué, il ramasse toute la pile ; sinon, c'est l'accusateur qui la prend. Le premier qui n'a plus de cartes gagne. C'est le grand jeu de bluff des familles et des adolescents.
@@ -103,6 +107,10 @@ L'un des meilleurs jeux de société que l'on puisse faire avec un simple paquet
 - **Hasard / réflexion :** 35 % hasard, 65 % vitesse, observation et complicité
 - **Fun :** 5/5 — les signaux secrets et les « contre-Kems » déclenchent des éclats de rire
 - **Challenge :** 3/5 — inventer, cacher et décrypter des signaux devient un vrai métier
+- **Prise en main :** 4/5 — règles simples, mais signaux et contre-Kems à mettre en place
+- **Rapidité :** 3/5 — plusieurs manches jusqu'au score décidé
+- **Rythme :** 5/5 — échanges simultanés au centre, sans tour de jeu
+- **Interaction :** 5/5 — signaux secrets entre partenaires, surveillance des adversaires
 
 ### En bref
 Chaque équipe de deux convient en secret d'un signe discret : un clin d'œil, un tapotement, un mouvement de sourcil. Les joueurs échangent frénétiquement leurs cartes avec celles du centre pour réunir un carré. Celui qui y parvient fait le signal à son partenaire, qui doit crier « Kems ! » avant que les adversaires n'aient compris le manège. Et si un adversaire repère le signal, il peut crier « Contre-Kems ! » en désignant le joueur. Un jeu d'équipe, d'espionnage et de vitesse à la fois.
@@ -198,6 +206,10 @@ Un des meilleurs jeux d'ambiance que l'on puisse jouer avec un paquet ordinaire,
 - **Hasard / réflexion :** 50 % hasard, 50 % vitesse et vigilance
 - **Fun :** 5/5 — la ruée sur les cuillères est un moment de chaos joyeux
 - **Challenge :** 1/5 — on progresse en vitesse de tri, pas en réflexion
+- **Prise en main :** 5/5 — faire passer les cartes, former un carré, saisir une cuillère
+- **Rapidité :** 4/5 — des manches éclair, avec élimination progressive
+- **Rythme :** 5/5 — tout le monde passe les cartes en même temps
+- **Interaction :** 4/5 — la ruée sur les cuillères oppose toute la table
 
 ### En bref
 Les cartes circulent à toute vitesse autour de la table, chacun en prenant une à droite et en passant une à gauche. Au centre, des cuillères, une de moins que de joueurs. Dès qu'un joueur réunit un carré, il prend une cuillère, et tout le monde se jette sur les autres. Celui qui reste les mains vides prend une lettre. C'est le jeu des chaises musicales version cartes.
@@ -267,6 +279,10 @@ Un des jeux les plus hilarants pour un grand groupe, de 7 à 77 ans. Il fonction
 - **Hasard / réflexion :** 60 % hasard, 40 % déduction et bluff
 - **Fun :** 4/5 — des tours très courts, de la tension et beaucoup de rires
 - **Challenge :** 2/5 — un peu de déduction sur ce que gardent ou échangent les autres
+- **Prise en main :** 5/5 — garder sa carte ou l'échanger avec le voisin
+- **Rapidité :** 4/5 — des tours très courts, élimination par vies
+- **Rythme :** 4/5 — une décision par tour, prise en un instant
+- **Interaction :** 4/5 — chaque échange impose sa carte au voisin
 
 ### En bref
 Chacun reçoit une seule carte. À tour de rôle, on décide de la garder ou de l'échanger de force avec son voisin de gauche, sauf s'il a un roi qui le protège. À la fin du tour, la plus petite carte perd une vie. Les règles s'expliquent en une minute, le jeu accepte un très grand nombre de joueurs, et la déduction s'invite vite : pourquoi mon voisin a-t-il gardé sa carte ?
@@ -337,6 +353,10 @@ Un jeu merveilleux pour les grandes tablées, les fins de repas et les veillées
 - **Hasard / réflexion :** 20 % hasard, 80 % observation et sang-froid
 - **Fun :** 4/5 — les morts théâtrales et les accusations font rire tout le monde
 - **Challenge :** 2/5 — observer, déduire et cacher ses regards
+- **Prise en main :** 4/5 — rôles secrets et règles du clin d'œil à poser
+- **Rapidité :** 5/5 — une manche se règle très vite, on rejoue aussitôt
+- **Rythme :** 4/5 — regards et accusations s'enchaînent sans temps mort
+- **Interaction :** 5/5 — tuer d'un clin d'œil, observer, accuser
 
 ### En bref
 Un joueur reçoit secrètement la carte de l'assassin : il tue ses victimes d'un simple clin d'œil. Les victimes meurent avec plus ou moins de théâtre, et le détective, ou les survivants, doivent démasquer l'assassin avant qu'il n'ait vidé la table. Les cartes ne servent qu'à distribuer les rôles en secret ; le vrai jeu se joue dans les regards.

@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (le jeu de cartes le plus joué des casinos)
 - **Hasard / réflexion :** 80 % hasard, 20 % réflexion (les décisions sont connues et calculées)
-- **Fun :** 4/5 — rapide, tendu, chacun joue sa main
+- **Fun :** 3/5 — rapide et tendu, mais chacun reste face au croupier
 - **Challenge :** 2/5 — une fois la stratégie de base apprise, peu de décisions ouvertes
+- **Prise en main :** 4/5 — le principe est immédiat, la stratégie de base demande une table
+- **Rapidité :** 5/5 — des coups éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — les décisions sont rapides et les coups s'enchaînent
+- **Interaction :** 2/5 — chacun joue contre le croupier, pas contre ses voisins
 
 ### En bref
 
@@ -133,8 +137,12 @@ Un excellent jeu de casino à reproduire en famille : on apprend le calcul menta
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (premier jeu des casinos de Macao et d'Asie)
 - **Hasard / réflexion :** 99 % hasard en Punto Banco ; un peu de choix en Chemin de fer
-- **Fun :** 3/5 — rituel élégant et suspense du retournement, mais aucune décision
+- **Fun :** 2/5 — rituel élégant, mais regarder sans décider lasse vite
 - **Challenge :** 1/5 — en Punto Banco, tout est imposé ; 2/5 en Chemin de fer
+- **Prise en main :** 5/5 — on mise sur Joueur, Banque ou égalité, rien de plus
+- **Rapidité :** 5/5 — un coup se règle en quelques gestes, arrêt libre
+- **Rythme :** 4/5 — le tirage est imposé, les coups défilent
+- **Interaction :** 1/5 — tout le monde parie sur le même tirage, sans s'affronter
 
 ### En bref
 
@@ -221,8 +229,12 @@ Le baccara est un jeu d'ambiance plus qu'un jeu de réflexion : son charme tient
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Royaume-Uni, surtout dans les pubs et les familles)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — le jeu à l'aveugle crée des situations comiques et tendues
+- **Fun :** 3/5 — le jeu à l'aveugle crée des situations comiques et tendues
 - **Challenge :** 3/5 — beaucoup de bluff, peu de calcul
+- **Prise en main :** 3/5 — une hiérarchie des mains propre et le jeu à l'aveugle
+- **Rapidité :** 3/5 — une suite de donnes qu'on arrête à sa guise
+- **Rythme :** 4/5 — une seule distribution puis des mises qui s'enchaînent
+- **Interaction :** 5/5 — mises à l'aveugle, bluff et duels jusqu'à l'abattage
 
 ### En bref
 
@@ -297,8 +309,12 @@ Un jeu nerveux et convivial, parfait pour qui aime l'idée du poker sans sa comp
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Inde et diaspora indienne, où il est extrêmement populaire)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — rapide et bruyant, avec le jeu à l'aveugle
+- **Fun :** 3/5 — rapide et bruyant, avec le jeu à l'aveugle
 - **Challenge :** 3/5 — bluff et gestion du risque, peu de calcul
+- **Prise en main :** 3/5 — trois cartes, mais mises à l'aveugle et demandes de comparaison
+- **Rapidité :** 3/5 — une suite de donnes jouées en session de fête
+- **Rythme :** 4/5 — donnes courtes et mises qui tournent vite
+- **Interaction :** 5/5 — bluff, défis de comparaison et jeu à l'aveugle
 
 ### En bref
 
@@ -372,8 +388,12 @@ Un jeu plein de vie, parfait pour un groupe nombreux qui veut des parties rapide
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à peu près disparu)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — curieux et vivant, mais le décompte final demande de l'habitude
+- **Fun :** 2/5 — curieuse pièce d'histoire, qu'on apprécie surtout par goût du patrimoine
 - **Challenge :** 3/5 — bluff et mémoire des cartes d'un jeu réduit
+- **Prise en main :** 2/5 — jeu réduit, brelan carré et décompte final à apprivoiser
+- **Rapidité :** 2/5 — une soirée découpée en tours de cave
+- **Rythme :** 3/5 — enchères vives, puis un décompte final plus lent
+- **Interaction :** 5/5 — bluff et relances entre joueurs à chaque coup
 
 ### En bref
 

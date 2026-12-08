@@ -19,8 +19,12 @@ Pour choisir : avec des enfants de 4 à 6 ans, Bataille, Memory, Snap et Sept fa
 - **Âge conseillé :** dès 3 ou 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 100 % hasard : l'issue est entièrement fixée par la distribution
-- **Fun :** 2/5 — les « batailles » font crier les petits, mais les adultes s'ennuient vite
+- **Fun :** 1/5 — les petits crient aux batailles, les adultes s'ennuient vite
 - **Challenge :** 0/5 — aucune décision à prendre, à aucun moment
+- **Prise en main :** 5/5 — on retourne une carte, la plus forte gagne
+- **Rapidité :** 3/5 — une partie peut s'éterniser si on ne l'arrête pas
+- **Rythme :** 4/5 — on pose et ramasse mécaniquement, sans réfléchir
+- **Interaction :** 1/5 — aucune décision, donc aucune prise sur l'adversaire
 
 ### En bref
 Chacun retourne la carte du dessus de son paquet ; la plus forte emporte les deux. En cas d'égalité, c'est la « bataille » qui donne son nom au jeu. C'est le premier jeu de cartes de presque tous les enfants de France, et aussi le seul jeu de ce livre où les joueurs ne décident strictement rien.
@@ -86,6 +90,10 @@ Un jeu pour les tout-petits, et pour les adultes qui jouent avec eux. Il plaît 
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexes et attention
 - **Fun :** 4/5 — cris, mains qui s'entassent et retournements permanents
 - **Challenge :** 1/5 — on progresse en vigilance, presque pas en réflexion
+- **Prise en main :** 4/5 — les règles des honneurs et des tapes à retenir
+- **Rapidité :** 3/5 — les retournements prolongent souvent la partie
+- **Rythme :** 5/5 — tapes sur le tas et retournements constants
+- **Interaction :** 4/5 — on tape pour voler le tas des autres
 
 ### En bref
 On pose à tour de rôle sa carte du dessus au centre, sans la regarder avant. Les figures et les as obligent le joueur suivant à « payer » plusieurs cartes. Et surtout, dès que deux cartes de même valeur se suivent, le premier qui tape sur la pile la ramasse. Les rapides peuvent renverser une partie perdue d'avance.
@@ -152,8 +160,12 @@ Le meilleur jeu de rapidité avec un jeu ordinaire. Il plaît aux enfants dès 6
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Répandu (surtout dans les pays anglophones)
 - **Hasard / réflexion :** 70 % hasard, 30 % attention
-- **Fun :** 3/5 — vif et drôle avec les petits, vite répétitif ensuite
+- **Fun :** 2/5 — drôle avec les petits, vite répétitif pour les grands
 - **Challenge :** 1/5 — seule l'attention compte
+- **Prise en main :** 5/5 — crier « Snap ! » dès que deux cartes concordent
+- **Rapidité :** 4/5 — les tas se vident ou se gagnent vite
+- **Rythme :** 5/5 — tout le monde guette la paire en même temps
+- **Interaction :** 4/5 — une course directe pour crier le premier
 
 ### En bref
 Chacun retourne à son tour une carte sur sa propre pile ; quand deux piles montrent la même valeur, le premier qui crie « Snap ! » ramasse les deux piles. C'est un jeu d'observation pur, parfait pour les petits qui commencent à reconnaître les cartes.
@@ -208,8 +220,12 @@ Un excellent premier jeu de rapidité pour les 4 à 7 ans, plus amusant que la B
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Répandu (surtout aux États-Unis)
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexes
-- **Fun :** 3/5 — des claques franches et des fous rires, mais un seul ressort
+- **Fun :** 2/5 — claques et fous rires, mais un seul ressort qui s'use
 - **Challenge :** 1/5 — réflexe pur
+- **Prise en main :** 5/5 — on tape sur chaque valet, rien de plus
+- **Rapidité :** 4/5 — une partie file vite, à force de claques
+- **Rythme :** 5/5 — chacun guette le valet, prêt à frapper
+- **Interaction :** 4/5 — une course aux réflexes contre toute la table
 
 ### En bref
 On empile ses cartes au centre une à une ; dès qu'un valet apparaît, tout le monde tape dessus et la première main posée remporte la pile. C'est la [[Bataille corse]] réduite à sa plus simple expression : une seule carte à guetter.

@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu en Inde du Nord et au Pakistan ; régional dans les diasporas
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le choix de l'atout sur cinq cartes crée du suspense, le « court » est spectaculaire
+- **Fun :** 3/5 — le choix de l'atout sur cinq cartes crée du suspense
 - **Challenge :** 3/5 — simple, mais demande mémoire et coordination
+- **Prise en main :** 4/5 — un whist sans enchère, atout choisi sur cinq cartes
+- **Rapidité :** 3/5 — plusieurs donnes jusqu'aux courts décisifs
+- **Rythme :** 4/5 — pas d'enchères, plis enchaînés sans attente
+- **Interaction :** 4/5 — jeu d'équipe pour réussir ou infliger un court
 
 ### En bref
 
@@ -79,8 +83,12 @@ Un jeu d'équipe simple et populaire, parfait pour quatre joueurs qui veulent un
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Chine et dans la diaspora chinoise ; niche en France
 - **Hasard / réflexion :** 30 % hasard, 70 % réflexion
-- **Fun :** 4/5 — les donnes basculent souvent au dernier pli, et le jeu d'équipe crée une vraie complicité
+- **Fun :** 4/5 — donnes qui basculent au dernier pli, vraie complicité d'équipe
 - **Challenge :** 5/5 — mémoire de deux paquets, lecture du partenaire, gestion de l'écart : on progresse pendant des années
+- **Prise en main :** 2/5 — ordre des atouts mouvant, paires et tracteurs à maîtriser
+- **Rapidité :** 1/5 — une partie complète jusqu'à l'as occupe la soirée
+- **Rythme :** 3/5 — plis combinés rapides, réflexion pour constituer l'écart
+- **Interaction :** 4/5 — jeu d'équipe constant, lecture du partenaire et des adversaires
 
 ### En bref
 Deux équipes s'affrontent pour gravir une échelle de niveaux, du 2 jusqu'à l'as. À chaque donne, une équipe attaque et tente de ramasser les cartes qui comptent (les 5, les 10 et les rois) ; l'autre défend. Avec deux paquets mêlés, les cartes existent en double : on peut jouer des paires et des « tracteurs », suites de paires qui écrasent tout sur leur passage. L'atout change à chaque donne et dépend du niveau de l'équipe : aucune donne ne ressemble à la précédente.
@@ -190,8 +198,12 @@ Le Sheng Ji est l'un des plus grands jeux de plis du monde, et l'un des moins co
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Inde, surtout le Bengale-Occidental, Kerala et Népal ; Bangladesh ; Sri Lanka)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — atout secret, révélation théâtrale
+- **Fun :** 3/5 — atout secret, révélation théâtrale
 - **Challenge :** 4/5 — enchères sur des points, déduction de l'atout caché
+- **Prise en main :** 3/5 — valeurs inhabituelles et règles de l'atout caché
+- **Rapidité :** 3/5 — quelques donnes suffisent pour gagner la partie
+- **Rythme :** 3/5 — enchères pesées, puis plis joués rapidement
+- **Interaction :** 4/5 — jeu d'équipe et déduction de l'atout du preneur
 
 ### En bref
 
@@ -272,8 +284,12 @@ Le Twenty-Nine est sans doute le plus beau jeu de plis du sous-continent indien.
 - **Âge conseillé :** dès 9 ans
 - **Diffusion :** Régional (Royaume-Uni, Irlande) ; niche ailleurs
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — rapide et léger, enchères audacieuses
+- **Fun :** 2/5 — rapide et léger, mais le hasard décide souvent
 - **Challenge :** 2/5 — peu de cartes, peu de décisions
+- **Prise en main :** 5/5 — cinq cartes et une seule enchère en levées
+- **Rapidité :** 5/5 — donnes de quelques minutes, arrêt à tout moment
+- **Rythme :** 4/5 — cinq plis à peine, aucun temps mort
+- **Interaction :** 3/5 — alliance tacite contre le preneur, peu de cartes à jouer
 
 ### En bref
 
@@ -337,8 +353,12 @@ Un jeu de pub léger, amusant pour des parties sans prétention et les tables no
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (connu des amateurs de jeux de cartes au Royaume-Uni et en ligne)
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 3/5 — tendu et cérébral
+- **Fun :** 2/5 — tendu et cérébral, peu adapté à une soirée détendue
 - **Challenge :** 5/5 — l'un des jeux de levées les plus fins pour trois
+- **Prise en main :** 2/5 — annonce par cartes sacrifiées, encodage déroutant au départ
+- **Rapidité :** 2/5 — partie en plusieurs donnes de neuf plis
+- **Rythme :** 2/5 — annonces mûrement pesées et plis joués avec concentration
+- **Interaction :** 3/5 — chacun vise son contrat, gêner les autres reste secondaire
 
 ### En bref
 
@@ -407,6 +427,10 @@ Un petit bijou pour trois joueurs exigeants, plus subtil qu'il n'y paraît : cha
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — annonces exactes, Sorciers qui renversent tout
 - **Challenge :** 3/5 — estimation des levées, lecture de l'atout
+- **Prise en main :** 4/5 — annonce des levées et deux cartes spéciales, vite compris
+- **Rapidité :** 2/5 — le nombre de cartes croît manche après manche
+- **Rythme :** 3/5 — annonces réfléchies dans les grosses manches
+- **Interaction :** 4/5 — on fait volontiers échouer l'annonce des voisins
 
 ### En bref
 
@@ -478,6 +502,10 @@ Un excellent jeu familial et de soirée : facile à expliquer, tendu à chaque m
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 5/5 — on gagne ou on perd ensemble, chaque échec donne envie de recommencer
 - **Challenge :** 4/5 — déduction à partir d'informations très limitées
+- **Prise en main :** 4/5 — règles de plis simples, missions introduites progressivement
+- **Rapidité :** 5/5 — tentatives de quelques minutes, arrêt à tout moment
+- **Rythme :** 3/5 — silence imposé et réflexion sur chaque carte posée
+- **Interaction :** 5/5 — coopération totale sous une communication très limitée
 
 ### En bref
 

@@ -1,7 +1,7 @@
 # Le grand livre des jeux de cartes
 
 Encyclopédie pratique de 183 jeux de cartes, en français : règles complètes, histoire,
-stratégie, variantes, aide-mémoire, notes de fun et de challenge. Pensée pour une liseuse
+stratégie, variantes, aide-mémoire, notes de fun, de challenge, de prise en main, de rapidité, de rythme et d'interaction. Pensée pour une liseuse
 (Kobo Aura, 758×1024 à 212 dpi).
 
 ## Organisation
@@ -29,6 +29,6 @@ de la typographie française et produit la couverture avec le nombre de jeux.
 
 ## Écrire une fiche
 
-Suivre `docs/GABARIT.md` (ordre des rubriques, barèmes Fun / Challenge, pas de `####`, pas
+Suivre `docs/GABARIT.md` (ordre des rubriques, barèmes des six notes, pas de `####`, pas
 d'emoji), puis ajouter l'aide-mémoire et les liens selon `docs/RELECTURE.md`. L'index et la
 couverture se mettent à jour seuls.

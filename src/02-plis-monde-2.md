@@ -11,6 +11,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — enchères rapides, coups de théâtre du « nil »
 - **Challenge :** 3/5 — plus simple que le Bridge, mais la gestion des « sacs » demande de la finesse
+- **Prise en main :** 4/5 — enchère simple en levées, pique toujours atout
+- **Rapidité :** 2/5 — plusieurs donnes nécessaires pour atteindre 500 points
+- **Rythme :** 4/5 — enchères d'un mot et plis enchaînés sans temps mort
+- **Interaction :** 4/5 — contrat commun avec le partenaire, chasse au nil adverse
 
 ### En bref
 
@@ -90,6 +94,10 @@ Le Spades est un excellent jeu d'équipe pour les soirées où l'on veut parler,
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — donnes de cinq cartes, rythme effréné, ambiance de bar
 - **Challenge :** 3/5 — décisions vives sur l'atout et le « jeu seul »
+- **Prise en main :** 4/5 — les deux valets atouts déroutent, puis tout s'enchaîne
+- **Rapidité :** 3/5 — donnes de cinq plis vite jouées jusqu'à dix points
+- **Rythme :** 4/5 — cinq plis par donne, décision d'atout en un instant
+- **Interaction :** 4/5 — jeu d'équipe, le partenaire s'efface parfois pour le jeu seul
 
 ### En bref
 
@@ -168,8 +176,12 @@ Un jeu nerveux, convivial, idéal pour quatre amis autour d'une bière ou en fam
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Régional (États-Unis, surtout les communautés d'origine allemande et le Midwest)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 3/5 — annonces spectaculaires, mais beaucoup de comptes
+- **Fun :** 2/5 — annonces spectaculaires, mais longs comptes à chaque donne
 - **Challenge :** 4/5 — enchères délicates, mémoire des cartes en double
+- **Prise en main :** 2/5 — paquet double, combinaisons nombreuses et obligations strictes
+- **Rapidité :** 2/5 — annonces et points à décompter à chaque donne
+- **Rythme :** 2/5 — phases d'annonces et de comptage qui cassent l'élan
+- **Interaction :** 4/5 — enchères disputées et jeu en équipe sur les plis
 
 ### En bref
 
@@ -254,8 +266,12 @@ Un jeu riche et familial pour ceux qui aiment les belles annonces et les comptes
 - **Âge conseillé :** dès 11 ans
 - **Diffusion :** Régional (très répandu en Australie et en Nouvelle-Zélande, connu au Canada et aux États-Unis)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — enchères audacieuses, la misère ouverte fait toujours sensation
+- **Fun :** 3/5 — enchères audacieuses, la misère ouverte fait toujours sensation
 - **Challenge :** 4/5 — un petit Bridge plus rapide à apprendre
+- **Prise en main :** 3/5 — tableau des enchères et rôle du joker à assimiler
+- **Rapidité :** 2/5 — la course aux 500 points demande de nombreuses donnes
+- **Rythme :** 3/5 — enchères réfléchies, puis plis joués sans traîner
+- **Interaction :** 4/5 — contrat d'équipe face à une défense qui s'organise
 
 ### En bref
 

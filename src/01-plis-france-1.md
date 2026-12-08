@@ -20,6 +20,10 @@ Comment choisir ? À quatre, en équipes, la **Belote** est le jeu populaire par
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rapide, bavard, ponctué de « belote, rebelote » sonores
 - **Challenge :** 3/5 — la mémoire et le jeu en équipe font la différence, mais la donne pèse lourd
+- **Prise en main :** 3/5 — une page de règles, ordre des atouts à retenir
+- **Rapidité :** 3/5 — plusieurs donnes rapides avant d'atteindre le total
+- **Rythme :** 3/5 — plis rapides, courte pause pour décider de prendre
+- **Interaction :** 4/5 — jeu d'équipe où l'on coupe et charge les plis
 
 ### En bref
 
@@ -163,8 +167,12 @@ La Belote est le jeu idéal pour quatre personnes qui veulent parler, rire et s'
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu (dominant dans le Sud-Est et en Provence, présent partout)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — les coinches et surcoinches créent des moments de tension mémorables
+- **Fun :** 4/5 — les coinches et surcoinches créent des moments de tension mémorables
 - **Challenge :** 4/5 — enchères, conventions et décompte en font un jeu exigeant
+- **Prise en main :** 2/5 — enchères, conventions et décompte demandent plusieurs parties
+- **Rapidité :** 2/5 — partie en 2 000 points, nettement plus longue que la Belote
+- **Rythme :** 3/5 — enchères réfléchies puis jeu de la carte assez vif
+- **Interaction :** 5/5 — dialogue d'enchères avec le partenaire et duels de coinche
 
 ### En bref
 

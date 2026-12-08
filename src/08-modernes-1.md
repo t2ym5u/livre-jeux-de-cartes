@@ -17,8 +17,12 @@ Beaucoup de ces jeux peuvent être dépannés avec un jeu classique, et chaque f
 - **Âge conseillé :** dès 6 ans (7 ans selon la boîte)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 4/5 — retournements, coups bas et cris de « Uno ! » garantis
+- **Fun :** 3/5 — retournements, coups bas et cris de « Uno ! », mais répétitif à la longue
 - **Challenge :** 2/5 — quelques choix de timing, mais la main décide beaucoup
+- **Prise en main :** 4/5 — quelques cartes spéciales à expliquer, puis tout coule
+- **Rapidité :** 3/5 — manches courtes, mais la partie en 500 points s'étire
+- **Rythme :** 4/5 — on pose une carte et on passe la main
+- **Interaction :** 4/5 — +2, +4 et inversions visent directement les voisins
 
 ### En bref
 Le jeu de cartes le plus vendu au monde après le jeu classique. Il faut se débarrasser de toutes ses cartes en posant sur la défausse une carte de même couleur ou de même valeur, en s'aidant de cartes spéciales qui font piocher, passer le tour ou changer de sens. Simple, rapide, méchant juste ce qu'il faut.
@@ -108,8 +112,12 @@ Un jeu parfait pour les enfants, les vacances et les familles où plusieurs gén
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Très répandu (surtout en France et en Allemagne)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — tension croissante à chaque carte retournée, fins de manche dramatiques
+- **Fun :** 3/5 — tension à chaque carte retournée, fins de manche dramatiques
 - **Challenge :** 2/5 — quelques calculs de risque, vite maîtrisés
+- **Prise en main :** 5/5 — piocher, échanger, retourner : compris dès la première manche
+- **Rapidité :** 3/5 — plusieurs manches jusqu'à cent points
+- **Rythme :** 4/5 — un seul geste par tour, on enchaîne vite
+- **Interaction :** 2/5 — chacun optimise sa grille, seule la défausse se partage
 
 ### En bref
 Chaque joueur possède une grille de douze cartes cachées qu'il améliore peu à peu en échangeant des cartes. Le but est d'avoir le total le plus bas. Le jeu tient tout entier dans le pari du moment où l'on clôt la manche.
@@ -176,6 +184,10 @@ Le jeu familial idéal pour démarrer : dix secondes d'explication, un vrai susp
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rires et grognements simultanés à chaque révélation
 - **Challenge :** 3/5 — on lit la table et on anticipe, mais le chaos domine à beaucoup
+- **Prise en main :** 5/5 — une carte cachée, ordre croissant, sixième carte ramassée
+- **Rapidité :** 3/5 — plusieurs manches jusqu'à soixante-six têtes
+- **Rythme :** 5/5 — tout le monde choisit en même temps
+- **Interaction :** 4/5 — les cartes des autres bouleversent sans cesse vos plans
 
 ### En bref
 Tout le monde choisit une carte en secret, puis on les place dans l'ordre croissant au bout de quatre rangées. Celui qui pose la sixième carte d'une rangée ramasse les cinq précédentes et leurs têtes de bœuf. Un jeu de bluff et d'anticipation où l'on rit de ses propres erreurs.
@@ -248,6 +260,10 @@ Le meilleur jeu « grand groupe » du chapitre avec [[Time's Up!]] : jusqu'à di
 - **Hasard / réflexion :** très peu de réflexion, tout est réflexe
 - **Fun :** 4/5 — frénétique, bruyant, mains qui se croisent
 - **Challenge :** 2/5 — c'est l'œil et la main qui progressent, pas la stratégie
+- **Prise en main :** 5/5 — poser les cartes dans l'ordre sur des piles communes
+- **Rapidité :** 4/5 — manches éclair enchaînées jusqu'au score visé
+- **Rythme :** 5/5 — tout le monde joue en même temps, sans tour
+- **Interaction :** 3/5 — course commune sur les mêmes piles, sans attaque directe
 
 ### En bref
 Tout le monde joue en même temps sur des piles centrales communes, comme une patience collective sous adrénaline. Il faut vider sa pile « Ligretto » avant les autres.
@@ -311,8 +327,12 @@ Un défouloir excellent pour des joueurs de même niveau. Entre un adulte rapide
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Très répandu (France, Belgique, Europe)
 - **Hasard / réflexion :** pas de réflexion, observation et réflexes
-- **Fun :** 5/5 — hurlements, bousculades, fous rires
+- **Fun :** 4/5 — hurlements, bousculades et fous rires, mais vite épuisant
 - **Challenge :** 1/5 — on s'améliore un peu en vitesse, rien de plus
+- **Prise en main :** 5/5 — même forme, on attrape le totem : c'est tout
+- **Rapidité :** 4/5 — parties courtes qu'on relance aussitôt
+- **Rythme :** 5/5 — duels de réflexes à tout instant
+- **Interaction :** 5/5 — chaque duel pour le totem oppose deux joueurs en direct
 
 ### En bref
 Chacun retourne à tour de rôle la carte du dessus de son paquet. Dès que deux joueurs montrent la même forme, ils se jettent sur le totem au centre de la table. Le jeu repose sur des formes presque identiques qui piègent l'œil.
@@ -373,8 +393,12 @@ Parfait pour lancer une soirée nombreuse ou occuper des enfants énergiques. At
 - **Âge conseillé :** dès 6 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** observation pure
-- **Fun :** 4/5 — tout le monde joue en même temps, enfants et adultes à égalité
+- **Fun :** 3/5 — tout le monde joue en même temps, enfants et adultes à égalité
 - **Challenge :** 1/5 — on progresse en vitesse, pas en stratégie
+- **Prise en main :** 5/5 — trouver le symbole commun et le nommer
+- **Rapidité :** 5/5 — mini-jeux de quelques minutes, arrêt à tout moment
+- **Rythme :** 5/5 — recherche simultanée, sans le moindre temps mort
+- **Interaction :** 2/5 — course parallèle, chacun scrute ses cartes
 
 ### En bref
 Deux cartes de Dobble ont toujours **un et un seul** symbole en commun. Il faut le trouver et le nommer avant les autres. Cinq mini-jeux exploitent ce principe mathématique.

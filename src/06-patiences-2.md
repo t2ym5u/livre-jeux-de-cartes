@@ -10,8 +10,12 @@
 - **Diffusion :** Très répandu, surtout sur ordinateur
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion à quatre couleurs ; nettement plus de hasard à une couleur, où presque tout réussit
 - **Taux de réussite :** à une couleur, la quasi-totalité des donnes sont gagnables et un joueur régulier en gagne la grande majorité ; à deux couleurs, un bon joueur gagne environ la moitié de ses parties ; à quatre couleurs, la plupart des donnes seraient gagnables par un jeu parfait (les estimations varient), mais un joueur ordinaire n'en gagne que 5 à 20 %, un expert patient peut-être 30 à 50 %
-- **Fun :** 4/5 — le plaisir de démêler peu à peu un enchevêtrement, et le « clac » d'une suite complète qui s'envole
+- **Fun :** 3/5 — démêler un enchevêtrement et voir une suite s'envoler, sans hâte
 - **Challenge :** 4/5 — à quatre couleurs, c'est l'une des patiences les plus exigeantes qui soient
+- **Prise en main :** 4/5 — règle simple, mais deux jeux et une grande installation
+- **Rapidité :** 3/5 — courte à une couleur, longue à quatre couleurs
+- **Rythme :** 3/5 — des coups faciles entrecoupés de longues hésitations
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -110,8 +114,12 @@ L'Araignée est la patience des longues soirées : à une couleur, c'est une dou
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
 - **Taux de réussite :** avec un seul passage du talon et la règle stricte (vider aussi le talon), on gagne environ une partie sur cinquante selon les estimations courantes ; en ne vidant que la pyramide, un peu plus ; avec trois passages, une partie sur cinq ou un peu plus ; même avec un jeu parfait, beaucoup de donnes restent impossibles
-- **Fun :** 3/5 — rapide et plaisant, mais souvent perdu
+- **Fun :** 2/5 — rapide, mais souvent perdue et vite lassante
 - **Challenge :** 2/5 — quelques vrais choix entre plusieurs paires, peu de planification
+- **Prise en main :** 5/5 — retirer des paires qui font 13, rien de plus
+- **Rapidité :** 5/5 — une donne se joue en un instant
+- **Rythme :** 4/5 — les paires s'enchaînent, quelques choix entre elles
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -180,8 +188,12 @@ Une patience courte, idéale pour une pause ou pour faire réviser les additions
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** une part notable des donnes serait gagnable en connaissant toutes les cartes, sans chiffre établi ; en pratique, on vide entièrement le tableau dans une minorité de donnes, de l'ordre d'une sur dix (estimation prudente)
-- **Fun :** 3/5 — vif et rythmé, surtout avec le score façon golf
+- **Fun :** 2/5 — vif, mais le hasard décide trop pour qu'on s'y attache
 - **Challenge :** 2/5 — les choix existent, mais restent simples
+- **Prise en main :** 5/5 — une carte de plus ou de moins sur le talon
+- **Rapidité :** 5/5 — chaque donne se règle en un clin d'œil
+- **Rythme :** 5/5 — on enchaîne les cartes presque sans réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -253,8 +265,12 @@ Une petite patience nerveuse et très plaisante, pour quelques minutes de jeu. L
 - **Diffusion :** Répandu, surtout sur ordinateur et téléphone
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** selon l'analyse par ordinateur de son inventeur, plus de 90 % des donnes sont gagnables en voyant toutes les cartes ; en pratique, avec les cartes cachées, un joueur attentif réussit environ une donne sur trois à la moitié des donnes, selon la règle du « tour » (estimation prudente)
-- **Fun :** 4/5 — les longues chaînes qui font tomber les trois pics sont très satisfaisantes
+- **Fun :** 3/5 — les longues chaînes qui font tomber les pics sont satisfaisantes
 - **Challenge :** 2/5 — un peu plus de choix qu'au Golf, mais le hasard décide souvent
+- **Prise en main :** 5/5 — le principe du Golf, sur trois pics
+- **Rapidité :** 5/5 — une donne se règle en un clin d'œil
+- **Rythme :** 5/5 — les chaînes de cartes s'enchaînent à toute allure
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 

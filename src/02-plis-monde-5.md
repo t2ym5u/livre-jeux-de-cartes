@@ -11,6 +11,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % bluff et réflexion
 - **Fun :** 5/5 — défis à voix haute, mimiques, provocations rituelles
 - **Challenge :** 4/5 — bluff, lecture des adversaires, gestion des enchères
+- **Prise en main :** 3/5 — hiérarchie des cartes inhabituelle, rituels du truco et de l'envido
+- **Rapidité :** 3/5 — manches de trois cartes jusqu'à trente points
+- **Rythme :** 4/5 — défis et réponses fusent, presque aucun temps mort
+- **Interaction :** 5/5 — bluff, défis verbaux et signes au partenaire
 
 ### En bref
 
@@ -111,8 +115,12 @@ Le Truco est l'un des jeux de cartes les plus joyeux et les plus sociaux du mond
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Espagne et au Pays basque (des deux côtés de la frontière) ; régional en Amérique latine
 - **Hasard / réflexion :** environ 40 % hasard, 60 % bluff et réflexion
-- **Fun :** 5/5 — paris, « órdago » qui joue toute la partie sur un coup
+- **Fun :** 4/5 — paris en équipe, « órdago » qui joue tout sur un coup
 - **Challenge :** 4/5 — lecture des signes, des adversaires et des probabilités
+- **Prise en main :** 2/5 — vocabulaire, signes et quatre lances à apprendre
+- **Rapidité :** 2/5 — plusieurs jeux à remporter pour gagner la partie
+- **Rythme :** 4/5 — mises et réponses s'enchaînent à chaque lance
+- **Interaction :** 5/5 — signes au partenaire, bluff et paris contre les adversaires
 
 ### En bref
 
@@ -193,8 +201,12 @@ Un jeu fascinant et profondément culturel, où le bluff compte plus que les car
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu en Russie, en Ukraine, en Serbie, en Croatie, en Bulgarie ; régional ailleurs
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — passionnant pour les initiés, la marque est austère
+- **Fun :** 2/5 — passionnant pour les initiés, mais marque austère
 - **Challenge :** 5/5 — un Bridge à trois, avec défense coopérative et comptages subtils
+- **Prise en main :** 1/5 — marque en pulka et variantes nombreuses à maîtriser
+- **Rapidité :** 1/5 — une séance à la pulka s'étire sur toute la soirée
+- **Rythme :** 2/5 — enchères pesées et calcul fréquent de la marque
+- **Interaction :** 4/5 — défense coopérative à deux contre le déclarant
 
 ### En bref
 

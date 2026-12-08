@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (surtout dans le Nord, en Belgique, dans le Sud-Ouest et dans les milieux ruraux)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les variantes « muette » et « parlée » donnent beaucoup de sel aux échanges
+- **Fun :** 3/5 — les variantes « muette » et « parlée » donnent du sel aux échanges
 - **Challenge :** 3/5 — moins de mécanismes que la Coinche, mais une vraie science du jeu en équipe
+- **Prise en main :** 4/5 — pas d'annonces, une hiérarchie simple dominée par le 10
+- **Rapidité :** 3/5 — partie de café qui tient en une demi-heure
+- **Rythme :** 3/5 — jeu de la carte fluide, quelques temps de réflexion
+- **Interaction :** 5/5 — connivence entre partenaires, parlée ou muette, au cœur du jeu
 
 ### En bref
 
@@ -95,8 +99,12 @@ La Manille est un excellent jeu d'équipe, plus épuré que la Belote : pas d'an
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (encore pratiqué par des amateurs en France et au Royaume-Uni)
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
-- **Fun :** 3/5 — duel élégant, mais le vocabulaire ancien et le comptage demandent un effort
+- **Fun :** 2/5 — duel élégant, mais vocabulaire ancien et comptage demandent un effort
 - **Challenge :** 5/5 — l'échange de cartes et la lecture de la main adverse sont d'une grande finesse
+- **Prise en main :** 2/5 — vocabulaire ancien, annonces et comptage à assimiler
+- **Rapidité :** 3/5 — six donnes forment une partie complète
+- **Rythme :** 2/5 — échange réfléchi et annonces comptées ralentissent chaque donne
+- **Interaction :** 4/5 — lecture constante de la main adverse et déductions
 
 ### En bref
 
@@ -170,8 +178,12 @@ Le Piquet est un bijou pour deux joueurs qui aiment calculer et déduire. Son vo
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (quasi disparu, mais encore connu des amateurs de jeux historiques)
 - **Hasard / réflexion :** environ 55 % hasard, 45 % réflexion
-- **Fun :** 3/5 — rapide et nerveux, avec un petit frisson de pari
+- **Fun :** 2/5 — rapide et nerveux, mais trop aléatoire pour durer
 - **Challenge :** 3/5 — la décision de proposer ou de refuser l'échange demande du flair
+- **Prise en main :** 4/5 — cinq cartes, un échange, quelques règles de proposition
+- **Rapidité :** 4/5 — quelques donnes de cinq cartes suffisent
+- **Rythme :** 4/5 — donnes éclair, seule la proposition fait hésiter
+- **Interaction :** 4/5 — proposer ou refuser l'échange relève du bluff
 
 ### En bref
 
@@ -234,8 +246,12 @@ L'Écarté est parfait pour un quart d'heure de duel entre deux personnes, et sa
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (survit dans certaines familles et chez les amateurs, plus connu en Angleterre)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — les grosses combinaisons, dont le fameux double bézigue, font rêver
+- **Fun :** 3/5 — les grosses combinaisons, dont le double bézigue, font rêver
 - **Challenge :** 3/5 — il faut savoir garder les bonnes cartes et sacrifier les autres
+- **Prise en main :** 3/5 — barème des combinaisons à garder sous les yeux
+- **Rapidité :** 3/5 — longue pioche ponctuée de combinaisons à poser
+- **Rythme :** 3/5 — tours simples, réflexion sur ce qu'il faut garder
+- **Interaction :** 3/5 — duel surtout tourné vers ses propres combinaisons
 
 ### En bref
 
@@ -313,8 +329,12 @@ Le Bézigue est un jeu de duel convivial, plus léger que le Piquet et plus rich
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Bretagne du Sud, Vendée, Pays nantais, Charente-Maritime)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 5/5 — les grimaces autorisées entre partenaires provoquent des fous rires
+- **Fun :** 4/5 — les grimaces autorisées entre partenaires provoquent des fous rires
 - **Challenge :** 3/5 — il faut retenir la hiérarchie des cartes et lire les signes sans se faire voir
+- **Prise en main :** 3/5 — hiérarchie déroutante et code de signes à apprendre
+- **Rapidité :** 3/5 — partie en plusieurs manches de plis
+- **Rythme :** 4/5 — plis vifs entrecoupés de signes discrets
+- **Interaction :** 5/5 — signes et grimaces codés entre partenaires au cœur du plaisir
 
 ### En bref
 
@@ -396,8 +416,12 @@ L'Aluette est un trésor du patrimoine ludique de l'Ouest : un jeu où la commun
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Niche (jeu historique, reconstitué par des amateurs)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — vif et simple, idéal pour découvrir les jeux de plis
+- **Fun :** 2/5 — vif et simple, mais vite épuisé hors initiation
 - **Challenge :** 2/5 — peu de cartes, peu de décisions
+- **Prise en main :** 4/5 — cinq cartes, un atout, des règles de plis élémentaires
+- **Rapidité :** 3/5 — partie en points de quelques donnes courtes
+- **Rythme :** 4/5 — donnes de cinq cartes jouées sans hésiter
+- **Interaction :** 4/5 — plis disputés, entraide entre partenaires en équipe
 
 ### En bref
 

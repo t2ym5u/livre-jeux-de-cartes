@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu (le grand jeu familial français, avec une fédération et des clubs)
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — tension du chien, chasse au Petit, ambiance de tablée
+- **Fun :** 5/5 — tension du chien, chasse au Petit, ambiance de tablée
 - **Challenge :** 5/5 — décompte des atouts, gestion de l'Excuse, entames : on progresse toute sa vie
+- **Prise en main :** 3/5 — paquet spécial, contrats et décompte à expliquer posément
+- **Rapidité :** 2/5 — une série de donnes prend facilement plus d'une heure
+- **Rythme :** 3/5 — plis rapides, pauses pour l'écart et les enchères
+- **Interaction :** 4/5 — alliance changeante contre le preneur à chaque donne
 
 ### En bref
 

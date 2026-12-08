@@ -8,8 +8,12 @@
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu chez les amateurs de jeux de société (très populaire en Allemagne, en Grèce, en Corée, en Europe du Nord) ; Niche dans le grand public
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 5/5 — annonces audacieuses, bombes, coups de théâtre et complicité avec le partenaire
+- **Fun :** 5/5 — annonces audacieuses, bombes, coups de théâtre et complicité
 - **Challenge :** 5/5 — l'un des jeux de cartes en équipe les plus profonds qui soient
+- **Prise en main :** 2/5 — cartes spéciales et décompte déroutent les premières manches
+- **Rapidité :** 2/5 — nombreuses manches avant qu'une équipe atteigne le total
+- **Rythme :** 3/5 — grimpe enlevée, pauses pour peser annonces et bombes
+- **Interaction :** 5/5 — jeu en équipe, annonces risquées et bombes sur l'adversaire
 
 ### En bref
 
@@ -127,8 +131,12 @@ Le Tichu est souvent cité par les amateurs comme le meilleur jeu de cartes mode
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu dans l'est de la Chine (Jiangsu, Anhui) ; Niche ailleurs
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — les grosses bombes et la montée des niveaux créent un vrai feuilleton
+- **Fun :** 3/5 — bombes et montée des niveaux, mais lourd à tenir en main
 - **Challenge :** 5/5 — mains énormes, carte joker variable et jeu d'équipe très fin
+- **Prise en main :** 2/5 — joker variable, niveaux et mains énormes à maîtriser
+- **Rapidité :** 2/5 — plusieurs manches nécessaires pour gravir tous les niveaux
+- **Rythme :** 3/5 — mains énormes à organiser avant chaque coup
+- **Interaction :** 5/5 — jeu d'équipe très fin et bombes contre les adversaires
 
 ### En bref
 
@@ -205,6 +213,10 @@ Le Guandan est un très grand jeu, au moins aussi riche que le [[Tichu]], mais p
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — attaques coordonnées, défenses désespérées et la honte du « durak » final
 - **Challenge :** 4/5 — beaucoup de mémoire et de lecture de jeu
+- **Prise en main :** 3/5 — mécanique d'attaque et de défense sans équivalent occidental
+- **Rapidité :** 4/5 — manches assez courtes, le perdant est vite désigné
+- **Rythme :** 4/5 — plusieurs attaquants relancent presque en même temps
+- **Interaction :** 5/5 — attaques à plusieurs contre le défenseur et vengeances
 
 ### En bref
 
@@ -282,8 +294,12 @@ Le Durak est un jeu malin et social, où l'on ne se contente pas de jouer ses ca
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (jeu de routards et d'auberges de jeunesse)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — les cartes cachées retournées à l'aveugle et les ramassages de tas énormes font rire
+- **Fun :** 3/5 — cartes cachées à l'aveugle et ramassages énormes, mais beaucoup de hasard
 - **Challenge :** 2/5 — quelques choix réels, mais la fin se joue à l'aveugle
+- **Prise en main :** 4/5 — quelques cartes spéciales et trois zones de cartes
+- **Rapidité :** 4/5 — manches courtes enchaînées volontiers
+- **Rythme :** 4/5 — on pose sur le tas sans longue hésitation
+- **Interaction :** 3/5 — faire ramasser le tas au voisin, sans plus
 
 ### En bref
 

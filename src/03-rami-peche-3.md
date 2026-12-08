@@ -10,8 +10,12 @@
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (États-Unis, Royaume-Uni) ; peu connu en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — la défausse étalée donne des coups spectaculaires
+- **Fun :** 3/5 — la défausse étalée offre de jolis coups, dans un cadre de rami familial
 - **Challenge :** 3/5 — il faut calculer quand plonger dans la défausse
+- **Prise en main :** 4/5 — un rami classique avec une défausse ouverte en plus
+- **Rapidité :** 2/5 — on enchaîne les donnes jusqu'à 500 points
+- **Rythme :** 3/5 — le choix de plonger dans la défausse fait réfléchir
+- **Interaction :** 3/5 — chacun guette la défausse étalée et pose sur les combinaisons adverses
 
 ### En bref
 
@@ -75,8 +79,12 @@ Un très bon rami familial pour trois ou quatre joueurs, plus stratégique que l
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Italie) ; mondialement connu sous sa forme en tuiles
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 4/5 — des tours où l'on démonte la table pour placer une carte sont très satisfaisants
+- **Fun :** 3/5 — démonter la table pour placer une carte est satisfaisant, mais les tours peuvent s'éterniser
 - **Challenge :** 4/5 — demande une vraie vision combinatoire, et peut faire réfléchir longtemps
+- **Prise en main :** 4/5 — règles simples, c'est la recombinaison qui demande de l'habitude
+- **Rapidité :** 3/5 — se termine dès qu'un joueur vide sa main
+- **Rythme :** 2/5 — un joueur qui cherche sa recombinaison peut figer la table
+- **Interaction :** 3/5 — la table commune remaniée par tous profite à chacun
 
 ### En bref
 
@@ -143,6 +151,10 @@ Un des ramis les plus cérébraux, parfait pour les joueurs qui aiment les casse
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — le rêve du « chinchón » qui gagne la partie d'un coup
 - **Challenge :** 3/5 — on décide quand fermer avec quelle main, comme au Gin
+- **Prise en main :** 4/5 — un rami court à fermeture, vite compris par les habitués
+- **Rapidité :** 3/5 — donnes brèves, partie par élimination au score
+- **Rythme :** 4/5 — piocher, défausser, fermer : les tours filent
+- **Interaction :** 3/5 — on surveille les défausses et le moment où l'autre ferme
 
 ### En bref
 
@@ -208,8 +220,12 @@ Un excellent rami court, très convivial, avec cette pointe de folie qu'apporte 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Régional (Jamaïque, Royaume-Uni, communautés caribéennes et juives britanniques)
 - **Hasard / réflexion :** environ 45 % hasard, 55 % réflexion
-- **Fun :** 4/5 — jeu de famille très vivant, avec la chasse aux jokers
+- **Fun :** 3/5 — jeu de famille vivant, mais très proche du Rami 51
 - **Challenge :** 3/5 — proche du Rami 51 en complexité
+- **Prise en main :** 3/5 — suite de contrats et règles des jokers à retenir
+- **Rapidité :** 2/5 — toutes les manches à jouer avant le décompte
+- **Rythme :** 3/5 — tours de rami classiques, avec la chasse aux jokers
+- **Interaction :** 3/5 — on échange les jokers posés et on achète la défausse
 
 ### En bref
 
@@ -275,8 +291,12 @@ Pour un lecteur français, le Kalooki ressemblera beaucoup au Rami 51 ; il vaut 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (Mexique, sud-ouest des États-Unis)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 3/5 — original, mais sec
+- **Fun :** 2/5 — original mais sec, surtout pour les curieux d'histoire des ramis
 - **Challenge :** 4/5 — chaque carte révélée et chaque « forçage » demandent du calcul
+- **Prise en main :** 3/5 — carte révélée, forçage et absence de main inhabituels
+- **Rapidité :** 4/5 — une manche suffit souvent à départager les deux joueurs
+- **Rythme :** 4/5 — chaque tour se résume à une carte révélée et une décision
+- **Interaction :** 4/5 — on force l'adversaire à prendre des cartes qui le gênent
 
 ### En bref
 
@@ -345,6 +365,10 @@ Un jeu historique passionnant et une curiosité pour les amateurs de ramis : on 
 - **Hasard / réflexion :** 60 % hasard, 40 % réflexion
 - **Fun :** 4/5 — donnes très rapides, coups de bluff au moment de « tomber »
 - **Challenge :** 2/5 — décisions simples, mais le moment de tomber se travaille
+- **Prise en main :** 5/5 — se comprend en une donne, comme un rami minimal
+- **Rapidité :** 5/5 — donnes éclair et arrêt quand on veut
+- **Rythme :** 4/5 — tours très courts, la donne peut s'arrêter d'un coup
+- **Interaction :** 3/5 — on pose sur les combinaisons adverses et on bluffe en tombant
 
 ### En bref
 Un rami express à 5 cartes, joué pour des jetons. On pose des combinaisons, on se débarrasse de ses cartes, et à tout moment on peut « tomber » (*drop*) en pariant que sa main est la plus faible de la table. Une donne dure quelques minutes ; le jeu tient du rami par ses combinaisons et du poker par son audace.
@@ -422,8 +446,12 @@ Le Tonk est un jeu de comptoir, nerveux et convivial, parfait pour une table de 
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu au Chili ; inconnu ailleurs
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — une progression de contrats qui fait monter la tension
+- **Fun :** 3/5 — la montée des contrats tient en haleine, mais la partie s'étire
 - **Challenge :** 3/5 — plus de patience que de calcul
+- **Prise en main :** 4/5 — contrats successifs annoncés d'avance, faciles à suivre
+- **Rapidité :** 1/5 — toutes les manches de contrats occupent un après-midi
+- **Rythme :** 3/5 — tours de rami avec quelques réflexions pour compléter le contrat
+- **Interaction :** 3/5 — interaction surtout par la défausse et les poses sur les jeux adverses
 
 ### En bref
 
@@ -498,8 +526,12 @@ Un rami de longue haleine, chaleureux et accessible, parfait pour une réunion d
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (États-Unis, Royaume-Uni)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le système d'« achat » fait participer tout le monde à chaque tour
+- **Fun :** 3/5 — les achats impliquent tout le monde, mais la partie est longue et les écarts se creusent
 - **Challenge :** 3/5 — décisions d'achat et gestion de main intéressantes
+- **Prise en main :** 4/5 — contrats et achats s'expliquent en quelques minutes
+- **Rapidité :** 1/5 — sept contrats à enchaîner sur toute une soirée
+- **Rythme :** 4/5 — les achats gardent chacun attentif même hors de son tour
+- **Interaction :** 3/5 — chaque défausse peut être achetée par les autres joueurs
 
 ### En bref
 
@@ -577,6 +609,10 @@ Un excellent jeu de groupe pour une longue soirée : chacun reste concerné à c
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
 - **Fun :** 5/5 — rapide, plein de bluff et de cris de « Yaniv ! » et « Assaf ! »
 - **Challenge :** 3/5 — décider quand annoncer demande du flair
+- **Prise en main :** 5/5 — règles apprises en deux minutes, jouable dès la première donne
+- **Rapidité :** 3/5 — donnes courtes, mais l'élimination au score prend un moment
+- **Rythme :** 4/5 — un tour se joue en quelques secondes
+- **Interaction :** 3/5 — on guette les mains adverses pour les contrer d'un assaf
 
 ### En bref
 
@@ -645,8 +681,12 @@ Un des meilleurs jeux de voyage : un seul paquet, des règles apprises en deux m
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Très répandu aux Philippines et dans la diaspora philippine ; Niche ailleurs
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — l'annonce d'un « draw » et la réponse des adversaires tiennent du poker
+- **Fun :** 3/5 — le draw a un parfum de poker, mais le jeu reste réservé aux trios
 - **Challenge :** 3/5 — rami classique, mais le moment du draw et du sapaw se travaille
+- **Prise en main :** 3/5 — draw, sapaw et barèmes locaux demandent quelques donnes
+- **Rapidité :** 5/5 — donnes très courtes, on joue autant qu'on veut
+- **Rythme :** 4/5 — tours vifs, relancés par les annonces de draw
+- **Interaction :** 4/5 — sapaw sur les combinaisons adverses et défis de draw
 
 ### En bref
 

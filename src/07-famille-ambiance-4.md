@@ -10,8 +10,12 @@
 - **Âge conseillé :** dès 7 ans
 - **Diffusion :** Répandu en France (un classique des familles et des maisons de vacances)
 - **Hasard / réflexion :** 65 % hasard, 35 % réflexion
-- **Fun :** 4/5 — le plaisir de rafler une case pleine de jetons, d'une génération à l'autre
+- **Fun :** 3/5 — rafler une case pleine reste plaisant, mais le jeu manque de tension
 - **Challenge :** 2/5 — l'ordre dans lequel on joue ses séquences compte, sans plus
+- **Prise en main :** 4/5 — plateau, jetons et séquences à poser dans l'ordre
+- **Rapidité :** 3/5 — plusieurs manches et le remplissage du plateau
+- **Rythme :** 4/5 — on pose sa suite tant qu'on peut, puis on passe
+- **Interaction :** 3/5 — on bloque les autres en gardant une carte, indirectement
 
 ### En bref
 On pose des cartes dans l'ordre croissant, de l'as au roi, en disant à voix haute « 5, 6, 7… sans 8 ». Celui qui a le 8 continue. Cinq cartes particulières, dessinées sur le plateau, permettent de rafler les jetons accumulés dans leur case ; la plus précieuse est le 7 de carreau, le Nain jaune. Le premier qui vide sa main fait payer aux autres la valeur des cartes qui leur restent. Un jeu français par excellence, souvent transmis de grands-parents à petits-enfants avec la boîte elle-même.
@@ -111,6 +115,10 @@ Un trésor du patrimoine ludique français, qui plaît à toutes les génératio
 - **Hasard / réflexion :** 50 % hasard, 50 % réflexion
 - **Fun :** 4/5 — les crevaisons infligées au voisin et les coups fourrés ravissent toutes les tables
 - **Challenge :** 3/5 — gestion de la main, comptage des cartes et choix des cibles
+- **Prise en main :** 4/5 — les familles d'attaques, parades et bottes à connaître
+- **Rapidité :** 2/5 — une partie complète enchaîne plusieurs manches
+- **Rythme :** 4/5 — une pioche, une pose, au suivant
+- **Interaction :** 4/5 — attaques, parades et coups fourrés contre l'adversaire
 
 ### En bref
 Chaque joueur ou équipe conduit une voiture et doit parcourir exactement 1 000 kilomètres, en posant des cartes de distance. Les adversaires sèment des embûches : feux rouges, crevaisons, pannes d'essence, accidents, limitations de vitesse. Il faut les réparer avec la bonne parade, ou s'en protéger définitivement avec les précieuses **bottes**, qu'on peut même jouer en « coup fourré » au nez de l'attaquant. Le jeu de cartes français le plus célèbre au monde.

@@ -9,6 +9,10 @@
 - **Hasard / réflexion :** environ 20 % hasard, 80 % réflexion
 - **Fun :** 3/5 — silences concentrés, puis grande joie collective ; parfois frustrant
 - **Challenge :** 5/5 — mémoire, déduction et lecture des intentions, avec une marge de progression immense
+- **Prise en main :** 3/5 — règles brèves, mais les conventions d'indices s'apprennent
+- **Rapidité :** 3/5 — une partie, souvent rejouée pour battre le score
+- **Rythme :** 2/5 — chaque indice se pèse longuement en silence
+- **Interaction :** 5/5 — coopération totale, on ne voit que les cartes des autres
 
 ### En bref
 Les joueurs tiennent leurs cartes **à l'envers** : chacun voit les cartes des autres mais pas les siennes. Ensemble, ils doivent poser cinq feux d'artifice dans l'ordre, de 1 à 5, en se donnant des indices très encadrés. Un petit chef-d'œuvre de communication contrainte.
@@ -73,6 +77,10 @@ Un jeu de groupe exigeant, magnifique quand l'équipe se comprend sans parler. I
 - **Hasard / réflexion :** ni hasard ni calcul : du ressenti
 - **Fun :** 4/5 — silences électriques et explosions de joie
 - **Challenge :** 3/5 — difficile de progresser autrement qu'en s'accordant mieux
+- **Prise en main :** 5/5 — poser ses cartes dans l'ordre sans parler
+- **Rapidité :** 4/5 — niveaux courts, la partie s'arrête à la dernière vie
+- **Rythme :** 3/5 — silences tendus, puis des poses en cascade
+- **Interaction :** 5/5 — tout repose sur la synchronisation muette du groupe
 
 ### En bref
 Les joueurs doivent poser toutes leurs cartes au centre dans l'ordre croissant, **sans communiquer d'aucune façon**, ni à la parole ni par signes. Chacun attend « le bon moment » : celui qui tient le 12 jouera avant celui qui tient le 47… s'ils partagent le même rythme intérieur.
@@ -132,6 +140,10 @@ Une expérience plus qu'un jeu, idéale pour surprendre des non-joueurs ou soude
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — calme mais tendu, très satisfaisant quand une astuce sauve la partie
 - **Challenge :** 3/5 — de vraies décisions à chaque tour, et un défi qui se joue aussi en solitaire
+- **Prise en main :** 5/5 — quatre piles, montantes ou descendantes, et l'astuce du dix
+- **Rapidité :** 4/5 — une seule partie, qu'on relance volontiers
+- **Rythme :** 3/5 — tours rapides, ponctués de calculs pour garder les piles
+- **Interaction :** 4/5 — on se coordonne sans annoncer ses chiffres
 
 ### En bref
 Les joueurs alimentent ensemble quatre piles : deux montent de 1 à 100, deux descendent de 100 à 1. Il faut poser les 98 cartes sans jamais être bloqué, en se disant ce qu'on peut, mais jamais quels nombres on a.
@@ -185,8 +197,12 @@ Un excellent coopératif pour deux, et l'un des rares bons jeux de cartes en sol
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — éliminations soudaines et déductions triomphantes
+- **Fun :** 3/5 — éliminations soudaines et déductions triomphantes, partie un peu mécanique
 - **Challenge :** 3/5 — beaucoup de lecture de l'adversaire dans un tout petit paquet
+- **Prise en main :** 5/5 — huit personnages à effet simple, une carte par tour
+- **Rapidité :** 4/5 — manches d'une minute jusqu'au nombre de jetons
+- **Rythme :** 4/5 — piocher une carte, en jouer une : on attend peu
+- **Interaction :** 4/5 — chaque carte cible ou espionne un adversaire
 
 ### En bref
 Avec seulement seize cartes, chaque joueur tente de faire parvenir sa lettre à la princesse. On n'a jamais que deux cartes en main : on en joue une, on garde l'autre. Un concentré de déduction et de bluff qui tient dans une poche.
@@ -276,6 +292,10 @@ Le jeu de poche par excellence : au café, en train, en attendant le dîner. Les
 - **Hasard / réflexion :** environ 20 % hasard, 80 % bluff et lecture des joueurs
 - **Fun :** 4/5 — accusations, mensonges éhontés, tension permanente
 - **Challenge :** 4/5 — tout repose sur la psychologie et la mémoire des annonces
+- **Prise en main :** 4/5 — cinq rôles et leurs contres, aide de jeu indispensable
+- **Rapidité :** 4/5 — élimination rapide, on relance aussitôt
+- **Rythme :** 4/5 — une action par tour, contestations immédiates
+- **Interaction :** 5/5 — bluff, défis et assassinats entre tous les joueurs
 
 ### En bref
 Chaque joueur a deux personnages cachés, ses « influences ». Il peut annoncer n'importe quel personnage pour utiliser son pouvoir, même s'il ne l'a pas. Les autres peuvent le mettre au défi : le menteur démasqué perd une influence. Le dernier à garder une influence gagne.

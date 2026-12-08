@@ -12,6 +12,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — les gros tas de défausse ramassés provoquent de vrais moments d'euphorie
 - **Challenge :** 4/5 — gestion du « gel » de la défausse, entente avec le partenaire, choix du moment de sortir
+- **Prise en main :** 3/5 — gel, ouvertures minimales et 3 spéciaux à assimiler
+- **Rapidité :** 1/5 — une partie en 5 000 points remplit toute la soirée
+- **Rythme :** 3/5 — tours fluides, ponctués de longues réflexions avant de ramasser
+- **Interaction :** 4/5 — entente avec le partenaire et bataille pour la défausse
 
 ### En bref
 
@@ -127,8 +131,12 @@ La Canasta est un grand jeu d'équipe, idéal pour quatre amis prêts à y passe
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu (Amérique du Sud, États-Unis) ; plus rare en France
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 4/5 — encore plus de cartes et de combinaisons spectaculaires que la Canasta
+- **Fun :** 3/5 — généreuse et spectaculaire, mais longue et encombrante
 - **Challenge :** 3/5 — plus généreux, donc un peu moins tendu que la Canasta
+- **Prise en main :** 2/5 — suppose de maîtriser déjà la Canasta et ses subtilités
+- **Rapidité :** 1/5 — trois paquets et 10 000 points : toute une soirée
+- **Rythme :** 2/5 — des mains énormes qui ralentissent chaque décision
+- **Interaction :** 4/5 — jeu d'équipe et lutte pour les tas de défausse
 
 ### En bref
 
@@ -204,6 +212,10 @@ La Samba plaira à ceux qui aiment la Canasta et trouvent qu'il n'y a jamais ass
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — rythme vif, ramassages de défausse spectaculaires, et le suspense du « pozzetto »
 - **Challenge :** 4/5 — jeu d'équipe fin, codifié en compétition
+- **Prise en main :** 3/5 — plus simple que la Canasta, mais pozzetto et burraco à comprendre
+- **Rapidité :** 2/5 — partie en 2 000 points, plus courte qu'une Canasta
+- **Rythme :** 3/5 — tours vifs, avec des pauses pour ramasser ou poser
+- **Interaction :** 4/5 — jeu d'équipe fin, avec ramassages qui privent l'adversaire
 
 ### En bref
 

@@ -7,8 +7,12 @@
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — joli, rapide, tout le monde joue en même temps
+- **Fun :** 3/5 — joli et rapide, mais plaisir assez sage
 - **Challenge :** 3/5 — une vraie initiation au draft, avec de la lecture des voisins
+- **Prise en main :** 4/5 — une dizaine de plats à compter, compris en un tour
+- **Rapidité :** 4/5 — trois manches de draft vite expédiées
+- **Rythme :** 5/5 — tout le monde choisit et révèle en même temps
+- **Interaction :** 3/5 — on surveille le voisin, sans action directe contre lui
 
 ### En bref
 Chacun prend une carte dans sa main et passe le reste à son voisin, comme les assiettes d'un restaurant de sushis à tapis roulant. Il faut composer les meilleures combinaisons de plats en surveillant ce que les autres collectionnent.
@@ -79,6 +83,10 @@ Le meilleur jeu pour initier une famille au draft : explication en cinq minutes,
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — duel feutré, parfait pour un couple
 - **Challenge :** 4/5 — gestion du risque et du rythme très fine
+- **Prise en main :** 4/5 — cartes croissantes par couleur, paris et coût d'expédition
+- **Rapidité :** 3/5 — trois manches de pose et de calcul
+- **Rythme :** 3/5 — une pose, une pioche, avec quelques hésitations
+- **Interaction :** 3/5 — la défausse commune nourrit ou prive l'adversaire
 
 ### En bref
 Chaque joueur lance jusqu'à cinq expéditions en posant des cartes de valeur croissante. Mais chaque expédition commencée coûte 20 points : il faut choisir où s'engager, et parier sur ses chances avant même d'avoir les bonnes cartes.
@@ -148,6 +156,10 @@ Un duel élégant, idéal pour un couple ou deux amis, qui se joue en une demi-h
 - **Hasard / réflexion :** environ 30 % hasard, 70 % réflexion
 - **Fun :** 3/5 — tendu de bout en bout, sans temps mort
 - **Challenge :** 4/5 — choix douloureux à chaque carte, calcul des probabilités
+- **Prise en main :** 4/5 — combinaisons type poker à trois cartes sur neuf bornes
+- **Rapidité :** 4/5 — bornes vite décidées, partie bouclée rapidement
+- **Rythme :** 3/5 — une carte par tour, mais chaque choix pèse
+- **Interaction :** 4/5 — duel frontal borne contre borne
 
 ### En bref
 Deux chefs de clans écossais se disputent neuf bornes en posant de chaque côté des combinaisons de trois cartes, comme des petites mains de poker. On gagne en prenant cinq bornes, ou trois bornes voisines.
@@ -211,6 +223,10 @@ L'un des meilleurs duels courts jamais conçus, idéal pour qui aime le poker et
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Fun :** 4/5 — rythme vif, coups de chance savoureux, belle tension
 - **Challenge :** 3/5 — beaucoup de petites décisions malines, sans complexité
+- **Prise en main :** 4/5 — prendre ou vendre, chameaux et jetons bonus à expliquer
+- **Rapidité :** 3/5 — deux ou trois manches pour gagner deux sceaux
+- **Rythme :** 4/5 — une action par tour, décisions rapides
+- **Interaction :** 4/5 — le marché commun se dispute coup après coup
 
 ### En bref
 Deux marchands de Jaipur se disputent un marché de cinq cartes. On achète des marchandises, on les vend en lots pour obtenir des jetons dont la valeur baisse à mesure qu'ils partent. Vendre vite ou vendre gros : tout est là.
@@ -274,8 +290,12 @@ Un duel vif, joli et accessible, parfait pour deux joueurs de niveaux différent
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Niche (connu des amateurs)
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
-- **Fun :** 3/5 — calme et élégant, avec un final cruel
+- **Fun :** 2/5 — élégant mais austère, son décompte cruel séduit surtout les amateurs
 - **Challenge :** 5/5 — un dilemme permanent entre ce que l'on pose et ce que l'on garde
+- **Prise en main :** 2/5 — règle de décompte contre-intuitive, il faut une partie pour la saisir
+- **Rapidité :** 3/5 — une manche unique, assez réfléchie
+- **Rythme :** 2/5 — chaque pose ou défausse demande longue réflexion
+- **Interaction :** 3/5 — garder ses cartes prive les autres de leurs arbres
 
 ### En bref
 Chaque joueur plante un jardin de cartes et y trace des allées d'arbres en valeurs croissantes. Mais pour avoir le droit de marquer une espèce, il faut garder en main, jusqu'à la fin, plus de cartes de cette espèce que ses adversaires. Tout ce qu'on retient ne fleurit pas.
@@ -342,8 +362,12 @@ Un jeu de connaisseur, beau et cruel, idéal pour les joueurs qui aiment les dil
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Répandu (surtout chez les amateurs)
 - **Hasard / réflexion :** environ 50 % hasard, 50 % réflexion
-- **Fun :** 4/5 — le frisson du « encore une carte » à chaque tour
+- **Fun :** 3/5 — le frisson du « encore une carte » à chaque tour
 - **Challenge :** 3/5 — gestion du risque et construction d'un moteur de personnages
+- **Prise en main :** 4/5 — stop ou encore, couleurs de navires et personnages à recruter
+- **Rapidité :** 3/5 — course aux points de renommée
+- **Rythme :** 3/5 — le tour actif dure, les autres achètent au passage
+- **Interaction :** 3/5 — on profite des cartes révélées par le joueur actif
 
 ### En bref
 Le joueur actif retourne les cartes une à une dans le port : navires qui rapportent de l'argent, personnages à engager. Il peut continuer tant qu'il veut, mais si deux navires de même couleur apparaissent, il perd tout. Les autres joueurs profitent aussi de son port.
@@ -407,8 +431,12 @@ Un excellent jeu « apéritif » qui flatte les joueurs prudents comme les tête
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (surtout dans le monde anglophone)
 - **Hasard / réflexion :** environ 70 % hasard, 30 % réflexion
-- **Fun :** 3/5 — délirant pour certains, agaçant pour d'autres
+- **Fun :** 2/5 — délirant pour certains, agaçant pour la plupart
 - **Challenge :** 2/5 — il faut s'adapter, mais le chaos domine
+- **Prise en main :** 4/5 — piocher un, jouer un, puis suivre les cartes posées
+- **Rapidité :** 4/5 — fin soudaine dès qu'un objectif est rempli
+- **Rythme :** 3/5 — tours rapides, ralentis par la relecture des règles
+- **Interaction :** 3/5 — on change les règles et les objectifs des autres
 
 ### En bref
 Au début, la règle tient en une ligne : piocher une carte, jouer une carte. Puis les cartes changent tout : piocher trois, jouer tout, limiter la main, changer l'objectif de la partie. On gagne en remplissant l'objectif du moment, qui peut changer à chaque instant.

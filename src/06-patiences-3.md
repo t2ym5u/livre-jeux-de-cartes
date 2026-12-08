@@ -10,6 +10,10 @@
 - **Taux de réussite :** il n'y a pas de talon, donc pas de « mauvaise pioche » ; selon les estimations disponibles, une large majorité des donnes est gagnable avec un jeu parfait, et un joueur attentif en gagne environ un quart à la moitié (chiffres à prendre avec prudence)
 - **Fun :** 3/5 — on déplace de grands blocs, c'est spectaculaire
 - **Challenge :** 3/5 — beaucoup de coups possibles, donc beaucoup de façons de se tromper
+- **Prise en main :** 4/5 — un Klondike sans talon où l'on bouge des blocs entiers
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 3/5 — beaucoup de coups possibles à peser
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -86,8 +90,12 @@ Une excellente patience pour qui connaît le Klondike et veut plus de liberté. 
 - **Diffusion :** Niche
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
 - **Taux de réussite :** nettement plus difficile que Yukon ; un joueur expérimenté gagne environ une partie sur cinq à une sur dix, et une part importante des donnes semble impossible même avec un jeu parfait (pas de chiffre fiable connu)
-- **Fun :** 3/5 — tendu, mais souvent frustrant
+- **Fun :** 2/5 — tendu, mais souvent frustrant
 - **Challenge :** 4/5 — il faut prévoir loin pour libérer la bonne carte au bon moment
+- **Prise en main :** 4/5 — le Yukon avec une construction en couleur
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 2/5 — chaque déplacement se prépare plusieurs coups à l'avance
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -147,6 +155,10 @@ Pour les amateurs de Yukon qui veulent un vrai défi. La construction en couleur
 - **Taux de réussite :** réputé difficile ; un joueur attentif gagne environ une partie sur cinq à une sur trois, et une partie des donnes est impossible quoi qu'on fasse (pas d'estimation fiable connue)
 - **Fun :** 3/5 — on démêle un nœud de cartes en grands mouvements
 - **Challenge :** 3/5 — de bons choix à faire, mais beaucoup de parties se jouent sur les cartes cachées
+- **Prise en main :** 4/5 — proche du Yukon, avec des suites en couleur
+- **Rapidité :** 4/5 — une donne tient dans une courte pause
+- **Rythme :** 3/5 — de grands mouvements, mais il faut penser en blocs
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -221,6 +233,10 @@ Une patience originale, à mi-chemin de l'Araignée et du Yukon, qui demande de 
 - **Taux de réussite :** avec deux redonnes et le « merci », un joueur réfléchi gagne de l'ordre d'une partie sur cinq à une sur trois selon les sources ; sans redonne, très peu de parties aboutissent
 - **Fun :** 3/5 — élégante et rapide à installer, avec le petit suspense du « merci »
 - **Challenge :** 3/5 — tout est visible, mais les blocages sont fréquents et il faut anticiper
+- **Prise en main :** 4/5 — éventails, redonnes et « merci » s'expliquent vite
+- **Rapidité :** 4/5 — trois passages au plus, vite joués
+- **Rythme :** 3/5 — tout est visible, mais chaque blocage fait réfléchir
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -290,8 +306,12 @@ Une belle patience classique, facile à installer, dont le charme tient au « me
 - **Diffusion :** Répandu, surtout dans le monde anglo-saxon
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
 - **Taux de réussite :** difficile ; un joueur ordinaire ne gagne qu'une petite fraction des parties (de l'ordre de quelques pour cent à une partie sur dix), alors qu'un solveur informatique a trouvé environ 70 % des donnes gagnables en connaissant toutes les cartes ; un expert pourrait viser autour d'une partie sur trois (chiffres variables selon les sources)
-- **Fun :** 3/5 — rapide, nerveux, avec un parfum de casino
+- **Fun :** 2/5 — nerveux, mais perdu si souvent qu'il en devient fatigant
 - **Challenge :** 3/5 — le maniement de la réserve et du talon demande de l'attention
+- **Prise en main :** 4/5 — réserve, talon et fondations mobiles à assimiler
+- **Rapidité :** 5/5 — une donne se joue en quelques minutes
+- **Rythme :** 4/5 — talon et réserve s'enchaînent sans longue réflexion
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -366,8 +386,12 @@ Une patience courte, parfaite pour qui aime les défis rapides et l'ambiance « 
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Taux de réussite :** l'une des patiences classiques les plus difficiles ; un bon joueur gagne autour d'une partie sur dix, peut-être un peu plus, et une part notable des donnes est impossible quoi qu'on fasse (estimations variables)
-- **Fun :** 3/5 — les parties sont longues et souvent perdues, mais chaque victoire se savoure
+- **Fun :** 2/5 — longue et souvent perdue, réservée aux amateurs de défis rudes
 - **Challenge :** 4/5 — chaque déplacement compte, et le talon ne passe qu'une fois
+- **Prise en main :** 4/5 — règle sobre, mais deux jeux et beaucoup de place
+- **Rapidité :** 3/5 — une donne exigeante qui demande de la patience
+- **Rythme :** 2/5 — le talon unique oblige à peser chaque déplacement
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 
@@ -440,6 +464,10 @@ Pour les joueurs patients qui aiment les défis rudes et les parties longues. Su
 - **Taux de réussite :** bien plus clément que Quarante Voleurs : la grande majorité des donnes se gagne avec un jeu soigneux (les estimations vont d'environ trois parties sur quatre à neuf sur dix)
 - **Fun :** 3/5 — les suites qui se déplacent en bloc donnent du souffle aux parties
 - **Challenge :** 3/5 — le talon unique oblige à planifier, mais les erreurs se rattrapent mieux
+- **Prise en main :** 4/5 — version assouplie de Quarante Voleurs, avec déplacements en bloc
+- **Rapidité :** 3/5 — une donne longue à deux jeux
+- **Rythme :** 3/5 — le talon unique impose de planifier, sans paralyser
+- **Interaction :** sans objet (jeu solitaire)
 
 ### En bref
 

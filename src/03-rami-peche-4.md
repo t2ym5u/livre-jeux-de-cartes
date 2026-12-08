@@ -12,6 +12,10 @@
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — on marque des points à chaque carte, la planchette rend la course très visuelle
 - **Challenge :** 4/5 — choix des cartes au « crib » et art du jeu en séquence demandent des années de pratique
+- **Prise en main :** 3/5 — comptes touffus au début, automatiques après quelques parties
+- **Rapidité :** 3/5 — une course à 121 points le temps d'un café
+- **Rythme :** 4/5 — le jeu en séquence alterne les cartes sans temps mort
+- **Interaction :** 4/5 — chaque carte posée offre ou refuse des points à l'adversaire
 
 ### En bref
 

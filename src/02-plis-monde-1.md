@@ -19,8 +19,12 @@ Pour choisir : si vous êtes quatre et prêts à apprendre longtemps, le Bridge 
 - **Âge conseillé :** dès 10 ans (minibridge), 12 ans pour les enchères
 - **Diffusion :** Très répandu (dans le monde entier, fédérations dans plus de 100 pays)
 - **Hasard / réflexion :** en partie libre, environ 30 % hasard, 70 % réflexion ; en duplicate, le hasard de la distribution est presque entièrement neutralisé
-- **Fun :** 4/5 — conversation à quatre, suspense de chaque contrat, mais parfois austère pour les débutants
+- **Fun :** 4/5 — conversation à quatre et suspense du contrat, austère au début
 - **Challenge :** 5/5 — une vie entière ne suffit pas à en faire le tour
+- **Prise en main :** 1/5 — enchères et conventions à étudier pendant des mois
+- **Rapidité :** 2/5 — un robre s'étire, un tournoi occupe l'après-midi
+- **Rythme :** 2/5 — longues réflexions aux enchères, le mort attend sans jouer
+- **Interaction :** 5/5 — dialogue codé avec le partenaire, défense serrée contre le déclarant
 
 ### En bref
 

@@ -9,8 +9,12 @@
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Répandu chez les joueurs de bridge et dans les grandes écoles ; connu en Belgique
 - **Hasard / réflexion :** environ 35 % hasard, 65 % réflexion
-- **Fun :** 4/5 — sept jeux en un, des retournements constants et des contres vengeurs
+- **Fun :** 3/5 — sept jeux en un, mais la longueur use les moins passionnés
 - **Challenge :** 4/5 — chaque contrat demande une technique propre, et le choix du contrat est stratégique
+- **Prise en main :** 2/5 — sept contrats aux techniques et barèmes différents
+- **Rapidité :** 1/5 — sept contrats par donneur : il faut toute une soirée
+- **Rythme :** 3/5 — plis rapides, choix du contrat et contres réfléchis
+- **Interaction :** 4/5 — contres vengeurs et cartes refilées à l'adversaire
 
 ### En bref
 
@@ -88,6 +92,10 @@ Le Barbu est un jeu de soirée remarquable pour quatre joueurs qui aiment les je
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 4/5 — la Dame de pique qui tombe sur un voisin fait toujours rire
 - **Challenge :** 3/5 — le passage de cartes et la tentative de grand chelem demandent du métier
+- **Prise en main :** 4/5 — règles courtes, passage de cartes vite compris
+- **Rapidité :** 3/5 — on joue jusqu'à ce qu'un joueur atteigne 100
+- **Rythme :** 3/5 — plis rapides, passage de cartes à soupeser
+- **Interaction :** 4/5 — cartes refilées aux voisins et défausses vengeresses
 
 ### En bref
 
@@ -157,8 +165,12 @@ La Dame de pique est un excellent jeu de famille, simple à expliquer, animé et
 - **Âge conseillé :** dès 12 ans
 - **Diffusion :** Niche (jeu historique, à redécouvrir)
 - **Hasard / réflexion :** 45 % hasard, 55 % réflexion
-- **Fun :** 3/5 — beaucoup de paiements et de petits drames autour du valet de cœur
+- **Fun :** 2/5 — petits drames autour du valet de cœur, mais paiements fastidieux
 - **Challenge :** 3/5 — la défausse et le timing du Quinola demandent de l'adresse
+- **Prise en main :** 2/5 — paiements en jetons et règles du Quinola à maîtriser
+- **Rapidité :** 3/5 — un tour complet de donnes suffit pour une partie
+- **Rythme :** 2/5 — chaque pli déclenche des paiements qui coupent l'élan
+- **Interaction :** 4/5 — on se refile Quinola et cœurs pour piéger les autres
 
 ### En bref
 L'ancêtre direct des jeux où l'on évite les plis. On cherche à ramasser le moins de points possible, et surtout à se débarrasser au bon moment de ses as et du redoutable **Quinola**, le valet de cœur, en le jetant sur une autre couleur. Mais un joueur audacieux peut tout renverser en ramassant les onze plis : c'est le **reversis**, qui donne son nom au jeu.
@@ -241,8 +253,12 @@ Le Reversis intéressera surtout les amateurs d'histoire des jeux et les joueurs
 - **Âge conseillé :** dès 10 ans
 - **Diffusion :** Très répandu (jeu de famille et de soirée étudiante)
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
-- **Fun :** 5/5 — les donnes à une carte et les pronostics ratés d'un pli déchaînent la table
+- **Fun :** 4/5 — les donnes à une carte et les pronostics ratés déchaînent la table
 - **Challenge :** 3/5 — l'estimation juste et le sabotage du voisin demandent de la finesse
+- **Prise en main :** 4/5 — plis classiques plus un pronostic, compris en une donne
+- **Rapidité :** 2/5 — la montée puis la descente des donnes prend du temps
+- **Rythme :** 4/5 — petites donnes enlevées, pronostics vite annoncés
+- **Interaction :** 4/5 — saboter le contrat du voisin est un plaisir constant
 
 ### En bref
 
@@ -312,6 +328,10 @@ Le Rikiki est l'un des meilleurs jeux de cartes pour une tablée de cinq ou six 
 - **Hasard / réflexion :** environ 40 % hasard, 60 % réflexion
 - **Fun :** 3/5 — sobre, silencieux, très plaisant entre joueurs attentifs
 - **Challenge :** 4/5 — le jeu de la carte est déjà celui du Bridge
+- **Prise en main :** 4/5 — plis avec atout sans enchères ni annonces
+- **Rapidité :** 3/5 — un robre se boucle en moins d'une heure
+- **Rythme :** 3/5 — jeu de la carte concentré, tours réguliers
+- **Interaction :** 4/5 — entente muette avec le partenaire par les signaux
 
 ### En bref
 
@@ -382,8 +402,12 @@ Le Whist est le jeu idéal pour apprendre le jeu de la carte : entame, signalisa
 - **Âge conseillé :** dès 14 ans
 - **Diffusion :** Niche (historique ; descendants très vivants en Belgique, aux Pays-Bas et en Russie)
 - **Hasard / réflexion :** 35 % hasard, 65 % réflexion
-- **Fun :** 3/5 — variété de contrats, mais comptes à tenir
+- **Fun :** 2/5 — variété de contrats, mais comptes lourds à tenir
 - **Challenge :** 4/5 — évaluer sa main, choisir entre levées et misères, jouer seul contre trois
+- **Prise en main :** 2/5 — barèmes touffus, misères et contrats variés à connaître
+- **Rapidité :** 2/5 — une séance s'étire sur une bonne soirée
+- **Rythme :** 2/5 — enchères pesées et comptes à tenir entre les donnes
+- **Interaction :** 4/5 — alliances d'une donne et défense à trois contre un
 
 ### En bref
 Le Boston est un [[Whist]] où l'atout n'est plus tiré au hasard : on l'achète aux enchères. Chaque joueur peut annoncer un nombre de plis à faire avec l'atout de son choix, ou une **misère** (ne faire aucun pli). Certains contrats se jouent avec un allié choisi pour la donne, d'autres seul contre trois. C'est le chaînon entre le Whist et les jeux modernes comme le Whist à la couleur belge, le Rik néerlandais ou le [[Preferans]] russe.
@@ -474,8 +498,12 @@ Le Boston séduira les amateurs de [[Whist]] et de [[Preferans]] curieux de l'hi
 - **Âge conseillé :** dès 12 ans (jeu de mise, à pratiquer avec des jetons)
 - **Diffusion :** Régional (Sud-Ouest de la France ; Louisiane cadienne, aux États-Unis)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 4/5 — la peur d'être « bourré » et la cagnotte qui grossit font monter la tension
+- **Fun :** 3/5 — la peur d'être « bourré » et la cagnotte qui grossit font monter la tension
 - **Challenge :** 2/5 — décisions surtout liées au risque, peu de jeu de la carte
+- **Prise en main :** 4/5 — cinq cartes, une décision d'entrer, des obligations de plis
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — décision rapide d'entrer ou passer, plis expédiés
+- **Interaction :** 4/5 — obligation de monter et chasse au joueur menacé
 
 ### En bref
 
@@ -540,8 +568,12 @@ La Bourre est un jeu de tablée bruyant, rapide et joyeux, qui se joue idéaleme
 - **Âge conseillé :** dès 12 ans (avec des jetons)
 - **Diffusion :** Niche (jeu ancien, encore connu dans certaines familles)
 - **Hasard / réflexion :** environ 60 % hasard, 40 % réflexion
-- **Fun :** 3/5 — rapide et animé, avec un petit frisson de mise
+- **Fun :** 2/5 — rapide et animé, mais très hasardeux et vite lassant
 - **Challenge :** 2/5 — les décisions portent surtout sur le fait de jouer ou de passer
+- **Prise en main :** 4/5 — jouer ou passer, puis quelques plis simples
+- **Rapidité :** 5/5 — donnes éclair, on s'arrête quand on veut
+- **Rythme :** 4/5 — on décide vite de jouer ou de passer
+- **Interaction :** 3/5 — pression collective sur la cagnotte, peu de jeu de la carte
 
 ### En bref
 

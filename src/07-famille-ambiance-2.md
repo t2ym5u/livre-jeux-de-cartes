@@ -10,8 +10,12 @@
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 85 % hasard, 15 % bluff (le visage du porteur du Pouilleux)
-- **Fun :** 3/5 — la peur de tirer la carte maudite crée un vrai petit frisson
+- **Fun :** 2/5 — un vrai petit frisson, surtout pour les enfants
 - **Challenge :** 1/5 — presque tout est joué d'avance, sauf la comédie
+- **Prise en main :** 5/5 — former des paires et éviter la carte maudite
+- **Rapidité :** 5/5 — une partie se boucle en quelques tours
+- **Rythme :** 4/5 — on tire une carte chez le voisin, sans délai
+- **Interaction :** 4/5 — on pioche chez l'autre et on joue la comédie
 
 ### En bref
 On forme des paires que l'on pose, puis l'on tire à tour de rôle une carte au hasard dans la main de son voisin. Une seule carte n'a pas de paire : celui qui la garde à la fin est le Pouilleux. Le jeu est simple, court, et apprend aux enfants à garder un visage impassible.
@@ -78,8 +82,12 @@ Un jeu court et drôle pour les 4 à 8 ans, idéal pour apprendre les paires et 
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Très répandu (en France, un classique absolu)
 - **Hasard / réflexion :** 50 % hasard, 50 % mémoire
-- **Fun :** 3/5 — la formule « Dans la famille… je voudrais… » amuse toujours
+- **Fun :** 2/5 — la formule amuse les enfants, moins les grands
 - **Challenge :** 2/5 — retenir qui a demandé quoi donne un vrai avantage
+- **Prise en main :** 5/5 — demander une carte précise, compléter des familles
+- **Rapidité :** 4/5 — la partie se termine quand les familles sont réunies
+- **Rythme :** 4/5 — les demandes s'enchaînent vite, avec un peu de mémoire
+- **Interaction :** 4/5 — on vise un joueur précis pour lui prendre ses cartes
 
 ### En bref
 Chaque joueur cherche à réunir des familles complètes en demandant aux autres les cartes qui lui manquent, avec la formule rituelle : « Dans la famille Boulanger, je voudrais le grand-père. » Si l'autre ne l'a pas : « Pioche ! » C'est un jeu de mémoire déguisé, car chaque demande révèle ce que l'on possède.
@@ -152,8 +160,12 @@ Un incontournable pour les 5 à 10 ans et pour les réunions de famille où peti
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 55 % hasard, 45 % mémoire et déduction
-- **Fun :** 3/5 — on se pique ses cartes, on crie « Va à la pêche ! »
+- **Fun :** 2/5 — amusant avec les enfants, sans grande surprise pour les adultes
 - **Challenge :** 2/5 — un bon mémorisateur bat régulièrement les autres
+- **Prise en main :** 5/5 — demander une valeur, sinon « Va à la pêche ! »
+- **Rapidité :** 4/5 — les carrés se posent vite, la pioche s'épuise
+- **Rythme :** 4/5 — tours très courts, à peine un temps de mémoire
+- **Interaction :** 4/5 — on pique directement les cartes des autres
 
 ### En bref
 C'est le cousin du [[Jeu des sept familles|jeu des sept familles]] avec un jeu ordinaire : on demande à un adversaire toutes ses cartes d'une valeur donnée pour réunir des carrés. S'il n'en a pas : « Va à la pêche ! » Plus rapide et plus nerveux que les sept familles, puisqu'on récupère toutes les cartes d'un coup.
@@ -217,8 +229,12 @@ Un très bon jeu pour les 5 à 9 ans, plus rythmé que les sept familles et joua
 - **Âge conseillé :** dès 4 ans
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** 30 % hasard, 70 % mémoire
-- **Fun :** 3/5 — les enfants battent souvent les adultes, ce qui les ravit
+- **Fun :** 2/5 — les enfants adorent battre les adultes, ceux-ci se lassent
 - **Challenge :** 2/5 — un pur entraînement de mémoire visuelle
+- **Prise en main :** 5/5 — retourner deux cartes et retenir leur place
+- **Rapidité :** 4/5 — la grille se vide plus ou moins vite selon la mémoire
+- **Rythme :** 3/5 — chacun cherche dans sa mémoire avant de retourner
+- **Interaction :** 3/5 — on profite des cartes que les autres ont révélées
 
 ### En bref
 Toutes les cartes sont étalées face cachée ; on en retourne deux à chaque tour en espérant trouver une paire. Le jeu de mémoire le plus simple du monde, et l'un des rares où un enfant de six ans bat honnêtement ses parents.
@@ -278,8 +294,12 @@ Parfait pour les petits, très bon pour entraîner la mémoire à tout âge. Les
 - **Âge conseillé :** dès 5 ans
 - **Diffusion :** Répandu
 - **Hasard / réflexion :** 75 % hasard, 25 % calcul de risque
-- **Fun :** 3/5 — le « encore une ! » donne des sueurs froides
+- **Fun :** 2/5 — quelques sueurs froides, mais un ressort unique
 - **Challenge :** 1/5 — un peu de probabilité et beaucoup de cran
+- **Prise en main :** 5/5 — deviner si la carte suivante est plus haute ou plus basse
+- **Rapidité :** 4/5 — une série se joue d'une traite, on rejoue aussitôt
+- **Rythme :** 4/5 — un pari instantané à chaque carte
+- **Interaction :** 1/5 — chacun parie seul contre le paquet
 
 ### En bref
 Une carte est retournée ; il faut deviner si la suivante sera plus forte ou plus faible. Tant qu'on a raison, on continue et l'on accumule des points ; on peut s'arrêter pour les mettre à l'abri, ou tout perdre sur une erreur. Un petit jeu de « stop ou encore » idéal pour initier les enfants aux probabilités.
@@ -347,6 +367,10 @@ Un jeu court pour toutes les générations, qui fait sentir aux enfants ce qu'es
 - **Hasard / réflexion :** 15 % hasard (l'ordre des lots), 85 % réflexion et psychologie
 - **Fun :** 3/5 — tendu et mystérieux, mais austère et sans ambiance
 - **Challenge :** 5/5 — aucune solution simple : chaque enchère est un pari sur l'esprit adverse
+- **Prise en main :** 5/5 — une carte misée en secret pour remporter un trophée
+- **Rapidité :** 4/5 — treize enchères et c'est fini
+- **Rythme :** 4/5 — enchères simultanées, avec un temps de réflexion
+- **Interaction :** 5/5 — chaque mise est un pari sur l'esprit adverse
 
 ### En bref
 Les deux joueurs ont exactement les mêmes cartes, de l'as au roi. On retourne un lot (une carte de carreau) ; chacun mise en secret une de ses cartes ; la plus forte emporte le lot. Pas de main cachée inégale, pas de pioche, aucune chance de mauvais tirage : on ne gagne qu'en devinant ce que l'autre va faire. Un duel de poker sans argent et sans cartes cachées.
@@ -415,8 +439,12 @@ Le Gops est un bijou pour les esprits analytiques : un jeu où les deux camps on
 - **Âge conseillé :** dès 8 ans
 - **Diffusion :** Répandu (écoles, clubs de mathématiques)
 - **Hasard / réflexion :** 20 % hasard, 80 % calcul
-- **Fun :** 3/5 — grisant pour les amateurs de calcul, frustrant pour les autres
+- **Fun :** 2/5 — grisant pour les amateurs de calcul, frustrant pour les autres
 - **Challenge :** 4/5 — certaines combinaisons résistent aux meilleurs
+- **Prise en main :** 5/5 — atteindre vingt-quatre avec quatre cartes et les opérations
+- **Rapidité :** 4/5 — on enchaîne les tirages et on s'arrête quand on veut
+- **Rythme :** 5/5 — tous calculent en même temps, premier qui trouve
+- **Interaction :** 3/5 — une course de calcul mental, sans gêner les autres
 
 ### En bref
 On retourne quatre cartes ; le premier qui trouve comment obtenir 24 en les combinant avec des additions, soustractions, multiplications et divisions remporte les cartes. Un jeu d'énigmes arithmétiques étonnamment addictif, où l'on cherche plus qu'on ne compte.

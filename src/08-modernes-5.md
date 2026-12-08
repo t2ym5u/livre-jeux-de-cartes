@@ -9,6 +9,10 @@
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 3/5 — on joue surtout chacun dans son coin, avec un plaisir de construction très net
 - **Challenge :** 5/5 — combinaisons innombrables, optimisation sans fin
+- **Prise en main :** 3/5 — action, achat, défausse simples, mais dix cartes Royaume à lire
+- **Rapidité :** 3/5 — partie close dès que les Provinces s'épuisent
+- **Rythme :** 3/5 — tours enchaînés, parfois longs quand les combos tournent
+- **Interaction :** 2/5 — chacun construit son paquet, quelques attaques mises à part
 
 ### En bref
 Chaque joueur commence avec le même petit paquet de dix cartes et l'enrichit en achetant des cartes au marché central. Les bonnes cartes reviennent plus souvent et permettent d'acheter encore mieux. Mais il faut finir par acheter des points de victoire, qui encombrent le paquet sans rien faire.
@@ -87,6 +91,10 @@ Un jeu majeur pour les amateurs de combinaisons et de construction, qui se renou
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 4/5 — tout le monde joue en même temps, sans temps mort
 - **Challenge :** 4/5 — beaucoup de voies vers la victoire, lecture des voisins
+- **Prise en main :** 3/5 — iconographie, commerce et sept types de cartes à apprendre
+- **Rapidité :** 3/5 — trois âges joués simultanément
+- **Rythme :** 5/5 — choix et révélations simultanés, aucune attente
+- **Interaction :** 3/5 — commerce et guerre avec les voisins immédiats
 
 ### En bref
 Chaque joueur développe une cité antique autour de l'une des sept merveilles du monde. À chaque tour, on choisit une carte dans sa main et on passe le reste au voisin. Ressources, science, commerce, armée, bâtiments civils : on ne peut pas tout faire, il faut choisir.
@@ -156,6 +164,10 @@ Le jeu « expert accessible » par excellence : il tient en trente minutes même
 - **Hasard / réflexion :** environ 25 % hasard, 75 % réflexion
 - **Fun :** 3/5 — immense satisfaction du moteur qui tourne, mais peu d'échanges autour de la table
 - **Challenge :** 5/5 — iconographie dense, marge de progression énorme
+- **Prise en main :** 1/5 — iconographie dense, plusieurs parties avant de comprendre
+- **Rapidité :** 3/5 — partie dense jusqu'à épuisement des points
+- **Rythme :** 4/5 — phases choisies et jouées simultanément
+- **Interaction :** 2/5 — on devine les phases des autres, sans les attaquer
 
 ### En bref
 Chaque joueur bâtit un empire galactique en posant devant lui des mondes et des développements. À chaque tour, tout le monde choisit secrètement une phase de jeu ; seules les phases choisies par quelqu'un ont lieu, mais tout le monde en profite. Les cartes servent à la fois de bâtiments et de monnaie.
@@ -224,6 +236,10 @@ Un jeu d'experts adoré par ceux qui en franchissent la marche d'entrée : les p
 - **Hasard / réflexion :** peu de hasard, beaucoup de culture générale et de mémoire
 - **Fun :** 5/5 — fous rires assurés, surtout au troisième tour
 - **Challenge :** 2/5 — c'est la complicité et la mémoire qui font la différence
+- **Prise en main :** 5/5 — faire deviner, un mot, puis mimer
+- **Rapidité :** 2/5 — trois tours complets sur la même pioche
+- **Rythme :** 5/5 — sablier qui court, cris et réponses en rafale
+- **Interaction :** 5/5 — équipes soudées, complicité et souvenirs partagés
 
 ### En bref
 Une équipe fait deviner une pile de noms à l'autre en trois manches : d'abord avec autant de mots qu'on veut, puis avec un seul mot, enfin en mimant. Les mêmes noms reviennent à chaque manche, et les souvenirs des manches précédentes deviennent des indices hilarants.
@@ -283,6 +299,10 @@ L'un des meilleurs jeux de soirée qui existent, à condition que le groupe part
 - **Hasard / réflexion :** un peu de hasard, beaucoup de sensibilité et de connaissance des autres
 - **Fun :** 4/5 — beaucoup d'éclats de rire et de « mais comment as-tu pensé à ça ? »
 - **Challenge :** 2/5 — l'enjeu est la finesse, pas le calcul
+- **Prise en main :** 5/5 — un indice, chacun pose une carte, on vote
+- **Rapidité :** 3/5 — tour de table jusqu'à trente points
+- **Rythme :** 3/5 — chacun réfléchit à sa carte, puis vote collectif
+- **Interaction :** 4/5 — il faut deviner ce que pensent les autres
 
 ### En bref
 Le conteur choisit une de ses cartes illustrées, oniriques et étranges, et donne une phrase, un mot ou un son. Les autres choisissent dans leur main la carte qui colle le mieux. Il faut ensuite retrouver la carte du conteur. L'indice ne doit être ni trop clair ni trop obscur.
@@ -344,8 +364,12 @@ Un jeu magnifique pour une soirée en famille ou entre amis qui aiment l'imagina
 - **Âge conseillé :** dès 10 ans (14 ans selon les éditions)
 - **Diffusion :** Très répandu
 - **Hasard / réflexion :** peu de hasard, beaucoup de réflexion et de vocabulaire
-- **Fun :** 4/5 — les débats des équipes sont un spectacle en soi
+- **Fun :** 5/5 — les débats des équipes sont un spectacle en soi
 - **Challenge :** 4/5 — trouver un indice qui relie trois mots sans toucher l'assassin est un vrai casse-tête
+- **Prise en main :** 4/5 — rôle d'espion simple, rôle de maître-espion plus délicat
+- **Rapidité :** 4/5 — manches vives, on change aussitôt les rôles
+- **Rythme :** 3/5 — débats animés, mais attente pendant que le maître-espion cherche
+- **Interaction :** 5/5 — équipes rivales, débats et interprétations constantes
 
 ### En bref
 Deux équipes s'affrontent autour d'une grille de 25 mots. Dans chaque équipe, un maître-espion sait quels mots sont ses agents ; il doit les faire deviner à ses coéquipiers avec un seul mot et un nombre. Gare à l'assassin caché dans la grille.
